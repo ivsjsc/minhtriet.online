@@ -12,12 +12,12 @@
   const readStoredTheme = () => {
     try {
       const saved = localStorage.getItem(THEME_KEY);
-      return ['system', 'light', 'dark'].includes(saved) ? saved : 'system';
-    } catch { return 'system'; }
+      return ['system', 'light', 'dark'].includes(saved) ? saved : 'light';
+    } catch { return 'light'; }
   };
 
   const applyTheme = (mode, persist = false) => {
-    const valid = ['system', 'light', 'dark'].includes(mode) ? mode : 'system';
+    const valid = ['system', 'light', 'dark'].includes(mode) ? mode : 'light';
     const resolved = valid === 'system' ? (mediaDark?.matches ? 'dark' : 'light') : valid;
     rootEl.dataset.theme = resolved;
     rootEl.dataset.themeMode = valid;
