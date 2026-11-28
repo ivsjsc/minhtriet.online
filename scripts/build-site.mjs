@@ -118,7 +118,7 @@ function header(lang) {
 
 function footer(lang) {
   const vi = lang === 'vi';
-  return `<footer class="site-footer"><div class="wrap footer-inner"><p>${vi ? 'Hồ sơ nghề nghiệp cá nhân của Nguyễn Minh Triết.' : 'Personal professional platform of Nguyen Minh Triet.'}</p><nav class="footer-links" aria-label="Footer navigation"><a href="/${lang}/">${vi ? 'Trang chủ' : 'Home'}</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/cv-online.html">Online CV</a><a href="https://www.linkedin.com/in/mtrietng/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div></footer>`;
+  return `<footer class="site-footer"><div class="wrap footer-inner"><p>${vi ? 'Hồ sơ nghề nghiệp cá nhân của Nguyễn Minh Triết.' : 'Personal professional platform of Nguyen Minh Triet.'}</p><nav class="footer-links" aria-label="Footer navigation"><a href="/${lang}/">${vi ? 'Trang chủ' : 'Home'}</a><a href="/projects/">${vi ? 'Dự án' : 'Projects'}</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/cv-online.html">Online CV</a><a href="https://www.linkedin.com/in/mtrietng/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div></footer>`;
 }
 
 async function loadUpdates() {
