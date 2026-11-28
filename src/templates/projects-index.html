@@ -15,7 +15,7 @@
   <meta property="og:image" content="https://minhtriet-online.pages.dev/images/ventures/portfolio-og.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:locale" content="{{OG_LOCALE}}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{TITLE}}">
   <meta name="twitter:description" content="{{DESCRIPTION}}">
@@ -38,21 +38,21 @@
   </script>
 </head>
 <body data-page-lang="{{LANG}}" data-page-type="projects-index">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">{{SKIP}}</a>
   {{HEADER}}
   <main id="main">
     <section class="page-hero">
       <div class="wrap page-hero-inner">
-        <p class="eyebrow">Portfolio</p>
-        <h1>Projects &amp; Products</h1>
-        <p>Selected projects, digital products and technology solutions across education, AI, business systems and digital platforms.</p>
+        <p class="eyebrow">{{EYEBROW}}</p>
+        <h1>{{HERO_TITLE}}</h1>
+        <p>{{HERO_DESC}}</p>
         <div class="projects-filter-bar" role="region" aria-label="Filter projects">
           <div class="projects-filter-group" role="group" aria-label="Filter by status">
-            <button class="category-btn active" type="button" data-project-status-filter="all">All</button>
-            <button class="category-btn" type="button" data-project-status-filter="Live">Live</button>
-            <button class="category-btn" type="button" data-project-status-filter="In Development">In Development</button>
-            <button class="category-btn" type="button" data-project-status-filter="Prototype">Prototype</button>
-            <button class="category-btn" type="button" data-project-status-filter="Internal">Internal</button>
+            <button class="category-btn active" type="button" data-project-status-filter="all">{{FILTER_ALL}}</button>
+            <button class="category-btn" type="button" data-project-status-filter="Live">{{FILTER_LIVE}}</button>
+            <button class="category-btn" type="button" data-project-status-filter="In Development">{{FILTER_IN_DEV}}</button>
+            <button class="category-btn" type="button" data-project-status-filter="Prototype">{{FILTER_PROTOTYPE}}</button>
+            <button class="category-btn" type="button" data-project-status-filter="Internal">{{FILTER_INTERNAL}}</button>
           </div>
           <nav class="projects-jump-links" aria-label="Project categories">
             {{CATEGORY_JUMP_LINKS}}
@@ -65,9 +65,9 @@
       <div class="wrap">
         <div class="section-heading">
           <div>
-            <p class="kicker">Highlights</p>
-            <h2 id="featured-projects-title">Featured Projects</h2>
-            <p class="section-intro">Core live platforms and applications across education, business operations, trust technology, and mobile.</p>
+            <p class="kicker">{{HIGHLIGHTS_KICKER}}</p>
+            <h2 id="featured-projects-title">{{FEATURED_TITLE}}</h2>
+            <p class="section-intro">{{FEATURED_INTRO}}</p>
           </div>
         </div>
         <div class="projects-grid">{{FEATURED_CARDS}}</div>
@@ -78,9 +78,9 @@
       <div class="wrap">
         <div class="section-heading">
           <div>
-            <p class="kicker">Google Play · Public Releases</p>
-            <h2 id="android-apps-title">Android Apps</h2>
-            <p class="section-intro">Verified public Android applications published on Google Play.</p>
+            <p class="kicker">{{ANDROID_KICKER}}</p>
+            <h2 id="android-apps-title">{{ANDROID_TITLE}}</h2>
+            <p class="section-intro">{{ANDROID_INTRO}}</p>
           </div>
         </div>
         <div class="projects-grid projects-grid--3">{{ANDROID_CARDS}}</div>
@@ -93,9 +93,9 @@
       <div class="wrap">
         <div class="section-heading">
           <div>
-            <p class="kicker">R&amp;D &amp; Internal Tools</p>
-            <h2 id="experiments-title">Experiments &amp; Prototypes</h2>
-            <p class="section-intro">Early-stage prototypes and internal tools built to validate workflows and operational concepts.</p>
+            <p class="kicker">{{EXPERIMENTS_KICKER}}</p>
+            <h2 id="experiments-title">{{EXPERIMENTS_TITLE}}</h2>
+            <p class="section-intro">{{EXPERIMENTS_INTRO}}</p>
           </div>
         </div>
         <div class="projects-grid">{{PROTOTYPE_CARDS}}</div>
@@ -106,10 +106,10 @@
       <div class="wrap">
         <div class="card projects-contact-card">
           <div>
-            <h2 id="projects-contact-title">Interested in a project or collaboration?</h2>
-            <p>Get in touch to discuss product architecture, operations systems, or digital transformation initiatives.</p>
+            <h2 id="projects-contact-title">{{CONTACT_TITLE}}</h2>
+            <p>{{CONTACT_DESC}}</p>
           </div>
-          <a class="btn btn-primary" href="/en/#contact">Contact</a>
+          <a class="btn btn-primary" href="/{{LANG}}/#contact">{{CONTACT_BTN}}</a>
         </div>
       </div>
     </section>

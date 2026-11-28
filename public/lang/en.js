@@ -5,7 +5,6 @@ window.translations_en = {
   "brand_tag": "minhtriet.online",
   "brand_name": "Nguyen Minh Triet",
   "avatar_alt": "Portrait of Nguyen Minh Triet",
-
   "nav_about": "About",
   "nav_experience": "Experience",
   "nav_projects": "Projects",
@@ -14,11 +13,9 @@ window.translations_en = {
   "nav_contact": "Contact",
   "nav_cv": "CV",
   "nav_updates": "Updates",
-
   "cv_en_download": "Download English CV",
   "cv_vi_download": "Tải CV Tiếng Việt",
   "cv_online_link": "CV Online",
-
   "hero_kicker": "BUSINESS OPERATIONS · PROJECT MANAGEMENT · DIGITAL SYSTEMS",
   "hero_title": "Turning business needs into clear workflows and practical systems.",
   "hero_badge": "Business Operations & Digital Transformation",
@@ -32,7 +29,6 @@ window.translations_en = {
   "hero_cta_cv": "View CV",
   "hero_cta_projects": "Selected Projects",
   "hero_cta_contact": "Contact Me",
-
   "sb_snapshot_title": "Profile Snapshot",
   "sb_focus_lbl": "Focus",
   "sb_status_lbl": "Availability",
@@ -44,7 +40,6 @@ window.translations_en = {
   "sb_strengths_title": "Core Capabilities",
   "sb_apps_title": "Live Systems",
   "sb_links_title": "Related Links",
-
   "about_kicker": "About Me",
   "about_title": "Business → Operations → Technology.",
   "about_intro": "My approach starts with understanding the business problem, structuring clear requirements, and designing practical workflows and systems that teams can adopt in daily operations.",
@@ -55,7 +50,6 @@ window.translations_en = {
   "about_cap2_text": "Designing AS-IS/TO-BE workflows, user roles, data models, and system architectures that fit real-world operations.",
   "about_cap3_title": "3. Delivery & Rollout",
   "about_cap3_text": "Coordinating cross-functional execution, leading UAT validation, training users, and measuring operational effectiveness.",
-
   "exp_kicker": "Professional Experience",
   "exp_title": "Operations, Project Delivery & Management Track Record.",
   "experience_intro": "Experience spanning business operations, digital product delivery, cross-functional coordination, and stakeholder management across education, hospitality, F&B, and cross-border services.",
@@ -64,7 +58,6 @@ window.translations_en = {
   "exp_collapse": "Collapse",
   "exp_expand_all": "Expand all",
   "exp_collapse_all": "Collapse all",
-
   "e2_company": "IVS JSC · Co-Founder / CEO & Product Operations Lead",
   "e2_role": "Business Operations, Project & Digital Product Management",
   "e2_desc": "Managed company operations, cross-functional teams, technology implementation, and partnership delivery across education and digital system initiatives.",
@@ -72,59 +65,49 @@ window.translations_en = {
   "e2_li2": "Standardized operational workflows, role-based access, data models, dashboards, user stories, acceptance criteria, and release priorities.",
   "e2_li3": "Coordinated business, operations, content, and technical contributors from discovery through UAT, user training, deployment, and handover.",
   "e2_li4": "Managed partner development, school cooperation programs, and operational alignment across service and technology units.",
-
   "e1_role": "Digital Operations & Remote Project Coordination",
   "e1_desc": "Managed remote digital operations, customer workflows, and cross-border stakeholder coordination for a U.S. construction business.",
   "e1_li1": "Standardized remote customer inquiry, quoting, scheduling, and follow-up workflows to improve response consistency.",
   "e1_li2": "Coordinated websites, digital profiles, documentation, and delivery schedules with U.S.-based stakeholders.",
   "e1_li3": "Implemented digital communication automation and maintained operational reporting across channels.",
-
   "e3_role": "Head of Market Development & Project Lead",
   "e3_desc": "Built B2B/school partnership pipelines and led the IELTS Station initiative from market research and operating-model design to launch.",
   "e3_li1": "Established and signed nearly 50 school partnerships in Dong Nai within 10 months, managing the full pipeline from needs assessment to MOU execution.",
   "e3_li2": "Led the IELTS Station project from market research and operating-model design through setup, launch, and cross-department coordination.",
   "e3_li3": "Coordinated school–enterprise programs, academic events, and local market operations.",
-
   "e4_role": "Business Development & Events Operations Manager",
   "e4_desc": "Managed B2B partner networks, booking workflows, service packaging, and high-volume peak-season event operations.",
   "e4_li1": "Built a network of 200+ tourism and travel partners, streamlined booking workflows, and designed segmented service packages.",
   "e4_li2": "Coordinated peak-season operations serving approximately 15,000 guests over 3 months while maintaining service standards.",
   "e4_li3": "Standardized service SOPs and partner coordination processes to support seasonal capacity.",
-
   "e5_company": "TUK TUK: Tea - Pizza & Beer · Co-Founder",
   "e5_role": "Multi-Branch Operations & Supply Chain Management",
   "e5_desc": "Managed multi-site F&B operations across 4 branches, standardizing supply, inventory, POS workflows, and cost control.",
   "e5_li1": "Co-founded and managed a 4-branch F&B operation, standardizing procurement, inventory tracking, POS processes, and cost control.",
   "e5_li2": "Led frontline team scheduling, service quality assurance, and daily branch operations.",
   "e5_li3": "Implemented inventory waste controls and standardized operating procedures across locations.",
-
   "e6_company": "The Grand Ho Tram & VietJet Air",
   "e6_role": "Rewards Manager & Flight Crew",
   "e6_desc": "Developed operational discipline, loyalty program management, and cross-functional coordination under international hospitality and aviation standards.",
   "e6_li1": "Managed loyalty program operations (Rewards) and premium guest services under international hospitality standards.",
   "e6_li2": "Built strong operational discipline, SOP adherence, and cross-team execution under high-pressure conditions.",
   "e6_li3": "Executed safety compliance, cross-cultural communication, and rapid incident response in aviation operations.",
-
   "projects_kicker": "Selected Projects & Case Studies",
   "projects_title": "Practical Systems Built Around Real Operations.",
   "projects_intro": "Key projects demonstrating business analysis, workflow architecture, cross-functional delivery, and hands-on system implementation. Stages are clearly labeled without unverified metrics.",
-
   "lbl_problem": "Business Problem",
   "lbl_role": "My Role",
   "lbl_arch": "Solution Architecture",
   "lbl_tech": "Technologies",
   "lbl_impl": "Implementation",
   "lbl_status": "Verified Status",
-
   "status_production": "Production System",
   "status_active_sys": "Active System",
   "status_active_internal": "Active / Internal & Ecosystem",
   "status_mvp_prod": "MVP / In Development",
-
   "btn_open_system": "Open Live System ↗",
   "btn_view_tool": "View AI Workspace →",
   "read_full_case": "Read the full case study →",
-
   "p1_eyebrow": "Education Operations & Management Platform",
   "p1_title": "1. CenterCare",
   "p1_overview": "A centralized operations and management platform for education centers, unifying student records, class schedules, attendance, tuition tracking, teacher coordination, and management reporting.",
@@ -134,7 +117,6 @@ window.translations_en = {
   "p1_tech": "React.js, TypeScript, Firebase (Auth, Firestore, Hosting), Google Cloud.",
   "p1_impl": "Structured into staged releases covering core student/class records, attendance & tuition workflows, and reporting dashboards with UAT sign-off.",
   "p1_result": "Deployed as a live production web application (center.ivslearning.io.vn) supporting daily center administration workflows.",
-
   "p2_eyebrow": "Inventory & Warehouse Management System",
   "p2_title": "2. WMS by IVS",
   "p2_overview": "An operational warehouse and stock-control system designed to standardize inbound/outbound goods tracking, SKU management, and inventory traceability.",
@@ -144,7 +126,6 @@ window.translations_en = {
   "p2_tech": "React.js, TypeScript, Firebase Realtime/Firestore, Cloud Hosting.",
   "p2_impl": "Built around core warehouse receipt, dispatch, and stock-audit flows to minimize manual entry friction for warehouse staff.",
   "p2_result": "Active web application (wms-byivs.web.app) with live dashboard and stock-control workflows; repository maintained under ivsjsc/wms-byivs.",
-
   "p3_eyebrow": "AI-Powered Business Intelligence & Automation",
   "p3_title": "3. Aivy AI",
   "p3_overview": "An applied AI assistant, knowledge workspace, and workflow automation initiative supporting repeatable operational, documentation, and decision-support tasks.",
@@ -154,7 +135,6 @@ window.translations_en = {
   "p3_tech": "LLM / Generative AI APIs, TypeScript, React.js, Serverless Cloud Functions.",
   "p3_impl": "Iteratively rolled out as internal productivity tools and AI-assisted modules (including Aivy Architect and AI workflow utilities) across daily operations.",
   "p3_result": "Active internal and ecosystem initiative with working AI toolsets (including /ivs-aitool.html and ivsjsc/aivy-architect).",
-
   "p4_eyebrow": "Learning Management & Student Care Platform",
   "p4_title": "4. LearningCare",
   "p4_overview": "A learning management and parent-student communication platform connecting classroom progress, attendance visibility, assignments, and structured learning journeys.",
@@ -164,7 +144,6 @@ window.translations_en = {
   "p4_tech": "React.js, TypeScript, Firebase, Cloud Storage & Authentication.",
   "p4_impl": "Designed alongside CenterCare and ELearners LMS so operational updates reflect directly in learner and parent views.",
   "p4_result": "Active platform maintained in the IVS learning suite (github.com/ivsjsc/learningcare).",
-
   "p5_eyebrow": "Digital Verification & Audit Trail System",
   "p5_title": "5. QRVerified",
   "p5_overview": "A digital trust and verification system managing QR code lifecycles, activation states, scan logging, audit trails, and public verification pages.",
@@ -174,7 +153,6 @@ window.translations_en = {
   "p5_tech": "TypeScript, Firebase / Serverless Functions, Microsoft Entra Verified ID concepts, QR encoding.",
   "p5_impl": "Structured as a core trust module within the IVS Trust Platform architecture, separating issuer control from public verification.",
   "p5_result": "MVP / active trust-platform development (github.com/ivsjsc/ivs-trust-platform).",
-
   "products_kicker": "Full System & Initiative Catalog",
   "products_title": "Additional Systems, Operations & R&D Prototypes",
   "products_intro": "Explore additional production apps, business operations initiatives, and R&D prototypes across industries.",
@@ -188,7 +166,6 @@ window.translations_en = {
   "cat_ai": "AI & Automation",
   "cat_trust": "Trust & Commerce",
   "cat_community": "Community & Platforms",
-
   "strength_kicker": "Skills & Expertise",
   "strength_title": "Core Capabilities Across Business, Operations & Systems.",
   "strength_note": "Practical competencies built through hands-on operations management, business analysis, and technology delivery.",
@@ -222,7 +199,6 @@ window.translations_en = {
   "skill6_i2": "AI / LLM workflow integration & RAG concepts",
   "skill6_i3": "Business process automation (BPA)",
   "skill6_i4": "Digital communication & reporting automation",
-
   "edu_kicker": "Education & Certifications",
   "edu_title": "Academic Qualifications & Continuous Learning.",
   "edu_note": "Verified academic degrees in business and English language, complemented by management certification and technical learning tracks.",
@@ -251,7 +227,6 @@ window.translations_en = {
   "edu_cert_li1": "LinkedIn Learning: business analysis, digital productivity, project coordination, and professional communication.",
   "edu_cert_li2": "Alibaba Cloud: cloud platform architecture, infrastructure services, and cloud-native concepts.",
   "edu_cert_li3": "Microsoft Learn: identity (Entra Verified ID), security fundamentals, automation, and AI-enabled enterprise workflows.",
-
   "contact_title": "Open to Full-time Opportunities",
   "contact_note": "Available for full-time roles in Business Operations, Project Management, Business Analysis, Business Systems, and Digital Transformation across Dong Nai & Ho Chi Minh City.",
   "contact_box1": "Direct Contact",
@@ -260,7 +235,6 @@ window.translations_en = {
   "lbl_phone": "Phone / Zalo:",
   "lbl_location": "Location:",
   "lbl_availability": "Availability:",
-
   "updates_kicker": "Notes & Case Articles",
   "updates_title": "Notes on Operations & Systems.",
   "updates_intro": "Long-form notes documenting workflow design, product constraints, and implementation decisions.",
@@ -271,5 +245,6 @@ window.translations_en = {
   "update_tech_title": "IVS TECH: Building Digital Systems for Real Operations",
   "update_tech_desc": "A clearer positioning from standalone websites to systems shaped around real workflows.",
   "read_update": "Read update →",
-  "footer_text": "Career portfolio of Nguyen Minh Triet — Business Operations, Project Management & Digital Transformation."
+  "footer_text": "Career portfolio of Nguyen Minh Triet — Business Operations, Project Management & Digital Transformation.",
+  "btn_view_full_portfolio": "View Full Portfolio →"
 };

@@ -75,8 +75,10 @@ try {
     seenProjectSlugs.add(p.slug);
     if (p.visibility !== 'Hidden' && p.status !== 'Unverified' && (p.details || p.featured || p.playStoreUrl)) {
       pages.push(`projects/${p.slug}/index.html`);
+      for (const lang of allLangs) pages.push(`${lang}/projects/${p.slug}/index.html`);
     }
   }
+  for (const lang of allLangs) pages.push(`${lang}/projects/index.html`);
 } catch (error) { fail(`projects.json: invalid (${error.message})`); }
 
 for (const relative of pages) {

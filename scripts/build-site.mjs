@@ -111,14 +111,14 @@ function header(lang) {
 
   return `<header class="site-header"><div class="wrap header-inner">
     <a class="brand" href="/${lang}/" aria-label="${vi ? 'Trang chủ Nguyễn Minh Triết' : 'Nguyen Minh Triet home'}"><img src="/images/logo/nmt-logo.png" alt="NMT" width="34" height="34"><span><small>minhtriet.online</small><strong>${vi ? 'Nguyễn Minh Triết' : 'Nguyen Minh Triet'}</strong></span></a>
-    <nav class="desktop-nav" aria-label="${vi ? 'Điều hướng chính' : 'Primary navigation'}"><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#experience">${vi ? 'Kinh nghiệm' : 'Experience'}</a><a href="/projects/">${vi ? 'Dự án' : 'Projects'}</a><a href="/${lang}/#skills">${vi ? 'Kỹ năng' : 'Skills'}</a><a href="/${lang}/#education">${vi ? 'Học vấn' : 'Education'}</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a></nav>
+    <nav class="desktop-nav" aria-label="${vi ? 'Điều hướng chính' : 'Primary navigation'}"><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#experience">${vi ? 'Kinh nghiệm' : 'Experience'}</a><a href="/${lang}/projects/">${vi ? 'Dự án' : 'Projects'}</a><a href="/${lang}/#skills">${vi ? 'Kỹ năng' : 'Skills'}</a><a href="/${lang}/#education">${vi ? 'Học vấn' : 'Education'}</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a></nav>
     <div class="header-controls"><a class="btn btn-primary btn-sm header-cv-btn" href="/CV.NguyenMinhTriet-${vi ? 'vi' : 'en'}.pdf" target="_blank" rel="noopener noreferrer" download>CV</a><label class="sr-only" for="theme-select">Theme</label><select class="control-select" id="theme-select" data-theme-select aria-label="Theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select><label class="sr-only" for="language-select">Language</label><select class="control-select language-select" id="language-select" data-language-select aria-label="Language">${options}</select><button class="menu-button" type="button" aria-label="${vi ? 'Mở điều hướng' : 'Open navigation'}" aria-expanded="false" aria-controls="mobile-nav" data-menu-button><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
-  </div><nav class="wrap mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#experience">${vi ? 'Kinh nghiệm' : 'Experience'}</a><a href="/projects/">${vi ? 'Dự án' : 'Projects'}</a><a href="/${lang}/#skills">${vi ? 'Kỹ năng' : 'Skills'}</a><a href="/${lang}/#education">${vi ? 'Học vấn' : 'Education'}</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a><a href="/cv-online.html">Online CV</a></nav></header>`;
+  </div><nav class="wrap mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#experience">${vi ? 'Kinh nghiệm' : 'Experience'}</a><a href="/${lang}/projects/">${vi ? 'Dự án' : 'Projects'}</a><a href="/${lang}/#skills">${vi ? 'Kỹ năng' : 'Skills'}</a><a href="/${lang}/#education">${vi ? 'Học vấn' : 'Education'}</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a><a href="/cv-online.html">Online CV</a></nav></header>`;
 }
 
 function footer(lang) {
   const vi = lang === 'vi';
-  return `<footer class="site-footer"><div class="wrap footer-inner"><p>${vi ? 'Hồ sơ nghề nghiệp cá nhân của Nguyễn Minh Triết.' : 'Personal professional platform of Nguyen Minh Triet.'}</p><nav class="footer-links" aria-label="Footer navigation"><a href="/${lang}/">${vi ? 'Trang chủ' : 'Home'}</a><a href="/projects/">${vi ? 'Dự án' : 'Projects'}</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/cv-online.html">Online CV</a><a href="https://www.linkedin.com/in/mtrietng/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div></footer>`;
+  return `<footer class="site-footer"><div class="wrap footer-inner"><p>${vi ? 'Hồ sơ nghề nghiệp cá nhân của Nguyễn Minh Triết.' : 'Personal professional platform of Nguyen Minh Triet.'}</p><nav class="footer-links" aria-label="Footer navigation"><a href="/${lang}/">${vi ? 'Trang chủ' : 'Home'}</a><a href="/${lang}/projects/">${vi ? 'Dự án' : 'Projects'}</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/cv-online.html">Online CV</a><a href="https://www.linkedin.com/in/mtrietng/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div></footer>`;
 }
 
 async function loadUpdates() {
@@ -258,31 +258,32 @@ function statusBadgeClass(status) {
   return 'status-badge--active';
 }
 
-function renderProjectCard(project, categoryMap, options = {}) {
-  const categoryName = categoryMap.get(project.category)?.name || project.category;
+function renderProjectCard(project, categoryMap, t, projectsBase, options = {}) {
+  const categoryName = t.categories?.[project.category]?.name || categoryMap.get(project.category)?.name || project.category;
+  const statusLabel = t.statuses?.[project.status] || project.status;
   const hasDetail = Boolean(project.details || project.featured || project.playStoreUrl);
   const media = project.coverImage
     ? `<div class="project-card-media"><img src="${escapeHtml(project.coverImage)}" alt="${escapeHtml(project.name)}" width="1600" height="900" loading="lazy"></div>`
-    : `<div class="project-card-placeholder"><div class="project-card-placeholder-top"><span class="project-card-type">${escapeHtml(project.projectType)}</span><span class="status-badge ${statusBadgeClass(project.status)}">${escapeHtml(project.status)}</span></div><div class="project-card-placeholder-title">${escapeHtml(project.name)}</div></div>`;
-  const tags = (project.technologies || []).slice(0, 4).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join('');
+    : `<div class="project-card-placeholder"><div class="project-card-placeholder-top"><span class="project-card-type">${escapeHtml(project.projectType)}</span><span class="status-badge ${statusBadgeClass(project.status)}">${escapeHtml(statusLabel)}</span></div><div class="project-card-placeholder-title">${escapeHtml(project.name)}</div></div>`;
+  const tags = (project.technologies || []).slice(0, 4).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join('');
   const pkgLine = options.showPackage && project.packageId
-    ? `<p class="project-card-package">${escapeHtml(project.packageId)}${project.lastUpdated ? ` · Updated ${escapeHtml(project.lastUpdated)}` : ''}</p>`
+    ? `<p class="project-card-package">${escapeHtml(project.packageId)}${project.lastUpdated ? ` · ${escapeHtml(t.updatedLabel || 'Updated')} ${escapeHtml(project.lastUpdated)}` : ''}</p>`
     : '';
   const actions = [];
-  if (hasDetail) actions.push(`<a class="btn btn-secondary btn-sm" href="/projects/${escapeHtml(project.slug)}/">View Project</a>`);
+  if (hasDetail) actions.push(`<a class="btn btn-secondary btn-sm" href="${projectsBase}${escapeHtml(project.slug)}/">${escapeHtml(t.viewProject || 'View Project')}</a>`);
   if (project.liveUrl) {
     const isExternal = project.liveUrl.startsWith('http');
-    actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.liveUrl)}"${isExternal ? ' target="_blank" rel="noopener noreferrer"' : ''}>Visit Website ↗</a>`);
+    actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.liveUrl)}"${isExternal ? ' target="_blank" rel="noopener noreferrer"' : ''}>${escapeHtml(t.visitWebsite || 'Visit Website ↗')}</a>`);
   }
   if (project.playStoreUrl) {
-    actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.playStoreUrl)}" target="_blank" rel="noopener noreferrer">Google Play ↗</a>`);
+    actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.playStoreUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.googlePlay || 'Google Play ↗')}</a>`);
   }
   return `<article class="card project-card" data-project-status="${escapeHtml(project.status)}">
     ${media}
     <div class="project-card-body">
       <div class="project-card-meta">
         <span class="project-card-category">${escapeHtml(categoryName)}</span>
-        <span class="status-badge ${statusBadgeClass(project.status)}">${escapeHtml(project.status)}</span>
+        <span class="status-badge ${statusBadgeClass(project.status)}">${escapeHtml(statusLabel)}</span>
       </div>
       <h3>${escapeHtml(project.name)}</h3>
       <p>${escapeHtml(project.shortDescription)}</p>
@@ -341,134 +342,178 @@ function projectDetailSchema(project) {
 async function renderProjects(assets, projectsData) {
   const indexTemplate = await fs.readFile(path.join(templateRoot, 'projects-index.html'), 'utf8');
   const detailTemplate = await fs.readFile(path.join(templateRoot, 'project-detail.html'), 'utf8');
+  const i18nAll = JSON.parse(await fs.readFile(path.join(contentRoot, 'projects-i18n.json'), 'utf8'));
+  const ogLocaleMap = { en: 'en_US', vi: 'vi_VN', de: 'de_DE', es: 'es_ES', fr: 'fr_FR', ja: 'ja_JP', ko: 'ko_KR', ru: 'ru_RU', th: 'th_TH', zh: 'zh_CN' };
   const { categories, projects } = projectsData;
   const categoryMap = new Map(categories.map((c) => [c.id, c]));
 
   const featuredProjects = projects.filter((p) => p.visibility === 'Featured' && p.status === 'Live');
   const androidApps = projects.filter((p) => Boolean(p.playStoreUrl && p.packageId));
   const prototypeProjects = projects.filter((p) => p.status === 'Prototype' || p.status === 'Internal');
-
-  const categoryJumpLinks = categories
-    .map((c) => `<a href="#cat-${escapeHtml(c.id)}">${escapeHtml(c.name)}</a>`)
-    .join('');
-
-  const categorySections = categories.map((cat, idx) => {
-    const items = projects.filter((p) => p.category === cat.id && p.status !== 'Prototype' && p.status !== 'Internal');
-    const cardsHtml = items.length
-      ? items.map((p) => renderProjectCard(p, categoryMap)).join('')
-      : `<p class="section-intro">Active projects in this category are listed under Experiments &amp; Prototypes below.</p>`;
-    const bgClass = idx % 2 === 0 ? 'section-plain' : 'section-surface';
-    return `<section class="section ${bgClass}" id="cat-${escapeHtml(cat.id)}" data-project-section aria-labelledby="cat-${escapeHtml(cat.id)}-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <div>
-            <p class="kicker">Category</p>
-            <h2 id="cat-${escapeHtml(cat.id)}-title">${escapeHtml(cat.name)}</h2>
-            <p class="section-intro">${escapeHtml(cat.description)}</p>
-          </div>
-        </div>
-        <div class="projects-grid">${cardsHtml}</div>
-      </div>
-    </section>`;
-  }).join('\n');
-
-  const indexValues = {
-    LANG: 'en',
-    TITLE: 'Projects & Products | Minh Triết',
-    DESCRIPTION: 'Explore projects and digital products across EdTech, AI, business systems, automation and digital platforms.',
-    CANONICAL: `${CANONICAL_ORIGIN}/projects`,
-    SCHEMA: projectsCollectionSchema(featuredProjects),
-    SITE_CSS: assets.css,
-    SITE_JS: assets.js,
-    HEADER: header('en'),
-    FOOTER: footer('en'),
-    CATEGORY_JUMP_LINKS: categoryJumpLinks,
-    FEATURED_CARDS: featuredProjects.map((p) => renderProjectCard(p, categoryMap)).join(''),
-    ANDROID_CARDS: androidApps.map((p) => renderProjectCard(p, categoryMap, { showPackage: true })).join(''),
-    CATEGORY_SECTIONS: categorySections,
-    PROTOTYPE_CARDS: prototypeProjects.map((p) => renderProjectCard(p, categoryMap)).join('')
-  };
-
-  const projectsIndexOut = path.join(outputRoot, 'projects', 'index.html');
-  await fs.mkdir(path.dirname(projectsIndexOut), { recursive: true });
-  await fs.writeFile(projectsIndexOut, replaceTokens(indexTemplate, indexValues));
-
   const detailProjects = projects.filter((p) => Boolean(p.details || p.featured || p.playStoreUrl));
-  for (const project of detailProjects) {
-    const categoryName = categoryMap.get(project.category)?.name || project.category;
-    const d = project.details || {};
-    const sections = [];
-    if (d.overview || project.fullDescription) {
-      sections.push(`<section><h2>Overview</h2><p>${escapeHtml(d.overview || project.fullDescription)}</p></section>`);
-    }
-    if (d.problem) {
-      sections.push(`<section><h2>Problem &amp; Objectives</h2><p>${escapeHtml(d.problem)}</p></section>`);
-    }
-    if (d.solution) {
-      sections.push(`<section><h2>Solution</h2><p>${escapeHtml(d.solution)}</p></section>`);
-    }
-    if (Array.isArray(d.features) && d.features.length) {
-      sections.push(`<section><h2>Key Features</h2><ul class="project-detail-list">${d.features.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}</ul></section>`);
-    }
-    if (d.architecture || (project.technologies && project.technologies.length)) {
-      const techText = project.technologies?.length ? `<p><strong>Technologies:</strong> ${escapeHtml(project.technologies.join(', '))}</p>` : '';
-      const archText = d.architecture ? `<p>${escapeHtml(d.architecture)}</p>` : '';
-      sections.push(`<section><h2>Technology &amp; Architecture</h2>${archText}${techText}</section>`);
-    }
-    sections.push(`<section><h2>Project Status</h2><p>Current status: <strong>${escapeHtml(project.status)}</strong> (${escapeHtml(project.projectType)}).${project.lastUpdated ? ` Last updated: ${escapeHtml(project.lastUpdated)}.` : ''}</p></section>`);
 
-    const facts = [];
-    facts.push(`<span><strong>Type:</strong> ${escapeHtml(project.projectType)}</span>`);
-    if (project.role) facts.push(`<span><strong>Role:</strong> ${escapeHtml(project.role)}</span>`);
-    if (project.platforms?.length) facts.push(`<span><strong>Platforms:</strong> ${escapeHtml(project.platforms.join(', '))}</span>`);
-    if (project.packageId) facts.push(`<span><strong>Android Package:</strong> <code>${escapeHtml(project.packageId)}</code></span>`);
+  const targets = [
+    { lang: 'en', outBase: path.join(outputRoot, 'projects'), projectsBase: '/projects/', canonicalIndex: `${CANONICAL_ORIGIN}/projects` },
+    ...ALL_LANGS.map((lang) => ({ lang, outBase: path.join(outputRoot, lang, 'projects'), projectsBase: `/${lang}/projects/`, canonicalIndex: `${CANONICAL_ORIGIN}/${lang}/projects/` }))
+  ];
 
-    const actionLinks = [];
-    if (project.liveUrl) {
-      const isExt = project.liveUrl.startsWith('http');
-      actionLinks.push(`<a class="btn btn-primary" href="${escapeHtml(project.liveUrl)}"${isExt ? ' target="_blank" rel="noopener noreferrer"' : ''}>Visit Website ↗</a>`);
-    }
-    if (project.playStoreUrl) {
-      actionLinks.push(`<a class="btn btn-primary" href="${escapeHtml(project.playStoreUrl)}" target="_blank" rel="noopener noreferrer">Google Play ↗</a>`);
-    }
-    if (project.caseStudyUrl) {
-      actionLinks.push(`<a class="btn btn-secondary" href="${escapeHtml(project.caseStudyUrl)}">Read Case Study →</a>`);
-    }
+  for (const target of targets) {
+    const { lang, outBase, projectsBase, canonicalIndex } = target;
+    const t = i18nAll[lang] || i18nAll.en;
+    const ogLocale = ogLocaleMap[lang] || 'en_US';
 
-    const coverHtml = project.coverImage
-      ? `<figure class="article-cover wrap"><img src="${escapeHtml(project.coverImage)}" alt="${escapeHtml(project.name)}" width="1600" height="900" decoding="async" fetchpriority="high"></figure>`
-      : '';
-    const ogImage = project.coverImage
-      ? `${CANONICAL_ORIGIN}${project.coverImage}`
-      : `${CANONICAL_ORIGIN}/images/ventures/portfolio-og.webp`;
+    const categoryJumpLinks = categories
+      .map((c) => `<a href="#cat-${escapeHtml(c.id)}">${escapeHtml(t.categories?.[c.id]?.name || c.name)}</a>`)
+      .join('');
 
-    const detailValues = {
-      LANG: 'en',
-      SLUG: project.slug,
-      TITLE: `${escapeHtml(project.name)} | Minh Triết`,
-      DESCRIPTION: escapeHtml(project.shortDescription),
-      CANONICAL: `${CANONICAL_ORIGIN}/projects/${project.slug}/`,
-      OG_IMAGE: ogImage,
-      SCHEMA: projectDetailSchema(project),
+    const categorySections = categories.map((cat, idx) => {
+      const catInfo = t.categories?.[cat.id] || cat;
+      const items = projects.filter((p) => p.category === cat.id && p.status !== 'Prototype' && p.status !== 'Internal');
+      const cardsHtml = items.length
+        ? items.map((p) => renderProjectCard(p, categoryMap, t, projectsBase)).join('')
+        : `<p class="section-intro">${escapeHtml(t.experimentsIntro)}</p>`;
+      const bgClass = idx % 2 === 0 ? 'section-plain' : 'section-surface';
+      return `<section class="section ${bgClass}" id="cat-${escapeHtml(cat.id)}" data-project-section aria-labelledby="cat-${escapeHtml(cat.id)}-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <p class="kicker">${escapeHtml(t.categoryKicker)}</p>
+              <h2 id="cat-${escapeHtml(cat.id)}-title">${escapeHtml(catInfo.name)}</h2>
+              <p class="section-intro">${escapeHtml(catInfo.description)}</p>
+            </div>
+          </div>
+          <div class="projects-grid">${cardsHtml}</div>
+        </div>
+      </section>`;
+    }).join('\n');
+
+    const indexValues = {
+      LANG: lang,
+      OG_LOCALE: ogLocale,
+      TITLE: escapeHtml(t.pageTitle),
+      DESCRIPTION: escapeHtml(t.metaDescription),
+      CANONICAL: canonicalIndex,
+      SCHEMA: projectsCollectionSchema(featuredProjects),
       SITE_CSS: assets.css,
       SITE_JS: assets.js,
-      HEADER: header('en'),
-      FOOTER: footer('en'),
-      PROJECT_NAME: escapeHtml(project.name),
-      CATEGORY_NAME: escapeHtml(categoryName),
-      STATUS: escapeHtml(project.status),
-      STATUS_CLASS: statusBadgeClass(project.status),
-      SHORT_DESCRIPTION: escapeHtml(project.shortDescription),
-      FACTS_HTML: facts.join(''),
-      COVER_HTML: coverHtml,
-      DETAIL_SECTIONS: sections.join(''),
-      TAGS: (project.technologies || []).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join(''),
-      ACTION_LINKS: actionLinks.join('')
+      HEADER: header(lang),
+      FOOTER: footer(lang),
+      SKIP: escapeHtml(t.skip),
+      EYEBROW: escapeHtml(t.eyebrow),
+      HERO_TITLE: escapeHtml(t.heroTitle),
+      HERO_DESC: escapeHtml(t.heroDesc),
+      FILTER_ALL: escapeHtml(t.filterAll),
+      FILTER_LIVE: escapeHtml(t.filterLive),
+      FILTER_IN_DEV: escapeHtml(t.filterInDev),
+      FILTER_PROTOTYPE: escapeHtml(t.filterPrototype),
+      FILTER_INTERNAL: escapeHtml(t.filterInternal),
+      HIGHLIGHTS_KICKER: escapeHtml(t.highlightsKicker),
+      FEATURED_TITLE: escapeHtml(t.featuredTitle),
+      FEATURED_INTRO: escapeHtml(t.featuredIntro),
+      ANDROID_KICKER: escapeHtml(t.androidKicker),
+      ANDROID_TITLE: escapeHtml(t.androidTitle),
+      ANDROID_INTRO: escapeHtml(t.androidIntro),
+      EXPERIMENTS_KICKER: escapeHtml(t.experimentsKicker),
+      EXPERIMENTS_TITLE: escapeHtml(t.experimentsTitle),
+      EXPERIMENTS_INTRO: escapeHtml(t.experimentsIntro),
+      CONTACT_TITLE: escapeHtml(t.contactTitle),
+      CONTACT_DESC: escapeHtml(t.contactDesc),
+      CONTACT_BTN: escapeHtml(t.contactBtn),
+      CATEGORY_JUMP_LINKS: categoryJumpLinks,
+      FEATURED_CARDS: featuredProjects.map((p) => renderProjectCard(p, categoryMap, t, projectsBase)).join(''),
+      ANDROID_CARDS: androidApps.map((p) => renderProjectCard(p, categoryMap, t, projectsBase, { showPackage: true })).join(''),
+      CATEGORY_SECTIONS: categorySections,
+      PROTOTYPE_CARDS: prototypeProjects.map((p) => renderProjectCard(p, categoryMap, t, projectsBase)).join('')
     };
 
-    const detailOut = path.join(outputRoot, 'projects', project.slug, 'index.html');
-    await fs.mkdir(path.dirname(detailOut), { recursive: true });
-    await fs.writeFile(detailOut, replaceTokens(detailTemplate, detailValues));
+    const projectsIndexOut = path.join(outBase, 'index.html');
+    await fs.mkdir(path.dirname(projectsIndexOut), { recursive: true });
+    await fs.writeFile(projectsIndexOut, replaceTokens(indexTemplate, indexValues));
+
+    for (const project of detailProjects) {
+      const categoryName = t.categories?.[project.category]?.name || categoryMap.get(project.category)?.name || project.category;
+      const statusLabel = t.statuses?.[project.status] || project.status;
+      const d = project.details || {};
+      const sections = [];
+      if (d.overview || project.fullDescription) {
+        sections.push(`<section><h2>${escapeHtml(t.overviewHeading)}</h2><p>${escapeHtml(d.overview || project.fullDescription)}</p></section>`);
+      }
+      if (d.problem) {
+        sections.push(`<section><h2>${escapeHtml(t.problemHeading)}</h2><p>${escapeHtml(d.problem)}</p></section>`);
+      }
+      if (d.solution) {
+        sections.push(`<section><h2>${escapeHtml(t.solutionHeading)}</h2><p>${escapeHtml(d.solution)}</p></section>`);
+      }
+      if (Array.isArray(d.features) && d.features.length) {
+        sections.push(`<section><h2>${escapeHtml(t.featuresHeading)}</h2><ul class="project-detail-list">${d.features.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}</ul></section>`);
+      }
+      if (d.architecture || (project.technologies && project.technologies.length)) {
+        const techText = project.technologies?.length ? `<p><strong>${escapeHtml(t.technologiesLabel)}:</strong> ${escapeHtml(project.technologies.join(', '))}</p>` : '';
+        const archText = d.architecture ? `<p>${escapeHtml(d.architecture)}</p>` : '';
+        sections.push(`<section><h2>${escapeHtml(t.techHeading)}</h2>${archText}${techText}</section>`);
+      }
+      sections.push(`<section><h2>${escapeHtml(t.statusHeading)}</h2><p>${escapeHtml(t.currentStatusPrefix)} <strong>${escapeHtml(statusLabel)}</strong> (${escapeHtml(project.projectType)}).${project.lastUpdated ? ` ${escapeHtml(t.lastUpdatedPrefix)} ${escapeHtml(project.lastUpdated)}.` : ''}</p></section>`);
+
+      const facts = [];
+      facts.push(`<span><strong>${escapeHtml(t.typeLabel)}:</strong> ${escapeHtml(project.projectType)}</span>`);
+      if (project.role) facts.push(`<span><strong>${escapeHtml(t.roleLabel)}:</strong> ${escapeHtml(project.role)}</span>`);
+      if (project.platforms?.length) facts.push(`<span><strong>${escapeHtml(t.platformsLabel)}:</strong> ${escapeHtml(project.platforms.join(', '))}</span>`);
+      if (project.packageId) facts.push(`<span><strong>${escapeHtml(t.packageLabel)}:</strong> <code>${escapeHtml(project.packageId)}</code></span>`);
+
+      const actionLinks = [];
+      if (project.liveUrl) {
+        const isExt = project.liveUrl.startsWith('http');
+        actionLinks.push(`<a class="btn btn-primary" href="${escapeHtml(project.liveUrl)}"${isExt ? ' target="_blank" rel="noopener noreferrer"' : ''}>${escapeHtml(t.visitWebsite)}</a>`);
+      }
+      if (project.playStoreUrl) {
+        actionLinks.push(`<a class="btn btn-primary" href="${escapeHtml(project.playStoreUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.googlePlay)}</a>`);
+      }
+      if (project.caseStudyUrl) {
+        const csUrl = project.caseStudyUrl.replace(/^\/en\//, `/${lang}/`);
+        actionLinks.push(`<a class="btn btn-secondary" href="${escapeHtml(csUrl)}">${escapeHtml(t.readCaseStudy)}</a>`);
+      }
+
+      const coverHtml = project.coverImage
+        ? `<figure class="article-cover wrap"><img src="${escapeHtml(project.coverImage)}" alt="${escapeHtml(project.name)}" width="1600" height="900" decoding="async" fetchpriority="high"></figure>`
+        : '';
+      const ogImage = project.coverImage
+        ? `${CANONICAL_ORIGIN}${project.coverImage}`
+        : `${CANONICAL_ORIGIN}/images/ventures/portfolio-og.webp`;
+
+      const detailValues = {
+        LANG: lang,
+        OG_LOCALE: ogLocale,
+        SLUG: project.slug,
+        TITLE: `${escapeHtml(project.name)} | Minh Triết`,
+        DESCRIPTION: escapeHtml(project.shortDescription),
+        CANONICAL: `${CANONICAL_ORIGIN}${projectsBase}${project.slug}/`,
+        OG_IMAGE: ogImage,
+        SCHEMA: projectDetailSchema(project),
+        SITE_CSS: assets.css,
+        SITE_JS: assets.js,
+        HEADER: header(lang),
+        FOOTER: footer(lang),
+        SKIP: escapeHtml(t.skip),
+        HOME_LABEL: escapeHtml(t.homeLabel),
+        PROJECTS_LABEL: escapeHtml(t.projectsLabel),
+        PROJECTS_BASE: projectsBase,
+        PROJECT_NAME: escapeHtml(project.name),
+        CATEGORY_NAME: escapeHtml(categoryName),
+        STATUS_LABEL: escapeHtml(statusLabel),
+        STATUS_CLASS: statusBadgeClass(project.status),
+        SHORT_DESCRIPTION: escapeHtml(project.shortDescription),
+        FACTS_HTML: facts.join(''),
+        COVER_HTML: coverHtml,
+        DETAIL_SECTIONS: sections.join(''),
+        TAGS: (project.technologies || []).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join(''),
+        ACTION_LINKS: actionLinks.join(''),
+        BACK_TO_PROJECTS: escapeHtml(t.backToProjects)
+      };
+
+      const detailOut = path.join(outBase, project.slug, 'index.html');
+      await fs.mkdir(path.dirname(detailOut), { recursive: true });
+      await fs.writeFile(detailOut, replaceTokens(detailTemplate, detailValues));
+    }
   }
   return detailProjects;
 }

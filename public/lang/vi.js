@@ -5,7 +5,6 @@ window.translations_vi = {
   "brand_tag": "minhtriet.online",
   "brand_name": "Nguyễn Minh Triết",
   "avatar_alt": "Chân dung Nguyễn Minh Triết",
-
   "nav_about": "Giới thiệu",
   "nav_experience": "Kinh nghiệm",
   "nav_projects": "Dự án",
@@ -14,11 +13,9 @@ window.translations_vi = {
   "nav_contact": "Liên hệ",
   "nav_cv": "CV",
   "nav_updates": "Cập nhật",
-
   "cv_en_download": "Tải CV Tiếng Anh",
   "cv_vi_download": "Tải CV Tiếng Việt",
   "cv_online_link": "CV Trực tuyến",
-
   "hero_kicker": "VẬN HÀNH KINH DOANH · QUẢN LÝ DỰ ÁN · HỆ THỐNG SỐ",
   "hero_title": "Chuyển hóa nhu cầu kinh doanh thành quy trình rõ ràng và hệ thống thực tiễn.",
   "hero_badge": "Vận hành Kinh doanh & Chuyển đổi Số",
@@ -32,7 +29,6 @@ window.translations_vi = {
   "hero_cta_cv": "Xem CV",
   "hero_cta_projects": "Dự án Tiêu biểu",
   "hero_cta_contact": "Liên hệ",
-
   "sb_snapshot_title": "Tổng quan Hồ sơ",
   "sb_focus_lbl": "Trọng tâm",
   "sb_status_lbl": "Trạng thái",
@@ -44,7 +40,6 @@ window.translations_vi = {
   "sb_strengths_title": "Năng lực Cốt lõi",
   "sb_apps_title": "Hệ thống Đang vận hành",
   "sb_links_title": "Liên kết Liên quan",
-
   "about_kicker": "Giới thiệu",
   "about_title": "Kinh doanh → Vận hành → Công nghệ.",
   "about_intro": "Cách tiếp cận của tôi bắt đầu từ việc hiểu đúng bài toán kinh doanh, cấu trúc yêu cầu rõ ràng và thiết kế quy trình, hệ thống thực tiễn để đội ngũ có thể áp dụng ngay trong vận hành hằng ngày.",
@@ -55,7 +50,6 @@ window.translations_vi = {
   "about_cap2_text": "Thiết kế quy trình AS-IS/TO-BE, phân quyền vai trò, mô hình dữ liệu và kiến trúc hệ thống sát với thực tế vận hành.",
   "about_cap3_title": "3. Triển khai & Bàn giao",
   "about_cap3_text": "Điều phối thực thi liên phòng ban, dẫn dắt kiểm thử UAT, đào tạo người dùng và đánh giá hiệu quả vận hành.",
-
   "exp_kicker": "Kinh nghiệm Làm việc",
   "exp_title": "Dấu ấn Vận hành, Điều phối Dự án & Quản lý.",
   "experience_intro": "Kinh nghiệm xuyên suốt từ vận hành kinh doanh, phát triển sản phẩm số, điều phối liên phòng ban đến quản lý đối tác qua các lĩnh vực giáo dục, dịch vụ khách hàng, F&B và dịch vụ xuyên biên giới.",
@@ -64,7 +58,6 @@ window.translations_vi = {
   "exp_collapse": "Thu gọn",
   "exp_expand_all": "Mở rộng tất cả",
   "exp_collapse_all": "Thu gọn tất cả",
-
   "e2_company": "IVS JSC · Đồng sáng lập / CEO & Điều hành Sản phẩm",
   "e2_role": "Quản lý Vận hành, Dự án & Sản phẩm Số",
   "e2_desc": "Điều hành vận hành doanh nghiệp, đội ngũ liên phòng ban, triển khai công nghệ và phát triển đối tác cho các sáng kiến giáo dục và hệ thống số.",
@@ -72,59 +65,49 @@ window.translations_vi = {
   "e2_li2": "Chuẩn hóa quy trình vận hành, phân quyền theo vai trò, mô hình dữ liệu, dashboard, user stories, tiêu chí nghiệm thu và mức độ ưu tiên phát hành.",
   "e2_li3": "Điều phối các bộ phận kinh doanh, vận hành, nội dung và kỹ thuật xuyên suốt từ khảo sát, kiểm thử UAT, đào tạo người dùng đến triển khai bàn giao.",
   "e2_li4": "Quản lý phát triển đối tác, chương trình hợp tác trường học và đồng bộ vận hành giữa các đơn vị dịch vụ và công nghệ.",
-
   "e1_role": "Vận hành Số & Điều phối Dự án Từ xa",
   "e1_desc": "Quản lý vận hành số từ xa, quy trình tiếp nhận khách hàng và điều phối công việc xuyên biên giới cho doanh nghiệp xây dựng tại Hoa Kỳ.",
   "e1_li1": "Chuẩn hóa quy trình tiếp nhận yêu cầu, báo giá, đặt lịch và chăm sóc khách hàng từ xa nhằm nâng cao tính nhất quán trong phản hồi.",
   "e1_li2": "Điều phối website, hồ sơ số, tài liệu quy trình và tiến độ bàn giao cùng các bên liên quan tại Hoa Kỳ.",
   "e1_li3": "Triển khai tự động hóa giao tiếp số và duy trì báo cáo vận hành qua các kênh trực tuyến.",
-
   "e3_role": "Trưởng bộ phận Phát triển Thị trường & Trưởng Dự án",
   "e3_desc": "Xây dựng mạng lưới hợp tác B2B/trường học và dẫn dắt dự án IELTS Station từ nghiên cứu thị trường, thiết kế mô hình vận hành đến ra mắt.",
   "e3_li1": "Thiết lập và ký kết gần 50 hợp tác trường học tại Đồng Nai trong 10 tháng, quản lý toàn bộ quy trình từ khảo sát nhu cầu đến ký kết MOU.",
   "e3_li2": "Dẫn dắt dự án IELTS Station từ nghiên cứu thị trường, thiết kế mô hình vận hành đến triển khai, ra mắt và phối hợp liên phòng ban.",
   "e3_li3": "Điều phối các chương trình hợp tác nhà trường – doanh nghiệp, sự kiện học thuật và vận hành thị trường địa phương.",
-
   "e4_role": "Quản lý Phát triển Kinh doanh & Vận hành Sự kiện",
   "e4_desc": "Quản lý mạng lưới đối tác B2B, quy trình đặt chỗ, đóng gói dịch vụ và điều phối vận hành sự kiện công suất cao mùa cao điểm.",
   "e4_li1": "Xây dựng mạng lưới hơn 200 đối tác du lịch – lữ hành, tinh gọn quy trình đặt dịch vụ và thiết kế các gói sản phẩm phân khúc.",
   "e4_li2": "Điều phối vận hành mùa cao điểm phục vụ khoảng 15.000 lượt khách trong 3 tháng mà vẫn đảm bảo tiêu chuẩn dịch vụ.",
   "e4_li3": "Chuẩn hóa quy trình phục vụ (SOP) và quy trình phối hợp đối tác đáp ứng công suất theo mùa.",
-
   "e5_company": "TUK TUK: Tea - Pizza & Beer · Đồng sáng lập",
   "e5_role": "Quản lý Vận hành Đa chi nhánh & Chuỗi cung ứng",
   "e5_desc": "Quản lý vận hành F&B tại 4 chi nhánh, chuẩn hóa thu mua, tồn kho, quy trình POS và kiểm soát chi phí.",
   "e5_li1": "Đồng sáng lập và điều hành chuỗi F&B 4 chi nhánh, chuẩn hóa quy trình thu mua, theo dõi tồn kho, vận hành POS và kiểm soát chi phí.",
   "e5_li2": "Quản lý lịch làm việc đội ngũ tuyến đầu, đảm bảo chất lượng dịch vụ và vận hành hằng ngày tại các chi nhánh.",
   "e5_li3": "Áp dụng kiểm soát hao hụt tồn kho và chuẩn hóa quy trình vận hành đồng bộ giữa các điểm bán.",
-
   "e6_company": "The Grand Ho Tram & VietJet Air",
   "e6_role": "Quản lý Chương trình Khách hàng Thân thiết & Tiếp viên Hàng không",
   "e6_desc": "Rèn luyện kỷ luật vận hành, quản lý chương trình thành viên và phối hợp liên bộ phận theo tiêu chuẩn dịch vụ khách sạn và hàng không quốc tế.",
   "e6_li1": "Quản lý vận hành chương trình khách hàng thân thiết (Rewards) và dịch vụ khách hàng cao cấp theo tiêu chuẩn quốc tế.",
   "e6_li2": "Xây dựng kỷ luật vận hành chặt chẽ, tuân thủ SOP và phối hợp nhóm hiệu quả dưới áp lực cao.",
   "e6_li3": "Thực thi tuân thủ an toàn, giao tiếp đa văn hóa và xử lý tình huống nhanh trong vận hành hàng không.",
-
   "projects_kicker": "Dự án Tiêu biểu & Case Studies",
   "projects_title": "Hệ thống Thực tiễn Xây dựng từ Bài toán Vận hành.",
   "projects_intro": "Các dự án trọng tâm thể hiện năng lực phân tích nghiệp vụ, thiết kế quy trình, điều phối liên phòng ban và triển khai hệ thống thực tế. Trạng thái từng dự án được phân tách minh bạch, không phóng đại số liệu.",
-
   "lbl_problem": "Bài toán Nghiệp vụ",
   "lbl_role": "Vai trò",
   "lbl_arch": "Kiến trúc Giải pháp",
   "lbl_tech": "Công nghệ",
   "lbl_impl": "Triển khai",
   "lbl_status": "Trạng thái Thực tế",
-
   "status_production": "Hệ thống Production",
   "status_active_sys": "Đang vận hành",
   "status_active_internal": "Đang hoạt động / Nội bộ & Hệ sinh thái",
   "status_mvp_prod": "MVP / Đang phát triển",
-
   "btn_open_system": "Mở Hệ thống Thực tế ↗",
   "btn_view_tool": "Xem Không gian AI →",
   "read_full_case": "Đọc chi tiết case study →",
-
   "p1_eyebrow": "Nền tảng Vận hành & Quản lý Giáo dục",
   "p1_title": "1. CenterCare",
   "p1_overview": "Nền tảng quản lý và vận hành tập trung cho trung tâm giáo dục, đồng bộ hồ sơ học viên, lịch học, điểm danh, theo dõi học phí, điều phối giáo viên và báo cáo quản trị.",
@@ -134,7 +117,6 @@ window.translations_vi = {
   "p1_tech": "React.js, TypeScript, Firebase (Auth, Firestore, Hosting), Google Cloud.",
   "p1_impl": "Triển khai theo từng giai đoạn phát hành từ quản lý hồ sơ lớp/học viên cốt lõi, quy trình điểm danh & học phí đến hệ thống báo cáo có nghiệm thu UAT.",
   "p1_result": "Đã triển khai thành ứng dụng web vận hành thực tế (center.ivslearning.io.vn) hỗ trợ công tác quản trị hằng ngày tại trung tâm.",
-
   "p2_eyebrow": "Hệ thống Quản lý Kho & Tồn kho",
   "p2_title": "2. WMS by IVS",
   "p2_overview": "Hệ thống quản lý kho và kiểm soát tồn kho được thiết kế nhằm chuẩn hóa theo dõi nhập/xuất hàng hóa, quản lý mã SKU và truy xuất lịch sử tồn kho.",
@@ -144,7 +126,6 @@ window.translations_vi = {
   "p2_tech": "React.js, TypeScript, Firebase Realtime/Firestore, Cloud Hosting.",
   "p2_impl": "Xây dựng xoay quanh các luồng nghiệp vụ nhập kho, xuất kho và kiểm kê nhằm giảm thao tác nhập liệu thủ công cho nhân sự kho.",
   "p2_result": "Ứng dụng web đang hoạt động (wms-byivs.web.app) với dashboard và quy trình kiểm soát tồn kho trực tiếp; mã nguồn duy trì tại ivsjsc/wms-byivs.",
-
   "p3_eyebrow": "Trí tuệ Kinh doanh & Tự động hóa Ứng dụng AI",
   "p3_title": "3. Aivy AI",
   "p3_overview": "Sáng kiến trợ lý AI ứng dụng, không gian tri thức và tự động hóa quy trình hỗ trợ các tác vụ vận hành lặp lại, soạn thảo tài liệu và hỗ trợ ra quyết định.",
@@ -154,7 +135,6 @@ window.translations_vi = {
   "p3_tech": "LLM / Generative AI APIs, TypeScript, React.js, Serverless Cloud Functions.",
   "p3_impl": "Triển khai từng bước thành các công cụ tăng năng suất nội bộ và module AI hỗ trợ (gồm Aivy Architect và các tiện ích workflow) trong công việc hằng ngày.",
   "p3_result": "Sáng kiến nội bộ và hệ sinh thái đang hoạt động với bộ công cụ thực tế (bao gồm /ivs-aitool.html và ivsjsc/aivy-architect).",
-
   "p4_eyebrow": "Nền tảng Quản lý Học tập & Chăm sóc Học viên",
   "p4_title": "4. LearningCare",
   "p4_overview": "Nền tảng quản lý học tập và kết nối phụ huynh – học viên, đồng bộ tiến độ lớp học, lịch sử điểm danh, bài tập và lộ trình học tập.",
@@ -164,7 +144,6 @@ window.translations_vi = {
   "p4_tech": "React.js, TypeScript, Firebase, Cloud Storage & Authentication.",
   "p4_impl": "Thiết kế đồng bộ cùng CenterCare và ELearners LMS để mọi cập nhật vận hành được phản ánh trực tiếp tới học viên và phụ huynh.",
   "p4_result": "Nền tảng đang hoạt động và được duy trì trong bộ giải pháp học tập của IVS (github.com/ivsjsc/learningcare).",
-
   "p5_eyebrow": "Hệ thống Xác thực Số & Nhật ký Kiểm tra",
   "p5_title": "5. QRVerified",
   "p5_overview": "Hệ thống xác thực và tin cậy số quản lý vòng đời mã QR, trạng thái kích hoạt, nhật ký quét mã, dấu vết kiểm tra và trang tra cứu công khai.",
@@ -174,7 +153,6 @@ window.translations_vi = {
   "p5_tech": "TypeScript, Firebase / Serverless Functions, định danh Microsoft Entra Verified ID, mã hóa QR.",
   "p5_impl": "Cấu trúc như một phân hệ tin cậy cốt lõi trong kiến trúc IVS Trust Platform, tách biệt quyền kiểm soát của đơn vị phát hành với trang xác thực công khai.",
   "p5_result": "Phiên bản MVP / đang tiếp tục phát triển trong nền tảng tin cậy số (github.com/ivsjsc/ivs-trust-platform).",
-
   "products_kicker": "Danh mục Hệ thống & Sáng kiến Mở rộng",
   "products_title": "Các Hệ thống Khác, Sáng kiến Vận hành & Thử nghiệm R&D",
   "products_intro": "Khám phá thêm các ứng dụng thực tế, sáng kiến vận hành kinh doanh và nguyên mẫu R&D đa lĩnh vực.",
@@ -188,7 +166,6 @@ window.translations_vi = {
   "cat_ai": "AI & Tự động hóa",
   "cat_trust": "Xác thực & Thương mại",
   "cat_community": "Cộng đồng & Nền tảng",
-
   "strength_kicker": "Kỹ năng & Chuyên môn",
   "strength_title": "Năng lực Cốt lõi về Kinh doanh, Vận hành & Hệ thống.",
   "strength_note": "Năng lực thực chiến được tích lũy qua quản lý vận hành trực tiếp, phân tích nghiệp vụ và triển khai công nghệ.",
@@ -222,7 +199,6 @@ window.translations_vi = {
   "skill6_i2": "Tích hợp quy trình AI / LLM & khái niệm RAG",
   "skill6_i3": "Tự động hóa quy trình nghiệp vụ (BPA)",
   "skill6_i4": "Tự động hóa giao tiếp số & báo cáo vận hành",
-
   "edu_kicker": "Học vấn & Chứng chỉ",
   "edu_title": "Bằng cấp Học thuật & Học tập Liên tục.",
   "edu_note": "Các văn bằng đại học chính quy về Quản trị Kinh doanh và Ngôn ngữ Anh, kết hợp chứng chỉ quản lý và các lộ trình học tập công nghệ.",
@@ -251,7 +227,6 @@ window.translations_vi = {
   "edu_cert_li1": "LinkedIn Learning: phân tích nghiệp vụ, năng suất số, điều phối dự án và giao tiếp chuyên nghiệp.",
   "edu_cert_li2": "Alibaba Cloud: kiến trúc nền tảng đám mây, dịch vụ hạ tầng và tư duy cloud-native.",
   "edu_cert_li3": "Microsoft Learn: định danh số (Entra Verified ID), nền tảng bảo mật, tự động hóa và quy trình doanh nghiệp ứng dụng AI.",
-
   "contact_title": "Sẵn sàng cho Cơ hội Toàn thời gian",
   "contact_note": "Sẵn sàng đảm nhận các vị trí toàn thời gian về Vận hành Kinh doanh, Quản lý Dự án, Phân tích Nghiệp vụ, Hệ thống Kinh doanh và Chuyển đổi Số tại Đồng Nai & TP. Hồ Chí Minh.",
   "contact_box1": "Liên hệ Trực tiếp",
@@ -260,7 +235,6 @@ window.translations_vi = {
   "lbl_phone": "Điện thoại / Zalo:",
   "lbl_location": "Khu vực:",
   "lbl_availability": "Trạng thái:",
-
   "updates_kicker": "Ghi chép & Bài viết Chuyên môn",
   "updates_title": "Ghi chép về Vận hành & Hệ thống.",
   "updates_intro": "Các bài viết phân tích sâu về thiết kế quy trình, bài toán sản phẩm và quyết định triển khai hệ thống.",
@@ -271,5 +245,6 @@ window.translations_vi = {
   "update_tech_title": "IVS TECH: Xây dựng Hệ thống Số cho Vận hành Thực tế",
   "update_tech_desc": "Định vị rõ ràng hơn từ website đơn lẻ sang các hệ thống được thiết kế xoay quanh quy trình thực tế.",
   "read_update": "Đọc bài viết →",
-  "footer_text": "Hồ sơ nghề nghiệp của Nguyễn Minh Triết — Vận hành Kinh doanh, Quản lý Dự án & Chuyển đổi Số."
+  "footer_text": "Hồ sơ nghề nghiệp của Nguyễn Minh Triết — Vận hành Kinh doanh, Quản lý Dự án & Chuyển đổi Số.",
+  "btn_view_full_portfolio": "Xem toàn bộ Dự án →"
 };

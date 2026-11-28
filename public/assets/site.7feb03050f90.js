@@ -72,7 +72,8 @@
     const slug = document.body.dataset.pageSlug;
     if (type === 'update-article' && slug) return `/${lang}/updates/${slug}/`;
     if (type === 'updates-index') return `/${lang}/updates/`;
-    if (type === 'projects-index' || type === 'project-detail') return location.pathname;
+    if (type === 'project-detail' && slug) return `/${lang}/projects/${slug}/`;
+    if (type === 'projects-index') return `/${lang}/projects/`;
     return `/${lang}/`;
   };
 

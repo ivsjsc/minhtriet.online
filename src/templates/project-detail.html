@@ -15,7 +15,7 @@
   <meta property="og:image" content="{{OG_IMAGE}}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:locale" content="{{OG_LOCALE}}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{TITLE}}">
   <meta name="twitter:description" content="{{DESCRIPTION}}">
@@ -38,19 +38,19 @@
   </script>
 </head>
 <body data-page-lang="{{LANG}}" data-page-type="project-detail" data-page-slug="{{SLUG}}">
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">{{SKIP}}</a>
   {{HEADER}}
   <main id="main">
     <article class="article-shell">
       <header class="article-header wrap-narrow">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="/en/">Home</a><span aria-hidden="true">/</span>
-          <a href="/projects/">Projects</a><span aria-hidden="true">/</span>
+          <a href="/{{LANG}}/">{{HOME_LABEL}}</a><span aria-hidden="true">/</span>
+          <a href="{{PROJECTS_BASE}}">{{PROJECTS_LABEL}}</a><span aria-hidden="true">/</span>
           <span aria-current="page">{{PROJECT_NAME}}</span>
         </nav>
         <div class="project-detail-meta-top">
           <span class="eyebrow">{{CATEGORY_NAME}}</span>
-          <span class="status-badge {{STATUS_CLASS}}">{{STATUS}}</span>
+          <span class="status-badge {{STATUS_CLASS}}">{{STATUS_LABEL}}</span>
         </div>
         <h1>{{PROJECT_NAME}}</h1>
         <p class="article-deck">{{SHORT_DESCRIPTION}}</p>
@@ -64,7 +64,7 @@
         <div class="tag-list">{{TAGS}}</div>
         <div class="project-detail-actions">
           {{ACTION_LINKS}}
-          <a class="text-link" href="/projects/">← Back to Projects</a>
+          <a class="text-link" href="{{PROJECTS_BASE}}">{{BACK_TO_PROJECTS}}</a>
         </div>
       </footer>
     </article>
