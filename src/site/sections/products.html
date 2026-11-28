@@ -1,97 +1,76 @@
 <!-- PRODUCTS PORTFOLIO SECTION -->
-<section class="section" id="products" aria-labelledby="products-title" data-en-vi-content>
-  <div class="wrap">
-    <div class="section-heading">
-      <div>
-        <p class="kicker" data-i18n="products_kicker">Master Product &amp; Initiative Portfolio</p>
-        <h2 id="products-title" data-i18n="products_title">Danh mục Sản phẩm &amp; Dự án Tiêu biểu</h2>
-      </div>
+<section class="card feed-section" id="products" aria-labelledby="products-title" data-en-vi-content>
+  <div class="section-heading">
+    <div>
+      <p class="kicker" data-i18n="products_kicker">Master Product &amp; Initiative Portfolio</p>
+      <h2 id="products-title" data-i18n="products_title">Danh mục Sản phẩm &amp; Dự án Tiêu biểu</h2>
       <p class="section-intro" data-i18n="products_intro">Tổng hợp toàn bộ các sản phẩm phần mềm số, giải pháp SaaS/EdTech/AI, nền tảng tin cậy và các dự án chuyển đổi số / vận hành kinh doanh thực tế.</p>
     </div>
-
-    <!-- Tier Navigation Tabs -->
-    <div class="portfolio-tabs-container">
-      <div class="portfolio-tabs" role="tablist" aria-label="Portfolio Categories">
-        <button class="portfolio-tab active" type="button" role="tab" aria-selected="true" data-portfolio-tab="featured" id="tab-featured" aria-controls="panel-portfolio" data-i18n="tab_featured">
-          <i class="fa-solid fa-star" aria-hidden="true"></i> Featured Tech Products
-        </button>
-        <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-portfolio-tab="business" id="tab-business" aria-controls="panel-portfolio" data-i18n="tab_business">
-          <i class="fa-solid fa-briefcase" aria-hidden="true"></i> Business &amp; Operations
-        </button>
-        <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-portfolio-tab="full" id="tab-full" aria-controls="panel-portfolio" data-i18n="tab_full">
-          <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Ecosystem Catalog (30+)
-        </button>
-        <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-portfolio-tab="labs" id="tab-labs" aria-controls="panel-portfolio" data-i18n="tab_labs">
-          <i class="fa-solid fa-flask" aria-hidden="true"></i> Labs &amp; R&amp;D Prototypes
-        </button>
-      </div>
-    </div>
-
-    <!-- Category Filter Controls (Shown primarily for Ecosystem Catalog) -->
-    <div class="portfolio-category-filter hidden" id="portfolioCategoryFilter">
-      <span class="filter-label" data-i18n="filter_label"><i class="fa-solid fa-filter"></i> Lọc theo nhóm:</span>
-      <button class="category-btn active" type="button" data-category="all" data-i18n="cat_all">Tất cả</button>
-      <button class="category-btn" type="button" data-category="EdTech & SaaS" data-i18n="cat_edtech">EdTech &amp; SaaS</button>
-      <button class="category-btn" type="button" data-category="AI & Automation" data-i18n="cat_ai">AI &amp; Automation</button>
-      <button class="category-btn" type="button" data-category="Trust & Commerce" data-i18n="cat_trust">Trust &amp; Commerce</button>
-      <button class="category-btn" type="button" data-category="Community & Platforms" data-i18n="cat_community">Community &amp; Platforms</button>
-    </div>
-
-    <!-- Dynamic Portfolio Container Grid -->
-    <div class="grid-2 portfolio-grid" id="portfolioContainer" role="tabpanel" aria-labelledby="tab-featured">
-      <!-- Dynamic content rendered by JS from PROJECT_PORTFOLIO_MASTER.json -->
-    </div>
   </div>
+
+  <div class="portfolio-tabs" role="tablist" aria-label="Portfolio Categories">
+    <button class="portfolio-tab active" type="button" role="tab" aria-selected="true" data-portfolio-tab="featured" id="tab-featured" aria-controls="portfolioContainer" data-i18n="tab_featured">Featured Tech Products</button>
+    <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-portfolio-tab="business" id="tab-business" aria-controls="portfolioContainer" data-i18n="tab_business">Business &amp; Operations</button>
+    <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-portfolio-tab="full" id="tab-full" aria-controls="portfolioContainer" data-i18n="tab_full">Ecosystem Catalog (30+)</button>
+    <button class="portfolio-tab" type="button" role="tab" aria-selected="false" data-portfolio-tab="labs" id="tab-labs" aria-controls="portfolioContainer" data-i18n="tab_labs">Labs &amp; R&amp;D Prototypes</button>
+  </div>
+
+  <div class="portfolio-category-filter hidden" id="portfolioCategoryFilter">
+    <span class="filter-label" data-i18n="filter_label">Lọc theo nhóm:</span>
+    <button class="category-btn active" type="button" data-category="all" data-i18n="cat_all">Tất cả</button>
+    <button class="category-btn" type="button" data-category="EdTech & SaaS" data-i18n="cat_edtech">EdTech &amp; SaaS</button>
+    <button class="category-btn" type="button" data-category="AI & Automation" data-i18n="cat_ai">AI &amp; Automation</button>
+    <button class="category-btn" type="button" data-category="Trust & Commerce" data-i18n="cat_trust">Trust &amp; Commerce</button>
+    <button class="category-btn" type="button" data-category="Community & Platforms" data-i18n="cat_community">Community &amp; Platforms</button>
+  </div>
+
+  <div class="portfolio-grid" id="portfolioContainer" role="tabpanel" aria-labelledby="tab-featured"></div>
 </section>
 
 <!-- RECOMMENDED MANAGEMENT APPS -->
-<section class="section section-tint" id="management-apps" aria-labelledby="management-apps-title">
-  <div class="wrap">
-    <div class="section-heading">
-      <div>
-        <p class="kicker">IVS Management Apps</p>
-        <h2 id="management-apps-title">Ứng dụng quản lý đề xuất</h2>
-      </div>
-      <p class="section-intro">Selected management applications for business, restaurant, warehouse and education operations · Các ứng dụng quản lý thực tế cho kinh doanh, nhà hàng, kho và trung tâm giáo dục.</p>
-    </div>
-
-    <div class="grid-2">
-      <article class="card content-card">
-        <img src="https://bled.ivstech.store/logo.png" alt="BLedger — Sổ Kinh Doanh logo" width="64" height="64" loading="lazy" style="width:64px;height:64px;object-fit:contain;border-radius:14px;margin-bottom:18px">
-        <p class="eyebrow">Business Operations</p>
-        <h3>BLedger — Sổ Kinh Doanh</h3>
-        <p>Sales, inventory, cash flow, debt and daily closing · Bán hàng, kho, dòng tiền, công nợ và đóng sổ ngày.</p>
-        <div class="tag-list"><span class="tag">Sales</span><span class="tag">Inventory</span><span class="tag">Cash Flow</span></div>
-        <div class="card-actions"><a class="btn btn-primary" href="https://bled.ivstech.store/?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=bledger" target="_blank" rel="noopener noreferrer">Open BLedger</a></div>
-      </article>
-
-      <article class="card content-card">
-        <img src="https://booking-ops.web.app/images/logo.png" alt="Booking Ops logo" width="64" height="64" loading="lazy" style="width:64px;height:64px;object-fit:contain;border-radius:14px;margin-bottom:18px">
-        <p class="eyebrow">Restaurant Operations</p>
-        <h3>Booking Ops</h3>
-        <p>Group booking, table, order, kitchen and cashier operations · Booking khách đoàn, bàn, order, bếp và thu ngân.</p>
-        <div class="tag-list"><span class="tag">Booking</span><span class="tag">Order</span><span class="tag">POS Ops</span></div>
-        <div class="card-actions"><a class="btn btn-primary" href="https://booking-ops.web.app/?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=booking_ops" target="_blank" rel="noopener noreferrer">Open Booking Ops</a></div>
-      </article>
-
-      <article class="card content-card">
-        <img src="https://wms-byivs.web.app/icons/icon-48.png" alt="WMS by IVS logo" width="64" height="64" loading="lazy" style="width:64px;height:64px;object-fit:contain;border-radius:14px;margin-bottom:18px">
-        <p class="eyebrow">Warehouse Management</p>
-        <h3>WMS by IVS</h3>
-        <p>Smart warehouse and stock-control workflows · Quản lý kho thông minh, tồn kho và luồng nhập xuất.</p>
-        <div class="tag-list"><span class="tag">Warehouse</span><span class="tag">Stock</span><span class="tag">Traceability</span></div>
-        <div class="card-actions"><a class="btn btn-primary" href="https://wms-byivs.web.app/dashboard?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=wms" target="_blank" rel="noopener noreferrer">Open WMS by IVS</a></div>
-      </article>
-
-      <article class="card content-card">
-        <img src="https://center.ivslearning.io.vn/logo-512.png" alt="CenterCare by IVS logo" width="64" height="64" loading="lazy" style="width:64px;height:64px;object-fit:contain;border-radius:14px;margin-bottom:18px">
-        <p class="eyebrow">Education Operations</p>
-        <h3>CenterCare by IVS</h3>
-        <p>Students, classes, schedules, tuition, attendance and center reporting · Học viên, lớp, lịch học, học phí, điểm danh và báo cáo.</p>
-        <div class="tag-list"><span class="tag">EdTech</span><span class="tag">Center Ops</span><span class="tag">Reporting</span></div>
-        <div class="card-actions"><a class="btn btn-primary" href="https://center.ivslearning.io.vn/login?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=centercare" target="_blank" rel="noopener noreferrer">Open CenterCare</a></div>
-      </article>
+<section class="card feed-section" id="management-apps" aria-labelledby="management-apps-title">
+  <div class="section-heading">
+    <div>
+      <p class="kicker">IVS Management Apps</p>
+      <h2 id="management-apps-title">Ứng dụng quản lý đề xuất</h2>
+      <p class="section-intro">Selected management applications for business, restaurant, warehouse and education operations.</p>
     </div>
   </div>
-</section>
+  <div class="grid-2">
+    <article class="card content-card">
+      <img class="app-logo" src="https://bled.ivstech.store/logo.png" alt="BLedger — Sổ Kinh Doanh logo" width="48" height="48" loading="lazy">
+      <p class="eyebrow">Business Operations</p>
+      <h3>BLedger — Sổ Kinh Doanh</h3>
+      <p>Sales, inventory, cash flow, debt and daily closing.</p>
+      <div class="tag-list"><span class="tag">Sales</span><span class="tag">Inventory</span><span class="tag">Cash Flow</span></div>
+      <div class="card-actions"><a class="btn btn-primary btn-sm" href="https://bled.ivstech.store/?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=bledger" target="_blank" rel="noopener noreferrer">Open BLedger ↗</a></div>
+    </article>
 
+    <article class="card content-card">
+      <img class="app-logo" src="https://booking-ops.web.app/images/logo.png" alt="Booking Ops logo" width="48" height="48" loading="lazy">
+      <p class="eyebrow">Restaurant Operations</p>
+      <h3>Booking Ops</h3>
+      <p>Group booking, table, order, kitchen and cashier operations.</p>
+      <div class="tag-list"><span class="tag">Booking</span><span class="tag">Order</span><span class="tag">POS Ops</span></div>
+      <div class="card-actions"><a class="btn btn-primary btn-sm" href="https://booking-ops.web.app/?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=booking_ops" target="_blank" rel="noopener noreferrer">Open Booking Ops ↗</a></div>
+    </article>
+
+    <article class="card content-card">
+      <img class="app-logo" src="https://wms-byivs.web.app/icons/icon-48.png" alt="WMS by IVS logo" width="48" height="48" loading="lazy">
+      <p class="eyebrow">Warehouse Management</p>
+      <h3>WMS by IVS</h3>
+      <p>Smart warehouse and stock-control workflows.</p>
+      <div class="tag-list"><span class="tag">Warehouse</span><span class="tag">Stock</span><span class="tag">Traceability</span></div>
+      <div class="card-actions"><a class="btn btn-primary btn-sm" href="https://wms-byivs.web.app/dashboard?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=wms" target="_blank" rel="noopener noreferrer">Open WMS by IVS ↗</a></div>
+    </article>
+
+    <article class="card content-card">
+      <img class="app-logo" src="https://center.ivslearning.io.vn/logo-512.png" alt="CenterCare by IVS logo" width="48" height="48" loading="lazy">
+      <p class="eyebrow">Education Operations</p>
+      <h3>CenterCare by IVS</h3>
+      <p>Students, classes, schedules, tuition, attendance and center reporting.</p>
+      <div class="tag-list"><span class="tag">EdTech</span><span class="tag">Center Ops</span><span class="tag">Reporting</span></div>
+      <div class="card-actions"><a class="btn btn-primary btn-sm" href="https://center.ivslearning.io.vn/login?utm_source=minhtriet.online&amp;utm_medium=portfolio&amp;utm_campaign=management_apps&amp;utm_content=centercare" target="_blank" rel="noopener noreferrer">Open CenterCare ↗</a></div>
+    </article>
+  </div>
+</section>

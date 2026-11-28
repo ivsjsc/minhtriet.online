@@ -1,9 +1,45 @@
 (() => {
+  const CANONICAL_ORIGIN = 'https://minhtriet-online.pages.dev';
   const supported = ['en', 'vi', 'de', 'es', 'fr', 'ja', 'ko', 'ru', 'th', 'zh'];
   const htmlLangMap = { zh: 'zh-Hans' };
-  const languageSelect = document.querySelector('[data-language-select]');
-  const menuButton = document.querySelector('[data-menu-button]');
-  const mobileNav = document.querySelector('[data-mobile-nav]');
+  const rootEl = document.documentElement;
+
+  /* 1. Adaptive Theme Controller (System / Light / Dark) */
+  const THEME_KEY = 'mt_theme';
+  const themeSelects = document.querySelectorAll('[data-theme-select]');
+  const mediaDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+  const readStoredTheme = () => {
+    try {
+      const saved = localStorage.getItem(THEME_KEY);
+      return ['system', 'light', 'dark'].includes(saved) ? saved : 'system';
+    } catch { return 'system'; }
+  };
+
+  const applyTheme = (mode, persist = false) => {
+    const valid = ['system', 'light', 'dark'].includes(mode) ? mode : 'system';
+    const resolved = valid === 'system' ? (mediaDark?.matches ? 'dark' : 'light') : valid;
+    rootEl.dataset.theme = resolved;
+    rootEl.dataset.themeMode = valid;
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', resolved === 'dark' ? '#1b1f23' : '#0a66c2');
+    themeSelects.forEach((sel) => { sel.value = valid; });
+    if (persist) {
+      try { localStorage.setItem(THEME_KEY, valid); } catch {}
+    }
+  };
+
+  applyTheme(readStoredTheme(), false);
+  themeSelects.forEach((sel) => sel.addEventListener('change', (e) => applyTheme(e.target.value, true)));
+  if (mediaDark) {
+    const onSystemChange = () => {
+      if ((rootEl.dataset.themeMode || 'system') === 'system') applyTheme('system', false);
+    };
+    if (mediaDark.addEventListener) mediaDark.addEventListener('change', onSystemChange);
+    else if (mediaDark.addListener) mediaDark.addListener(onSystemChange);
+  }
+
+  /* 2. Floating Action Buttons & Scroll-to-Top */
   const scrollTopBtn = document.getElementById('scrollTopBtn');
   const contactFab = document.getElementById('contactFab');
   const fabActions = contactFab?.closest('.fab-actions');
@@ -12,7 +48,6 @@
       const open = fabActions.classList.toggle('is-open');
       contactFab.setAttribute('aria-expanded', String(open));
       contactFab.setAttribute('aria-label', open ? 'Close social links' : 'Open social links');
-      contactFab.setAttribute('title', open ? 'Close social links' : 'Open social links');
     });
     fabActions.querySelectorAll('.fab-social-link').forEach((link) => link.addEventListener('click', () => {
       fabActions.classList.remove('is-open');
@@ -20,12 +55,13 @@
     }));
   }
   if (scrollTopBtn) {
-    const updateScrollTop = () => scrollTopBtn.classList.toggle('is-visible', window.scrollY > 300);
-    window.addEventListener('scroll', updateScrollTop, { passive: true });
-    updateScrollTop();
+    const onScroll = () => scrollTopBtn.classList.toggle('is-visible', window.scrollY > 300);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
     scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   }
 
+  /* 3. Localization & Language Switcher (Isolated from Theme) */
   const firstSegment = () => location.pathname.split('/').filter(Boolean)[0] || 'en';
   const currentLang = supported.includes(firstSegment())
     ? firstSegment()
@@ -34,9 +70,7 @@
   const targetForLanguage = (lang) => {
     const type = document.body.dataset.pageType;
     const slug = document.body.dataset.pageSlug;
-    if (type === 'update-article') {
-      return `/${lang}/updates/${slug}/`;
-    }
+    if (type === 'update-article' && slug) return `/${lang}/updates/${slug}/`;
     if (type === 'updates-index') return `/${lang}/updates/`;
     return `/${lang}/`;
   };
@@ -56,26 +90,26 @@
     if (document.body.dataset.pageType !== 'home') return;
     const english = await loadDictionary('en');
     const selected = lang === 'en' ? english : await loadDictionary(lang).catch(() => ({}));
-    document.querySelectorAll('[data-i18n]').forEach((element) => {
-      const key = element.dataset.i18n;
-      const englishOnly = lang !== 'en' && lang !== 'vi' && element.closest('[data-en-vi-content]');
-      const value = englishOnly ? english[key] : (selected[key] ?? english[key]);
-      if (typeof value === 'string') element.textContent = value;
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.dataset.i18n;
+      const enOnly = lang !== 'en' && lang !== 'vi' && el.closest('[data-en-vi-content]');
+      const value = enOnly ? english[key] : (selected[key] ?? english[key]);
+      if (typeof value === 'string') el.textContent = value;
     });
-    document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
-      const key = element.dataset.i18nAlt;
-      const englishOnly = lang !== 'en' && lang !== 'vi' && element.closest('[data-en-vi-content]');
-      const value = englishOnly ? english[key] : (selected[key] ?? english[key]);
-      if (typeof value === 'string') element.setAttribute('alt', value);
+    document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+      const key = el.dataset.i18nAlt;
+      const enOnly = lang !== 'en' && lang !== 'vi' && el.closest('[data-en-vi-content]');
+      const value = enOnly ? english[key] : (selected[key] ?? english[key]);
+      if (typeof value === 'string') el.setAttribute('alt', value);
     });
     const title = selected.page_title ?? english.page_title;
-    const description = selected.meta_description ?? english.meta_description;
+    const desc = selected.meta_description ?? english.meta_description;
     if (title) document.title = title;
-    if (description) {
-      document.querySelector('meta[name="description"]')?.setAttribute('content', description);
-      document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
+    if (desc) {
+      document.querySelector('meta[name="description"]')?.setAttribute('content', desc);
+      document.querySelector('meta[property="og:description"]')?.setAttribute('content', desc);
     }
-    const localizedUrl = `https://minhtriet.online/${lang}`;
+    const localizedUrl = `${CANONICAL_ORIGIN}/${lang}/`;
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', localizedUrl);
     document.querySelector('meta[property="og:url"]')?.setAttribute('content', localizedUrl);
     document.querySelectorAll('[data-localized-update]').forEach((link) => {
@@ -86,269 +120,174 @@
     });
   };
 
+  const languageSelect = document.querySelector('[data-language-select]');
   if (languageSelect) {
     languageSelect.value = currentLang;
-    languageSelect.addEventListener('change', (event) => {
-      const next = event.target.value;
-      try { localStorage.setItem('site_lang', next); } catch (_) {}
+    languageSelect.addEventListener('change', (e) => {
+      const next = e.target.value;
+      try { localStorage.setItem('site_lang', next); } catch {}
       location.assign(targetForLanguage(next));
     });
   }
 
+  /* 4. Mobile Navigation */
+  const menuButton = document.querySelector('[data-menu-button]');
+  const mobileNav = document.querySelector('[data-mobile-nav]');
   if (menuButton && mobileNav) {
     menuButton.addEventListener('click', () => {
       const open = menuButton.getAttribute('aria-expanded') === 'true';
       menuButton.setAttribute('aria-expanded', String(!open));
       mobileNav.classList.toggle('is-open', !open);
-      document.body.classList.toggle('menu-open', !open);
     });
-    mobileNav.addEventListener('click', (event) => {
-      if (!event.target.closest('a')) return;
+    mobileNav.addEventListener('click', (e) => {
+      if (!e.target.closest('a')) return;
       menuButton.setAttribute('aria-expanded', 'false');
       mobileNav.classList.remove('is-open');
-      document.body.classList.remove('menu-open');
     });
   }
 
-  document.documentElement.lang = htmlLangMap[currentLang] || currentLang;
+  rootEl.lang = htmlLangMap[currentLang] || currentLang;
   applyHomeLanguage(currentLang).catch(() => {});
 
-  // CV Dropdown Interactive Logic
-  document.querySelectorAll('.cv-dropdown').forEach((dropdown) => {
-    const btn = dropdown.querySelector('.btn-cv-dropdown');
+  /* 5. CV Dropdown */
+  const closeAllDropdowns = () => {
+    document.querySelectorAll('.cv-dropdown.is-open').forEach((dd) => {
+      dd.classList.remove('is-open');
+      dd.querySelector('.btn-cv-dropdown')?.setAttribute('aria-expanded', 'false');
+    });
+  };
+  document.querySelectorAll('.cv-dropdown').forEach((dd) => {
+    const btn = dd.querySelector('.btn-cv-dropdown');
     if (!btn) return;
-
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      const isOpen = dropdown.classList.contains('is-open');
-      document.querySelectorAll('.cv-dropdown.is-open').forEach((other) => {
-        if (other !== dropdown) {
-          other.classList.remove('is-open');
-          other.querySelector('.btn-cv-dropdown')?.setAttribute('aria-expanded', 'false');
-        }
-      });
-      dropdown.classList.toggle('is-open', !isOpen);
-      btn.setAttribute('aria-expanded', String(!isOpen));
+      const wasOpen = dd.classList.contains('is-open');
+      closeAllDropdowns();
+      dd.classList.toggle('is-open', !wasOpen);
+      btn.setAttribute('aria-expanded', String(!wasOpen));
     });
   });
+  document.addEventListener('click', (e) => { if (!e.target.closest('.cv-dropdown')) closeAllDropdowns(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAllDropdowns(); });
 
-  document.addEventListener('click', (e) => {
-    if (!e.target.closest('.cv-dropdown')) {
-      document.querySelectorAll('.cv-dropdown.is-open').forEach((dropdown) => {
-        dropdown.classList.remove('is-open');
-        dropdown.querySelector('.btn-cv-dropdown')?.setAttribute('aria-expanded', 'false');
-      });
-    }
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      document.querySelectorAll('.cv-dropdown.is-open').forEach((dropdown) => {
-        dropdown.classList.remove('is-open');
-        dropdown.querySelector('.btn-cv-dropdown')?.setAttribute('aria-expanded', 'false');
-      });
-    }
-  });
-
-  // Experience timeline accordion logic
-  const initTimelineAccordion = () => {
-    const cards = document.querySelectorAll('[data-exp-card]');
-    const toggleAllBtn = document.getElementById('toggleAllExpBtn');
-
-    if (!cards.length) return;
-
-    const getLang = () => document.documentElement.lang || currentLang || 'vi';
-
-    const updateLabel = (element, key) => {
-      if (!element) return;
-      element.setAttribute('data-i18n', key);
-      const lang = getLang() === 'vi' ? 'vi' : 'en';
-      const dict = (lang === 'vi' ? window.translations_vi : window.translations_en) || window[`translations_${currentLang}`] || {};
-      const fallbackText = {
-        exp_expand: lang === 'vi' ? 'Mở rộng' : 'Expand',
-        exp_collapse: lang === 'vi' ? 'Thu gọn' : 'Collapse',
-        exp_expand_all: lang === 'vi' ? 'Mở rộng tất cả' : 'Expand all',
-        exp_collapse_all: lang === 'vi' ? 'Thu gọn tất cả' : 'Collapse all'
+  /* 6. Experience Timeline Accordion */
+  const expCards = document.querySelectorAll('[data-exp-card]');
+  const toggleAllExpBtn = document.getElementById('toggleAllExpBtn');
+  if (expCards.length) {
+    const isVi = () => rootEl.lang.startsWith('vi') || currentLang === 'vi';
+    const labelFor = (key) => {
+      const vi = isVi();
+      const dict = (vi ? window.translations_vi : window.translations_en) || {};
+      const fb = {
+        exp_expand: vi ? 'Mở rộng' : 'Expand',
+        exp_collapse: vi ? 'Thu gọn' : 'Collapse',
+        exp_expand_all: vi ? 'Mở rộng tất cả' : 'Expand all',
+        exp_collapse_all: vi ? 'Thu gọn tất cả' : 'Collapse all'
       };
-      element.textContent = dict[key] || fallbackText[key] || '';
+      return dict[key] || fb[key] || '';
     };
-
-    const toggleCard = (card, forceState) => {
-      const header = card.querySelector('.timeline-card-header');
-      const toggleBtn = card.querySelector('.btn-exp-toggle');
-      const details = card.querySelector('.timeline-details');
-      const labelSpan = card.querySelector('.exp-toggle-label');
-      
-      const isExpanded = forceState !== undefined ? forceState : !card.classList.contains('is-expanded');
-      
-      card.classList.toggle('is-expanded', isExpanded);
-      if (header) header.setAttribute('aria-expanded', String(isExpanded));
-      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', String(isExpanded));
-      if (details) details.setAttribute('aria-hidden', String(!isExpanded));
-
-      updateLabel(labelSpan, isExpanded ? 'exp_collapse' : 'exp_expand');
-      updateToggleAllState();
+    const updateAllBtn = () => {
+      if (!toggleAllExpBtn) return;
+      const allOpen = [...expCards].every((c) => c.classList.contains('is-expanded'));
+      toggleAllExpBtn.setAttribute('aria-expanded', String(allOpen));
+      const span = toggleAllExpBtn.querySelector('.toggle-all-text');
+      if (span) span.textContent = labelFor(allOpen ? 'exp_collapse_all' : 'exp_expand_all');
     };
-
-    const updateToggleAllState = () => {
-      if (!toggleAllBtn) return;
-      const allExpanded = Array.from(cards).every(c => c.classList.contains('is-expanded'));
-      toggleAllBtn.setAttribute('aria-expanded', String(allExpanded));
-      const labelSpan = toggleAllBtn.querySelector('.toggle-all-text');
-      updateLabel(labelSpan, allExpanded ? 'exp_collapse_all' : 'exp_expand_all');
+    const toggleCard = (card, force) => {
+      const open = force !== undefined ? force : !card.classList.contains('is-expanded');
+      card.classList.toggle('is-expanded', open);
+      card.querySelector('.timeline-card-header')?.setAttribute('aria-expanded', String(open));
+      card.querySelector('.btn-exp-toggle')?.setAttribute('aria-expanded', String(open));
+      card.querySelector('.timeline-details')?.setAttribute('aria-hidden', String(!open));
+      const span = card.querySelector('.exp-toggle-label');
+      if (span) span.textContent = labelFor(open ? 'exp_collapse' : 'exp_expand');
+      updateAllBtn();
     };
-
-    cards.forEach(card => {
-      const header = card.querySelector('.timeline-card-header');
-      if (header) {
-        header.addEventListener('click', (e) => {
-          toggleCard(card);
-        });
-        header.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            toggleCard(card);
-          }
-        });
-      }
-    });
-
-    if (toggleAllBtn) {
-      toggleAllBtn.addEventListener('click', () => {
-        const allExpanded = Array.from(cards).every(c => c.classList.contains('is-expanded'));
-        cards.forEach(card => toggleCard(card, !allExpanded));
+    expCards.forEach((card) => {
+      const hdr = card.querySelector('.timeline-card-header');
+      if (!hdr) return;
+      hdr.addEventListener('click', () => toggleCard(card));
+      hdr.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleCard(card); }
       });
-    }
-  };
+    });
+    toggleAllExpBtn?.addEventListener('click', () => {
+      const allOpen = [...expCards].every((c) => c.classList.contains('is-expanded'));
+      expCards.forEach((c) => toggleCard(c, !allOpen));
+    });
+  }
 
-  initTimelineAccordion();
+  /* 7. Master Product Portfolio Dynamic Filtering */
+  const portfolioBox = document.getElementById('portfolioContainer');
+  if (portfolioBox) {
+    (async () => {
+      let data = [];
+      try {
+        const res = await fetch('/content/PROJECT_PORTFOLIO_MASTER.json');
+        if (res.ok) data = await res.json();
+      } catch {}
+      if (!data.length) return;
 
+      let tier = 'featured';
+      let category = 'all';
+      const tabBtns = document.querySelectorAll('[data-portfolio-tab]');
+      const catFilter = document.getElementById('portfolioCategoryFilter');
+      const catBtns = document.querySelectorAll('[data-category]');
+      const getLang = () => (rootEl.lang.startsWith('vi') || currentLang === 'vi') ? 'vi' : 'en';
 
-  // Master Portfolio dynamic rendering & tab filtering logic
-  const initMasterPortfolio = async () => {
-    const container = document.getElementById('portfolioContainer');
-    const tabButtons = document.querySelectorAll('[data-portfolio-tab]');
-    const categoryFilter = document.getElementById('portfolioCategoryFilter');
-    const categoryBtns = document.querySelectorAll('[data-category]');
+      const render = () => {
+        const lang = getLang();
+        let list = data.filter((item) => item.tier === tier);
+        if (tier === 'full' && category !== 'all') {
+          list = data.filter((item) => item.category === category);
+        }
+        catFilter?.classList.toggle('hidden', tier !== 'full');
+        if (!list.length) {
+          portfolioBox.innerHTML = `<p style="grid-column:1/-1;text-align:center;color:var(--color-text-secondary);padding:20px">${lang === 'vi' ? 'Không có dự án phù hợp.' : 'No matching projects.'}</p>`;
+          return;
+        }
+        portfolioBox.innerHTML = list.map((item, idx) => {
+          const title = lang === 'vi' ? item.title_vi : item.title_en;
+          const desc = lang === 'vi' ? item.desc_vi : item.desc_en;
+          const role = lang === 'vi' ? item.role_vi : item.role_en;
+          const contrib = lang === 'vi' ? item.contributions_vi : item.contributions_en;
+          const badgeCls = item.tier === 'business' ? 'badge-status-business' : (item.tier === 'labs' ? 'badge-status-prototype' : '');
+          const tags = (item.tags || []).map((t) => `<span class="tag">${t}</span>`).join('');
+          const metric = item.highlight_metric ? `<div class="portfolio-highlight-metric">${item.highlight_metric}</div>` : '';
+          const gh = item.github_repo ? `<a class="portfolio-link-btn" href="https://github.com/${item.github_repo}" target="_blank" rel="noopener noreferrer">Code</a>` : '';
+          const live = item.live_url ? `<a class="portfolio-link-btn" href="${item.live_url}" target="_blank" rel="noopener noreferrer">Live ↗</a>` : '';
+          return `<article class="portfolio-item-card">
+            <div class="portfolio-card-header"><span class="card-index">${String(idx + 1).padStart(2, '0')}</span><span class="portfolio-badge-status ${badgeCls}">${item.status || 'Active'}</span></div>
+            <h3>${title}</h3>
+            <p class="eyebrow" style="margin:4px 0 6px">${item.category} · ${item.subcategory}</p>
+            <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.5">${desc}</p>
+            <div class="role-block"><strong>${lang === 'vi' ? 'Vai trò:' : 'Role:'}</strong><span style="color:var(--color-text-secondary)">${role} — ${contrib}</span></div>
+            ${metric}
+            <div class="tag-list">${tags}</div>
+            <div class="portfolio-footer-meta"><span>${item.period || '2024'}</span><div class="portfolio-links">${gh}${live}</div></div>
+          </article>`;
+        }).join('');
+      };
 
-    if (!container) return;
-
-    let masterData = [];
-    try {
-      const response = await fetch('/content/PROJECT_PORTFOLIO_MASTER.json');
-      if (response.ok) {
-        masterData = await response.json();
-      }
-    } catch (e) {
-      console.warn('Could not load portfolio master JSON:', e);
-    }
-
-    if (!masterData.length) return;
-
-    let currentTier = 'featured';
-    let currentCategory = 'all';
-
-    const getLang = () => (document.documentElement.lang === 'vi' || currentLang === 'vi') ? 'vi' : 'en';
-
-    const renderCard = (item, index) => {
-      const lang = getLang();
-      const title = lang === 'vi' ? item.title_vi : item.title_en;
-      const desc = lang === 'vi' ? item.desc_vi : item.desc_en;
-      const role = lang === 'vi' ? item.role_vi : item.role_en;
-      const contributions = lang === 'vi' ? item.contributions_vi : item.contributions_en;
-
-      let statusBadgeClass = 'badge-status-active';
-      if (item.tier === 'business') statusBadgeClass = 'badge-status-business';
-      if (item.tier === 'labs') statusBadgeClass = 'badge-status-prototype';
-
-      const tagsHtml = (item.tags || []).map(t => `<span class="tag">${t}</span>`).join('');
-      const metricHtml = item.highlight_metric ? `<div class="portfolio-highlight-metric"><i class="fa-solid fa-chart-line"></i> ${item.highlight_metric}</div>` : '';
-      const githubLink = item.github_repo ? `<a class="portfolio-link-btn" href="https://github.com/${item.github_repo}" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>` : '';
-      const liveLink = item.live_url ? `<a class="portfolio-link-btn" href="${item.live_url}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>` : '';
-
-      return `
-        <article class="portfolio-item-card">
-          <div class="portfolio-card-header">
-            <span class="card-index">${String(index + 1).padStart(2, '0')}</span>
-            <span class="portfolio-badge-status ${statusBadgeClass}">${item.status || 'Active'}</span>
-          </div>
-          <h3>${title}</h3>
-          <p class="eyebrow" style="margin-top: 4px; margin-bottom: 8px;">${item.category} · ${item.subcategory}</p>
-          <p style="font-size: 0.92rem; color: var(--muted); line-height: 1.5; margin-bottom: 12px;">${desc}</p>
-          <div class="role-block" style="margin-top: auto; padding-top: 12px;">
-            <strong>${lang === 'vi' ? 'Vai trò & Đóng góp:' : 'Role & Contribution:'}</strong>
-            <span style="color: var(--muted); font-size: 0.85rem;">${role} — ${contributions}</span>
-          </div>
-          ${metricHtml}
-          <div class="tag-list">${tagsHtml}</div>
-          <div class="portfolio-footer-meta">
-            <span><i class="fa-regular fa-calendar-check"></i> ${item.period || '2024'}</span>
-            <div class="portfolio-links">
-              ${githubLink}
-              ${liveLink}
-            </div>
-          </div>
-        </article>
-      `;
-    };
-
-    const updatePortfolioView = () => {
-      let filtered = masterData.filter(item => item.tier === currentTier);
-
-      if (currentTier === 'full' && currentCategory !== 'all') {
-        filtered = masterData.filter(item => item.category === currentCategory || item.tier === 'full');
-      }
-
-      if (currentTier === 'full') {
-        categoryFilter?.classList.remove('hidden');
-      } else {
-        categoryFilter?.classList.add('hidden');
-      }
-
-      if (currentTier === 'full' || currentTier === 'labs') {
-        container.classList.add('portfolio-grid-full');
-      } else {
-        container.classList.remove('portfolio-grid-full');
-      }
-
-      if (!filtered.length) {
-        container.innerHTML = `<p style="grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 30px;">${getLang() === 'vi' ? 'Không có dự án nào phù hợp.' : 'No projects found matching criteria.'}</p>`;
-        return;
-      }
-
-      container.innerHTML = filtered.map((item, idx) => renderCard(item, idx)).join('');
-    };
-
-    tabButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        tabButtons.forEach(b => {
-          b.classList.remove('active');
-          b.setAttribute('aria-selected', 'false');
-        });
+      tabBtns.forEach((btn) => btn.addEventListener('click', () => {
+        tabBtns.forEach((b) => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
         btn.classList.add('active');
         btn.setAttribute('aria-selected', 'true');
-        currentTier = btn.dataset.portfolioTab;
-        updatePortfolioView();
-      });
-    });
-
-    categoryBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        categoryBtns.forEach(b => b.classList.remove('active'));
+        tier = btn.dataset.portfolioTab;
+        render();
+      }));
+      catBtns.forEach((btn) => btn.addEventListener('click', () => {
+        catBtns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-        currentCategory = btn.dataset.category;
-        updatePortfolioView();
-      });
-    });
+        category = btn.dataset.category;
+        render();
+      }));
+      render();
+    })();
+  }
 
-    updatePortfolioView();
-  };
-
-  initMasterPortfolio();
-
+  /* 8. Service Worker */
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   }
 })();
-
-

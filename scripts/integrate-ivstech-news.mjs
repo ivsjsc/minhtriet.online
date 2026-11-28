@@ -260,31 +260,25 @@ function toFeedData(posts, sourceMode) {
 }
 
 const feedCss = `
-.ivs-tech-feed-section{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(14,116,144,.045),rgba(255,255,255,0));border-block:1px solid var(--line)}
-.ivs-tech-feed-section::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:3px;background:linear-gradient(90deg,var(--accent),transparent 72%);opacity:.8}
-.ivs-feed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.ivs-feed-card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:#fff;color:inherit;text-decoration:none;box-shadow:0 12px 34px rgba(15,23,42,.055);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-.ivs-feed-card:hover{transform:translateY(-3px);border-color:rgba(14,116,144,.32);box-shadow:0 18px 42px rgba(15,23,42,.09)}
-.ivs-feed-media{aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,#0f172a,#164e63)}
-.ivs-feed-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
-.ivs-feed-card:hover .ivs-feed-media img{transform:scale(1.025)}
+.ivs-tech-feed-section{position:relative;overflow:hidden;border-top:1px solid var(--color-border,var(--line));margin-top:20px;padding-top:20px}
+.ivs-feed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.feed-section .ivs-feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ivs-feed-card{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid var(--color-border,var(--line));border-radius:var(--radius-md,10px);background:var(--color-surface-secondary,var(--surface));color:var(--color-text-primary,inherit);text-decoration:none;transition:transform .18s ease,border-color .18s ease}
+.ivs-feed-card:hover{transform:translateY(-2px);border-color:var(--color-accent,var(--accent));text-decoration:none}
+.ivs-feed-media{aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,#0a3154,#0a66c2)}
+.ivs-feed-media img{width:100%;height:100%;object-fit:cover}
 .ivs-feed-media-fallback{display:grid;height:100%;place-items:center;color:#fff;font-size:.8rem;font-weight:800;letter-spacing:.12em}
-.ivs-feed-body{display:flex;flex:1;flex-direction:column;padding:20px}
-.ivs-feed-meta{display:flex;flex-wrap:wrap;align-items:center;gap:7px;color:var(--soft);font-size:.72rem;font-weight:700}
-.ivs-feed-source{color:var(--accent);font-weight:850;letter-spacing:.06em;text-transform:uppercase}
-.ivs-feed-title{margin:12px 0 0;font-family:Manrope,system-ui,sans-serif;font-size:1.06rem;line-height:1.35;letter-spacing:-.02em}
-.ivs-feed-excerpt{display:-webkit-box;margin-top:10px;overflow:hidden;color:var(--muted);font-size:.88rem;line-height:1.6;-webkit-box-orient:vertical;-webkit-line-clamp:3}
-.ivs-feed-read{margin-top:auto;padding-top:16px;color:var(--accent);font-size:.82rem;font-weight:800}
-.ivs-feed-actions{display:flex;justify-content:flex-end;margin-top:24px}
-.ivs-feed-loading,.ivs-feed-empty{grid-column:1/-1;padding:28px;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;background:rgba(255,255,255,.68)}
-.portfolio-notes{background:var(--ivory)}
+.ivs-feed-body{display:flex;flex:1;flex-direction:column;padding:14px}
+.ivs-feed-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;color:var(--color-text-muted,var(--soft));font-size:.72rem;font-weight:700}
+.ivs-feed-source{color:var(--color-accent,var(--accent));font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.ivs-feed-title{margin:8px 0 0;font-family:inherit;font-size:.96rem;line-height:1.35;color:var(--color-text-primary,inherit)}
+.ivs-feed-excerpt{display:-webkit-box;margin-top:8px;overflow:hidden;color:var(--color-text-secondary,var(--muted));font-size:.84rem;line-height:1.55;-webkit-box-orient:vertical;-webkit-line-clamp:3}
+.ivs-feed-read{margin-top:auto;padding-top:12px;color:var(--color-accent,var(--accent));font-size:.8rem;font-weight:700}
+.ivs-feed-actions{display:flex;justify-content:flex-end;margin-top:14px}
+.ivs-feed-loading,.ivs-feed-empty{grid-column:1/-1;padding:20px;border:1px dashed var(--color-border,var(--line));border-radius:var(--radius-md,10px);color:var(--color-text-secondary,var(--muted));text-align:center;background:var(--color-surface-secondary,transparent)}
 .portfolio-notes .draft-label{display:none}
-.portfolio-notes .section-heading{margin-bottom:30px}
-body[data-page-type="updates-index"] .page-hero{padding-bottom:clamp(30px,4vw,48px)}
-body[data-page-type="updates-index"] .ivs-tech-feed-section{padding-top:clamp(44px,6vw,72px);padding-bottom:clamp(48px,6vw,76px)}
-body[data-page-type="updates-index"] .portfolio-notes{padding-top:clamp(48px,6vw,76px)}
 @media(max-width:900px){.ivs-feed-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.ivs-feed-grid{grid-template-columns:1fr}.ivs-feed-body{padding:18px}.ivs-feed-actions{justify-content:stretch}.ivs-feed-actions .btn{width:100%}}
+@media(max-width:640px){.ivs-feed-grid,.feed-section .ivs-feed-grid{grid-template-columns:1fr}.ivs-feed-actions{justify-content:stretch}.ivs-feed-actions .btn{width:100%}}
 `;
 
 const feedJs = `(() => {
@@ -345,14 +339,33 @@ const feedJs = `(() => {
   updateCopy();
 })();`;
 
-function homeFeedSection() {
-  return `<section class="section ivs-tech-feed-section" id="updates" aria-labelledby="updates-title">
-      <div class="wrap">
-        <div class="section-heading ivs-feed-heading"><div><p class="kicker" data-ivs-copy="kicker">IVS TECH Insights</p><h2 id="updates-title" data-ivs-copy="title">Latest technology &amp; operating insights.</h2></div><p class="section-intro" data-ivs-copy="intro">Selected articles from IVS TECH on digital systems, AI, SaaS, infrastructure, and practical business operations.</p></div>
-        <div class="ivs-feed-grid" data-ivs-tech-feed data-limit="3" aria-live="polite"><div class="ivs-feed-loading" data-ivs-copy="loading">Loading latest IVS TECH articles…</div></div>
-        <div class="ivs-feed-actions"><a class="btn btn-secondary" href="https://ivstech.store/news/" target="_blank" rel="noopener noreferrer" data-ivs-view-all data-ivs-copy="viewAll">View all IVS TECH news →</a></div>
-      </div>
-    </section>`;
+function homeFeedBlock() {
+  return `<div class="ivs-tech-feed-section">
+        <div class="section-heading"><div><p class="kicker" data-ivs-copy="kicker">IVS TECH Insights</p><h3 data-ivs-copy="title">Latest technology &amp; operating insights.</h3><p class="section-intro" data-ivs-copy="intro">Selected articles from IVS TECH on digital systems, AI, SaaS, infrastructure, and practical business operations.</p></div></div>
+        <div class="ivs-feed-grid" data-ivs-tech-feed data-limit="2" aria-live="polite"><div class="ivs-feed-loading" data-ivs-copy="loading">Loading latest IVS TECH articles…</div></div>
+        <div class="ivs-feed-actions"><a class="btn btn-secondary btn-sm" href="https://ivstech.store/news/" target="_blank" rel="noopener noreferrer" data-ivs-view-all data-ivs-copy="viewAll">View all IVS TECH news →</a></div>
+      </div>`;
+}
+
+async function enhanceHomeFile(file) {
+  let html = await fs.readFile(file, 'utf8');
+  const updateSection = /(<section class="[^"]*" id="updates"[\s\S]*?)(<\/section>)/;
+  if (!updateSection.test(html)) throw new Error(`Home Updates section signature changed in ${file}.`);
+  if (!html.includes('data-ivs-tech-feed')) {
+    html = html.replace(updateSection, `$1\n${homeFeedBlock()}\n$2`);
+  }
+  html = injectAssets(html);
+  await fs.writeFile(file, html);
+}
+
+async function enhanceHome() {
+  const targets = [path.join(outputRoot, 'index.html')];
+  for (const lang of ['en', 'vi', 'de', 'es', 'fr', 'ja', 'ko', 'ru', 'th', 'zh']) {
+    targets.push(path.join(outputRoot, lang, 'index.html'));
+  }
+  for (const target of targets) {
+    try { await enhanceHomeFile(target); } catch (e) { console.warn(e.message); }
+  }
 }
 
 function pageFeedSection(lang) {
@@ -370,16 +383,6 @@ function injectAssets(html) {
   if (!html.includes('/integrations/ivs-tech-feed.css')) html = html.replace('</head>', '  <link rel="stylesheet" href="/integrations/ivs-tech-feed.css">\n</head>');
   if (!html.includes('/integrations/ivs-tech-feed.js')) html = html.replace('</body>', '  <script src="/integrations/ivs-tech-feed.js" defer></script>\n</body>');
   return html;
-}
-
-async function enhanceHome() {
-  const file = path.join(outputRoot, 'index.html');
-  let html = await fs.readFile(file, 'utf8');
-  const updateSection = /<section class="section" id="updates"[\s\S]*?<\/section>/;
-  if (!updateSection.test(html)) throw new Error('Home Updates section signature changed; integration aborted instead of applying an unsafe replacement.');
-  html = html.replace(updateSection, homeFeedSection());
-  html = injectAssets(html);
-  await fs.writeFile(file, html);
 }
 
 async function enhanceUpdatesIndex(lang) {

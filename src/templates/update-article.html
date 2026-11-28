@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10251f">
+  <meta name="theme-color" content="#0a66c2">
+  <meta name="color-scheme" content="light dark">
   <meta name="robots" content="{{ROBOTS}}">
   <meta name="description" content="{{DESCRIPTION}}">
   <meta name="author" content="Nguyen Minh Triet">
@@ -26,9 +27,10 @@
   <link rel="alternate" hreflang="vi" href="{{VI_URL}}">
   <link rel="alternate" hreflang="x-default" href="{{EN_URL}}">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <script>(function(){try{var m=localStorage.getItem('mt_theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{SITE_CSS}}">
   <title>{{TITLE}} | Nguyen Minh Triet</title>
   <script type="application/ld+json">{{SCHEMA}}</script>

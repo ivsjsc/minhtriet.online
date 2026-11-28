@@ -10,6 +10,7 @@ const contentRoot = path.join(root, 'src', 'content');
 const templateRoot = path.join(root, 'src', 'templates');
 const outputRoot = path.join(root, 'public');
 
+const CANONICAL_ORIGIN = 'https://minhtriet-online.pages.dev';
 const ALL_LANGS = ['en', 'vi', 'de', 'es', 'fr', 'ja', 'ko', 'ru', 'th', 'zh'];
 
 const migrationAllowlist = JSON.parse(await fs.readFile(path.join(root, 'src', 'migration-allowlist.json'), 'utf8'));
@@ -57,13 +58,12 @@ async function copyTree(from, to) {
           const sectionHtml = await fs.readFile(sectionPath, 'utf8');
           const placeholder = `<!-- SECTION: ${sectionFile.replace('.html', '').toUpperCase()} -->`;
           content = content.replace(placeholder, sectionHtml);
-        } catch (e) {
-          // If section file doesn't exist, ignore
-        }
+        } catch {}
       }
       await fs.writeFile(destination, content);
+    } else {
+      await fs.copyFile(source, destination);
     }
-    else await fs.copyFile(source, destination);
   }
 }
 
@@ -71,11 +71,11 @@ async function renderHomePages() {
   const rootIndex = path.join(outputRoot, 'index.html');
   const baseHtml = await fs.readFile(rootIndex, 'utf8');
   for (const lang of ALL_LANGS) {
-    let localized = baseHtml
+    const localized = baseHtml
       .replace(/<html lang="[^"]*">/, `<html lang="${lang}">`)
       .replace(/<body data-page-type="home" data-page-lang="[^"]*">/, `<body data-page-type="home" data-page-lang="${lang}">`)
-      .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="https://minhtriet.online/${lang}">`)
-      .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="https://minhtriet.online/${lang}">`)
+      .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${CANONICAL_ORIGIN}/${lang}/">`)
+      .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${CANONICAL_ORIGIN}/${lang}/">`)
       .replace(/<script src="\/lang\/en\.js" data-lang-script><\/script>/, `<script src="/lang/${lang}.js" data-lang-script></script>`);
     const outPath = path.join(outputRoot, lang, 'index.html');
     await fs.mkdir(path.dirname(outPath), { recursive: true });
@@ -110,16 +110,15 @@ function header(lang) {
   ].map((opt) => `<option value="${opt.value}"${opt.value === lang ? ' selected' : ''}>${opt.label}</option>`).join('');
 
   return `<header class="site-header"><div class="wrap header-inner">
-    <a class="brand" href="/${lang}/" aria-label="${vi ? 'Trang chủ Nguyễn Minh Triết' : 'Nguyen Minh Triet home'}"><img src="/images/logo/nmt-logo.png" alt="NMT" width="42" height="42"><span><small>minhtriet.online</small><strong>${vi ? 'Nguyễn Minh Triết' : 'Nguyen Minh Triet'}</strong></span></a>
-    <nav class="desktop-nav" aria-label="${vi ? 'Điều hướng chính' : 'Primary navigation'}"><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#ventures">${vi ? 'Dự án trọng điểm' : 'Ventures'}</a><a href="/${lang}/#case-studies">Case Studies</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a></nav>
-    <label class="sr-only" for="language-select">Language</label><select class="language-select" id="language-select" data-language-select aria-label="Language">${options}</select>
-    <button class="menu-button" type="button" aria-label="${vi ? 'Mở điều hướng' : 'Open navigation'}" aria-expanded="false" aria-controls="mobile-nav" data-menu-button><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  </div><nav class="wrap mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#ventures">${vi ? 'Dự án trọng điểm' : 'Ventures'}</a><a href="/${lang}/#case-studies">Case Studies</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a></nav></header>`;
+    <a class="brand" href="/${lang}/" aria-label="${vi ? 'Trang chủ Nguyễn Minh Triết' : 'Nguyen Minh Triet home'}"><img src="/images/logo/nmt-logo.png" alt="NMT" width="34" height="34"><span><small>minhtriet-online</small><strong>${vi ? 'Nguyễn Minh Triết' : 'Nguyen Minh Triet'}</strong></span></a>
+    <nav class="desktop-nav" aria-label="${vi ? 'Điều hướng chính' : 'Primary navigation'}"><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#experience">${vi ? 'Kinh nghiệm' : 'Experience'}</a><a href="/${lang}/#ventures">${vi ? 'Dự án trọng điểm' : 'Ventures'}</a><a href="/${lang}/#products">${vi ? 'Sản phẩm' : 'Projects'}</a><a href="/${lang}/updates/" aria-current="page">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a></nav>
+    <div class="header-controls"><label class="sr-only" for="theme-select">Theme</label><select class="control-select" id="theme-select" data-theme-select aria-label="Theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select><label class="sr-only" for="language-select">Language</label><select class="control-select language-select" id="language-select" data-language-select aria-label="Language">${options}</select><button class="menu-button" type="button" aria-label="${vi ? 'Mở điều hướng' : 'Open navigation'}" aria-expanded="false" aria-controls="mobile-nav" data-menu-button><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+  </div><nav class="wrap mobile-nav" id="mobile-nav" aria-label="Mobile navigation" data-mobile-nav><a href="/${lang}/#about">${vi ? 'Giới thiệu' : 'About'}</a><a href="/${lang}/#experience">${vi ? 'Kinh nghiệm' : 'Experience'}</a><a href="/${lang}/#ventures">${vi ? 'Dự án trọng điểm' : 'Ventures'}</a><a href="/${lang}/#products">${vi ? 'Sản phẩm' : 'Projects'}</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/cv-online.html">Online CV</a><a href="/${lang}/#contact">${vi ? 'Liên hệ' : 'Contact'}</a></nav></header>`;
 }
 
 function footer(lang) {
   const vi = lang === 'vi';
-  return `<footer class="site-footer"><div class="wrap footer-inner"><p>${vi ? 'Portfolio cá nhân của Nguyễn Minh Triết.' : 'Personal portfolio of Nguyen Minh Triet.'}</p><nav class="footer-links" aria-label="Footer navigation"><a href="/${lang}/">${vi ? 'Trang chủ' : 'Home'}</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="https://www.linkedin.com/in/mtrietng/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div></footer>`;
+  return `<footer class="site-footer"><div class="wrap footer-inner"><p>${vi ? 'Hồ sơ nghề nghiệp cá nhân của Nguyễn Minh Triết.' : 'Personal professional platform of Nguyen Minh Triet.'}</p><nav class="footer-links" aria-label="Footer navigation"><a href="/${lang}/">${vi ? 'Trang chủ' : 'Home'}</a><a href="/${lang}/updates/">${vi ? 'Cập nhật' : 'Updates'}</a><a href="/cv-online.html">Online CV</a><a href="https://www.linkedin.com/in/mtrietng/" target="_blank" rel="noopener noreferrer">LinkedIn</a></nav></div></footer>`;
 }
 
 async function loadUpdates() {
@@ -133,18 +132,18 @@ async function loadUpdates() {
 function articleSchema(item, lang) {
   const vi = lang === 'vi';
   const content = item[lang] || (vi ? item.vi : item.en);
-  const url = `https://minhtriet.online/${lang}/updates/${item.slug}/`;
+  const url = `${CANONICAL_ORIGIN}/${lang}/updates/${item.slug}/`;
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'Person', '@id': 'https://minhtriet.online/#person', name: 'Nguyen Minh Triet',
-        url: 'https://minhtriet.online/', jobTitle: 'Founder and CEO at IVS JSC'
+        '@type': 'Person', '@id': `${CANONICAL_ORIGIN}/#person`, name: 'Nguyen Minh Triet',
+        url: `${CANONICAL_ORIGIN}/`, jobTitle: 'Founder and CEO at IVS JSC'
       },
       {
         '@type': 'Article', '@id': `${url}#article`, headline: content.title, description: content.description,
-        image: `https://minhtriet.online${item.coverOg}`, inLanguage: lang,
-        mainEntityOfPage: url, author: { '@id': 'https://minhtriet.online/#person' },
+        image: `${CANONICAL_ORIGIN}${item.coverOg}`, inLanguage: lang,
+        mainEntityOfPage: url, author: { '@id': `${CANONICAL_ORIGIN}/#person` },
         about: { '@type': 'Thing', name: content.eyebrow.split(' · ')[0] }
       }
     ]
@@ -156,12 +155,12 @@ function articleSchema(item, lang) {
 
 function collectionSchema(lang, updates) {
   const vi = lang === 'vi';
-  const url = `https://minhtriet.online/${lang}/updates/`;
+  const url = `${CANONICAL_ORIGIN}/${lang}/updates/`;
   return JSON.stringify({
     '@context': 'https://schema.org', '@graph': [
-      { '@type': 'Person', '@id': 'https://minhtriet.online/#person', name: 'Nguyen Minh Triet', url: 'https://minhtriet.online/' },
-      { '@type': 'CollectionPage', '@id': `${url}#page`, url, name: vi ? 'Cập nhật' : 'Updates', about: { '@id': 'https://minhtriet.online/#person' },
-        mainEntity: { '@type': 'ItemList', itemListElement: updates.map((item, index) => ({ '@type': 'ListItem', position: index + 1, url: `https://minhtriet.online/${lang}/updates/${item.slug}/`, name: (item[lang] || (vi ? item.vi : item.en)).title })) } }
+      { '@type': 'Person', '@id': `${CANONICAL_ORIGIN}/#person`, name: 'Nguyen Minh Triet', url: `${CANONICAL_ORIGIN}/` },
+      { '@type': 'CollectionPage', '@id': `${url}#page`, url, name: vi ? 'Cập nhật' : 'Updates', about: { '@id': `${CANONICAL_ORIGIN}/#person` },
+        mainEntity: { '@type': 'ItemList', itemListElement: updates.map((item, index) => ({ '@type': 'ListItem', position: index + 1, url: `${CANONICAL_ORIGIN}/${lang}/updates/${item.slug}/`, name: (item[lang] || (vi ? item.vi : item.en)).title })) } }
     ]
   }).replaceAll('<', '\\u003c');
 }
@@ -181,7 +180,7 @@ async function renderUpdates(assets, updates) {
       ROBOTS: hasPublished ? 'index,follow,max-image-preview:large' : 'noindex,follow,max-image-preview:large',
       TITLE: vi ? 'Cập nhật | Nguyễn Minh Triết' : 'Updates | Nguyen Minh Triet',
       DESCRIPTION: vi ? 'Các bài viết về chiến lược giáo dục, sản phẩm số và vận hành thực tế.' : 'Long-form notes on education strategy, digital products, and practical operations.',
-      CANONICAL: `https://minhtriet.online/${lang}/updates/`,
+      CANONICAL: `${CANONICAL_ORIGIN}/${lang}/updates/`,
       SCHEMA: collectionSchema(lang, updates), SITE_CSS: assets.css, SITE_JS: assets.js,
       SKIP: vi ? 'Chuyển đến nội dung chính' : 'Skip to content', HEADER: header(lang), FOOTER: footer(lang),
       EYEBROW: vi ? 'Ghi chép từ công việc đang thực hiện' : 'Notes from work in progress',
@@ -195,19 +194,19 @@ async function renderUpdates(assets, updates) {
 
     for (const item of updates) {
       const content = item[lang] || (vi ? item.vi : item.en);
-      const enUrl = `https://minhtriet.online/en/updates/${item.slug}/`;
-      const viUrl = `https://minhtriet.online/vi/updates/${item.slug}/`;
-      const canonical = `https://minhtriet.online/${lang}/updates/${item.slug}/`;
+      const enUrl = `${CANONICAL_ORIGIN}/en/updates/${item.slug}/`;
+      const viUrl = `${CANONICAL_ORIGIN}/vi/updates/${item.slug}/`;
+      const canonical = `${CANONICAL_ORIGIN}/${lang}/updates/${item.slug}/`;
       const articleBody = content.sections.map((section) => `<section><h2>${escapeHtml(section.heading)}</h2>${section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}</section>`).join('');
       const utm = new URL(item.ventureUrl);
-      utm.searchParams.set('utm_source', 'minhtriet.online'); utm.searchParams.set('utm_medium', 'portfolio');
+      utm.searchParams.set('utm_source', 'minhtriet-online.pages.dev'); utm.searchParams.set('utm_medium', 'portfolio');
       utm.searchParams.set('utm_campaign', 'ivs_ecosystem'); utm.searchParams.set('utm_content', item.utmContent);
       const dateLabel = item.datePublished ? escapeHtml(item.datePublished) : (vi ? 'Bản nháp · Chưa có ngày công bố' : 'Draft · Publication date pending');
       const articleMeta = [item.datePublished ? `<meta property="article:published_time" content="${escapeHtml(item.datePublished)}">` : '', item.dateModified ? `<meta property="article:modified_time" content="${escapeHtml(item.dateModified)}">` : ''].filter(Boolean).join('\n  ');
       const values = {
         LANG: lang, SLUG: item.slug, ROBOTS: item.datePublished ? 'index,follow,max-image-preview:large' : 'noindex,follow,max-image-preview:large',
         DESCRIPTION: escapeHtml(content.description), CANONICAL: canonical, TITLE: escapeHtml(content.title),
-        OG_IMAGE: `https://minhtriet.online${item.coverOg}`, OG_LOCALE: vi ? 'vi_VN' : 'en_US', OG_ALT_LOCALE: vi ? 'en_US' : 'vi_VN', ARTICLE_META: articleMeta,
+        OG_IMAGE: `${CANONICAL_ORIGIN}${item.coverOg}`, OG_LOCALE: vi ? 'vi_VN' : 'en_US', OG_ALT_LOCALE: vi ? 'en_US' : 'vi_VN', ARTICLE_META: articleMeta,
         EN_URL: enUrl, VI_URL: viUrl, SITE_CSS: assets.css, SITE_JS: assets.js, SCHEMA: articleSchema(item, lang),
         SKIP: vi ? 'Chuyển đến nội dung chính' : 'Skip to content', HEADER: header(lang), FOOTER: footer(lang),
         HOME_LABEL: vi ? 'Trang chủ' : 'Home', UPDATES_LABEL: vi ? 'Cập nhật' : 'Updates', BREADCRUMB_CURRENT: escapeHtml(content.title),
@@ -238,12 +237,12 @@ async function replaceAssetTokens(assets) {
 }
 
 async function writeSitemaps(updates) {
-  const staticUrls = ALL_LANGS.map((lang) => [`/${lang}`, '1.0']).concat([['/cv-online.html', '0.8'], ['/ivs-aitool', '0.7']]);
+  const staticUrls = ALL_LANGS.map((lang) => [`/${lang}/`, '1.0']).concat([['/cv-online.html', '0.8'], ['/ivs-aitool.html', '0.7']]);
   const published = updates.filter((item) => item.datePublished);
   const urls = [...staticUrls.map(([url, priority]) => ({ url, priority, lastmod: null }))];
   for (const item of published) for (const lang of ALL_LANGS) urls.push({ url: `/${lang}/updates/${item.slug}/`, priority: '0.8', lastmod: item.dateModified || item.datePublished });
   if (published.length) for (const lang of ALL_LANGS) urls.push({ url: `/${lang}/updates/`, priority: '0.9', lastmod: published.map((item) => item.dateModified || item.datePublished).sort().at(-1) });
-  const body = urls.map((entry) => `  <url>\n    <loc>https://minhtriet.online${entry.url}</loc>${entry.lastmod ? `\n    <lastmod>${entry.lastmod}</lastmod>` : ''}\n    <priority>${entry.priority}</priority>\n  </url>`).join('\n');
+  const body = urls.map((entry) => `  <url>\n    <loc>${CANONICAL_ORIGIN}${entry.url}</loc>${entry.lastmod ? `\n    <lastmod>${entry.lastmod}</lastmod>` : ''}\n    <priority>${entry.priority}</priority>\n  </url>`).join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
   await fs.writeFile(path.join(outputRoot, 'sitemap.xml'), xml);
   await fs.writeFile(path.join(outputRoot, 'sitemap-multilingual.xml'), xml);

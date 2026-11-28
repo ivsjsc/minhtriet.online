@@ -76,17 +76,17 @@ for (const relative of pages) {
   }
   if (relative.includes('/updates/')) {
     const canonical = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
-    const expected = `https://minhtriet.online/${relative.replace(/index\.html$/, '')}`;
+    const expected = `https://minhtriet-online.pages.dev/${relative.replace(/index\.html$/, '')}`;
     if (canonical !== expected) fail(`${relative}: canonical mismatch (${canonical} != ${expected})`);
     for (const lang of ['en', 'vi']) {
       const hreflang = html.match(new RegExp(`<link rel="alternate" hreflang="${lang}" href="([^"]+)">`))?.[1];
       const routeSuffix = relative.split('/updates/')[1].replace(/index\.html$/, '');
-      const target = `https://minhtriet.online/${lang}/updates/${routeSuffix}`;
+      const target = `https://minhtriet-online.pages.dev/${lang}/updates/${routeSuffix}`;
       if (hreflang !== target) fail(`${relative}: ${lang} hreflang mismatch`);
       const targetFile = path.join(output, lang, 'updates', routeSuffix, 'index.html');
       try { await fs.access(targetFile); } catch { fail(`${relative}: reciprocal target missing for ${lang}`); }
     }
-    if (!html.includes('hreflang="x-default" href="https://minhtriet.online/en/updates/')) fail(`${relative}: x-default must point to EN route`);
+    if (!html.includes('hreflang="x-default" href="https://minhtriet-online.pages.dev/en/updates/')) fail(`${relative}: x-default must point to EN route`);
   }
 }
 

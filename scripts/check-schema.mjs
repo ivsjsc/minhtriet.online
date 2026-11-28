@@ -51,9 +51,9 @@ for (const page of pages) {
     if (!Array.isArray(graph) || graph[0]?.['@type'] !== 'Person') failures.push(`${page}: Person must be the first entity in @graph`);
     const article = graph?.find((entry) => entry['@type'] === 'Article');
     if (article) {
-      if (article.author?.['@id'] !== 'https://minhtriet.online/#person') failures.push(`${page}: Article author must reference the portfolio Person`);
+      if (article.author?.['@id'] !== 'https://minhtriet-online.pages.dev/#person') failures.push(`${page}: Article author must reference the portfolio Person`);
       if (article.dateModified && !article.datePublished) failures.push(`${page}: dateModified exists without datePublished`);
-      if (!String(article.image || '').startsWith('https://minhtriet.online/')) failures.push(`${page}: Article image must use an absolute portfolio URL`);
+      if (!String(article.image || '').startsWith('https://minhtriet-online.pages.dev/')) failures.push(`${page}: Article image must use an absolute portfolio URL`);
     }
   }
 }

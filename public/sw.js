@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'minhtriet-v2.0.0';
+const CACHE_VERSION = 'minhtriet-v3.0.0';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 const CORE_ASSETS = ['/images/favicon.svg', '/images/logo/nmt-logo.png'];

@@ -1,37 +1,53 @@
-<!-- HERO SECTION -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
+<!-- PROFILE HERO -->
+<section class="card profile-hero" aria-label="Profile identity">
+  <div class="profile-cover" aria-hidden="true"></div>
+  <div class="profile-hero-body">
+    <div class="profile-hero-top">
+      <div class="profile-avatar-wrap">
+        <img src="/images/avatar.webp" alt="Portrait of Nguyen Minh Triet" data-i18n-alt="avatar_alt" width="800" height="1000" fetchpriority="high" decoding="async">
+      </div>
+      <div class="profile-org-badges">
+        <a class="org-pill" href="https://ivsacademy.edu.vn/?utm_source=minhtriet_online&amp;utm_medium=hero_card" target="_blank" rel="noopener noreferrer" aria-label="IVS Academy — ivsacademy.edu.vn">
+          <span>IVS Academy <small>· Education ↗</small></span>
+        </a>
+        <a class="org-pill" href="https://ivstech.store/?utm_source=minhtriet_online&amp;utm_medium=hero_card" target="_blank" rel="noopener noreferrer" aria-label="IVS TECH — ivstech.store">
+          <span>IVS TECH <small>· SaaS &amp; Systems ↗</small></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="profile-identity">
       <p class="eyebrow" data-i18n="hero_kicker">Education Strategy · Product Architecture · Digital Operations</p>
       <h1 data-i18n="hero_title">Building ecosystems where strategy becomes practical systems.</h1>
-      <p class="hero-lead" data-i18n="hero_lead">I connect partnerships, operations, and technology to shape education ventures and digital products that people can use in real work.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#ventures" data-i18n="hero_cta_ventures">Explore Ventures</a>
-        <a class="btn btn-secondary" href="#contact" data-i18n="hero_cta_contact">Discuss Collaboration</a>
-        <div class="cv-dropdown">
-          <button type="button" class="btn btn-cv-dropdown" aria-expanded="false" aria-haspopup="true">
-            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-            <span>CV</span>
-            <i class="fa-solid fa-chevron-down cv-dropdown-icon" aria-hidden="true"></i>
-          </button>
-          <ul class="cv-dropdown-menu" role="menu">
-            <li role="none">
-              <a role="menuitem" href="/CV.NguyenMinhTriet-vi.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_vi_download">
-                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Tải CV Tiếng Việt
-              </a>
-            </li>
-            <li role="none">
-              <a role="menuitem" href="/CV.NguyenMinhTriet-en.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_en_download">
-                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download English CV
-              </a>
-            </li>
-            <li role="none">
-              <a role="menuitem" href="/cv-online.html" target="_blank" rel="noopener noreferrer" data-i18n="cv_online_link">
-                <i class="fa-solid fa-globe" aria-hidden="true"></i> CV Online
-              </a>
-            </li>
-          </ul>
-        </div>
+      <p class="profile-headline" data-i18n="hero_badge">Founder / CEO at IVS JSC</p>
+      <p class="profile-lead" data-i18n="hero_lead">I connect partnerships, operations, and technology to shape education ventures and digital products that people can use in real work.</p>
+      <div class="profile-meta-row">
+        <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dong Nai &amp; Ho Chi Minh City, Vietnam</span>
+        <span><i class="fa-solid fa-building" aria-hidden="true"></i> IVS JSC · IVS Academy · IVS TECH</span>
+        <a href="#contact">Contact info</a>
+      </div>
+    </div>
+
+    <div class="profile-actions">
+      <a class="btn btn-primary" href="#ventures" data-i18n="hero_cta_ventures">Explore Ventures</a>
+      <a class="btn btn-secondary" href="#contact" data-i18n="hero_cta_contact">Discuss Collaboration</a>
+      <div class="cv-dropdown">
+        <button type="button" class="btn btn-cv-dropdown" aria-expanded="false" aria-haspopup="true">
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          <span>CV</span>
+          <i class="fa-solid fa-chevron-down cv-dropdown-icon" aria-hidden="true"></i>
+        </button>
+        <ul class="cv-dropdown-menu" role="menu">
+          <li role="none">
+            <a role="menuitem" href="/CV.NguyenMinhTriet-vi.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_vi_download">Tải CV Tiếng Việt</a>
+          </li>
+          <li role="none">
+            <a role="menuitem" href="/CV.NguyenMinhTriet-en.pdf" target="_blank" rel="noopener noreferrer" download data-i18n="cv_en_download">Download English CV</a>
+          </li>
+          <li role="none">
+            <a role="menuitem" href="/cv-online.html" target="_blank" rel="noopener noreferrer" data-i18n="cv_online_link">CV Online</a>
+          </li>
+        </ul>
       </div>
       <nav class="hero-socials" aria-label="Social links">
         <a href="https://www.linkedin.com/in/mtrietng/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
@@ -40,29 +56,15 @@
         <a href="https://zalo.me/nmt5555789" target="_blank" rel="noopener noreferrer" aria-label="Zalo" title="Zalo"><span aria-hidden="true">Z</span></a>
       </nav>
     </div>
-    <div class="hero-media-col">
-      <figure class="portrait-card">
-        <img src="/images/avatar.webp" alt="Portrait of Nguyen Minh Triet" data-i18n-alt="avatar_alt" width="800" height="1000" fetchpriority="high" decoding="async">
-        <figcaption class="portrait-badge" data-i18n="hero_badge">Founder / CEO at IVS JSC</figcaption>
-      </figure>
-      <div class="hero-ecosystem-grid">
-        <a class="hero-service-card" href="https://ivsacademy.edu.vn/?utm_source=minhtriet_online&utm_medium=hero_card" target="_blank" rel="noopener noreferrer" aria-label="IVS Academy — ivsacademy.edu.vn">
-          <div class="hero-service-top">
-            <span class="hero-service-eyebrow" data-i18n="hero_card_academy_eyebrow">EDUCATION</span>
-            <span class="hero-service-arrow" aria-hidden="true">↗</span>
-          </div>
-          <strong class="hero-service-title">IVS Academy</strong>
-          <span class="hero-service-domain">ivsacademy.edu.vn</span>
-        </a>
-        <a class="hero-service-card" href="https://ivstech.store/?utm_source=minhtriet_online&utm_medium=hero_card" target="_blank" rel="noopener noreferrer" aria-label="IVS Tech — ivstech.store">
-          <div class="hero-service-top">
-            <span class="hero-service-eyebrow" data-i18n="hero_card_tech_eyebrow">TECH &amp; STORE</span>
-            <span class="hero-service-arrow" aria-hidden="true">↗</span>
-          </div>
-          <strong class="hero-service-title">IVS Tech</strong>
-          <span class="hero-service-domain">ivstech.store</span>
-        </a>
-      </div>
-    </div>
   </div>
+  <nav class="profile-subnav" aria-label="Profile sections">
+    <a href="#featured">Featured</a>
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#updates" data-i18n="nav_updates">Activity</a>
+    <a href="#experience" data-i18n="nav_experience">Experience</a>
+    <a href="#ventures" data-i18n="nav_ventures">Ventures</a>
+    <a href="#products" data-i18n="nav_products">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
 </section>
