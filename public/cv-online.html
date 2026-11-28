@@ -88,20 +88,16 @@
       border-radius: 999px;
       display: grid;
       place-items: center;
-      background: var(--navy);
-      color: #fff;
-      font-weight: 800;
-      letter-spacing: .06em;
-      border: 2px solid rgba(184,135,70,.48);
       flex: 0 0 auto;
-      overflow: hidden;
+      transition: transform .18s ease;
     }
     .monogram img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       display: block;
     }
+    .brand-mini:hover .monogram { transform: scale(1.06); }
 
     .brand-mini strong {
       display: block;
@@ -781,8 +777,8 @@
 <body class="lang-vi">
   <div class="topbar">
     <div class="topbar-inner">
-      <a class="brand-mini" href="#top" aria-label="Nguyen Minh Triet Online CV">
-        <span class="monogram"><img src="images/profile/image-06.png" onerror="this.onerror=null;this.src='/images/profile/image-06.png';" alt="MT" width="40" height="40" /></span>
+      <a class="brand-mini" href="/" aria-label="Về trang chủ minhtriet.online" title="Trang chủ">
+        <span class="monogram"><img src="/images/logo/nmt-logo.png" alt="NMT" width="40" height="40" /></span>
         <span>
           <strong>Nguyen Minh Triet</strong>
           <span>Online CV 2026</span>
