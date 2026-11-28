@@ -37,7 +37,7 @@ for (const file of ['ventures.json', 'case-studies.json']) {
 
 const enText = await fs.readFile(path.join(root, 'src', 'site', 'lang', 'en.js'), 'utf8');
 const viText = await fs.readFile(path.join(root, 'src', 'site', 'lang', 'vi.js'), 'utf8');
-const homeSource = await fs.readFile(path.join(root, 'src', 'site', 'index.html'), 'utf8');
+const homeSource = await fs.readFile(path.join(output, 'index.html'), 'utf8');
 const keys = [...homeSource.matchAll(/data-i18n(?:-alt)?="([^"]+)"/g)].map((match) => match[1]);
 for (const key of new Set(keys)) {
   if (!enText.includes(`"${key}"`)) fail(`Missing EN key: ${key}`);
