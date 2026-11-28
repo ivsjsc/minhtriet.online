@@ -29,7 +29,7 @@ window.translations_en = {
   "hero_cap1_sub": "IVS Academy · Education & Training",
   "hero_cap2_title": "ivstech.store",
   "hero_cap2_sub": "IVS Tech · Digital Solutions & AI",
-  "hero_cta_cv": "Download CV",
+  "hero_cta_cv": "View CV",
   "hero_cta_projects": "Selected Projects",
   "hero_cta_contact": "Contact Me",
 

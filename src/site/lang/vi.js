@@ -29,7 +29,7 @@ window.translations_vi = {
   "hero_cap1_sub": "IVS Academy · Giáo dục & Đào tạo",
   "hero_cap2_title": "ivstech.store",
   "hero_cap2_sub": "IVS Tech · Giải pháp Số & AI",
-  "hero_cta_cv": "Tải CV",
+  "hero_cta_cv": "Xem CV",
   "hero_cta_projects": "Dự án Tiêu biểu",
   "hero_cta_contact": "Liên hệ",
 

@@ -93,8 +93,8 @@
     },
     {
       "path": "de/index.html",
-      "bytes": 63730,
-      "sha256": "5946e810c8c58dcff5d424ac00b0ed407dbe77b586dc135b9eb7f7dd2d063037"
+      "bytes": 61342,
+      "sha256": "001129ddf4243ee1fe39b8d6fd36f1719eeeccaf12a9053cff2ac77d81d47388"
     },
     {
       "path": "de/updates/centercare-saas-case-study/index.html",
@@ -123,8 +123,8 @@
     },
     {
       "path": "en/index.html",
-      "bytes": 63730,
-      "sha256": "84426104ba5e5a92ad43256da4a7e906b69715f256944c7d0f54b1d9e544a62c"
+      "bytes": 61342,
+      "sha256": "f87ddf3f6cfd9b30641b5435a736abffbfb78fa3f751f4408836f6cac9a53313"
     },
     {
       "path": "en/updates/centercare-saas-case-study/index.html",
@@ -148,8 +148,8 @@
     },
     {
       "path": "es/index.html",
-      "bytes": 63730,
-      "sha256": "493e08b62e86023853e180ac11c10e9909c9bedd35eac69bf191e5874908e0c2"
+      "bytes": 61342,
+      "sha256": "b9d556b3ba2d23412f9bacc1b6f6c6787e601ab78ad3e588ef01544c53bddb53"
     },
     {
       "path": "es/updates/centercare-saas-case-study/index.html",
@@ -173,8 +173,8 @@
     },
     {
       "path": "fr/index.html",
-      "bytes": 63730,
-      "sha256": "aaa05e407665f7c30a415a06109181fe9a1bbf0eca5e0f36aaac191e5302ec5e"
+      "bytes": 61342,
+      "sha256": "e6a978cc75ed63bfddda6351633c7a7c7cc8311f88035eafe834a0aaa1628bbd"
     },
     {
       "path": "fr/updates/centercare-saas-case-study/index.html",
@@ -403,8 +403,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 63730,
-      "sha256": "84426104ba5e5a92ad43256da4a7e906b69715f256944c7d0f54b1d9e544a62c"
+      "bytes": 61342,
+      "sha256": "f87ddf3f6cfd9b30641b5435a736abffbfb78fa3f751f4408836f6cac9a53313"
     },
     {
       "path": "ivs-aitool.html",
@@ -413,8 +413,8 @@
     },
     {
       "path": "ja/index.html",
-      "bytes": 63730,
-      "sha256": "717712bc6ad318777de41f2c6fd5dc91314a0ef7a7ad140b994e3424c172b766"
+      "bytes": 61342,
+      "sha256": "bee430fdcdb4b166a94c80ec898e087631bf0f7f31a52f137e8fc58aea46ae41"
     },
     {
       "path": "ja/updates/centercare-saas-case-study/index.html",
@@ -458,8 +458,8 @@
     },
     {
       "path": "ko/index.html",
-      "bytes": 63730,
-      "sha256": "617d670173b89746ac3ef55b981ef79eed02bb1a11bcfcef6d124dfb190fbce4"
+      "bytes": 61342,
+      "sha256": "3d2db59a4f2d0f86bc36d0f32a2dab202dc452d2588d1bd32cc08fb37d8aee09"
     },
     {
       "path": "ko/updates/centercare-saas-case-study/index.html",
@@ -488,8 +488,8 @@
     },
     {
       "path": "lang/en.js",
-      "bytes": 20631,
-      "sha256": "d84837eab95b071971b0c902dd3b95a33ed714cdc63dd78f035e8cf857c50d8d"
+      "bytes": 20627,
+      "sha256": "5313bf0570d2ac5f0efe2f233044c4e8bfcdc1ba4d00f19c822214ccf8356dba"
     },
     {
       "path": "lang/es.js",
@@ -528,8 +528,8 @@
     },
     {
       "path": "lang/vi.js",
-      "bytes": 25068,
-      "sha256": "2d1fbf969f2ca7d34795c9b165a1f13758efd8cebf6b371bf8275b6f9fa24ade"
+      "bytes": 25066,
+      "sha256": "5183b2ab22fb1240e6ab70af087d6c5b5c8796945c8160884f730c7482d53e88"
     },
     {
       "path": "lang/zh.js",
@@ -548,8 +548,8 @@
     },
     {
       "path": "ru/index.html",
-      "bytes": 63730,
-      "sha256": "5facc8c81e7374b22edaebea869bfefe16405637b1cfc4feb5924dd76d3e90d3"
+      "bytes": 61342,
+      "sha256": "c023d213cd58847e4459891b24158b5d965f9c0b5f0ba37cadedab4c963dc8b1"
     },
     {
       "path": "ru/updates/centercare-saas-case-study/index.html",
@@ -588,8 +588,8 @@
     },
     {
       "path": "th/index.html",
-      "bytes": 63730,
-      "sha256": "9dcae7194d7718ffd8ce27a6c0cd6b5a3aac3b1d7e13c085744a77d49c68c1fb"
+      "bytes": 61342,
+      "sha256": "56acc37edfad59a2792b66a037f8082f70e6287b36c1774bc71a0b095bd81b92"
     },
     {
       "path": "th/updates/centercare-saas-case-study/index.html",
@@ -613,8 +613,8 @@
     },
     {
       "path": "vi/index.html",
-      "bytes": 63730,
-      "sha256": "dcc68b369b99f2a18dadfeaa26d25c6db5e2601a5a5f877b3e82737445dd6001"
+      "bytes": 61342,
+      "sha256": "a5d857adfc2131ce88ca5f11bbc0ba6ad7936ff620c26ac2dc8d8633c7764052"
     },
     {
       "path": "vi/updates/centercare-saas-case-study/index.html",
@@ -653,8 +653,8 @@
     },
     {
       "path": "zh/index.html",
-      "bytes": 63730,
-      "sha256": "516f64c2dd14dbdb377846c3bbe280cbfed32eaf55e7e208370f9a817d3abb25"
+      "bytes": 61342,
+      "sha256": "92fc01ec3b7ffbb7794bd109c879eba901336a7eab3f9380d133317cdd758bed"
     },
     {
       "path": "zh/updates/centercare-saas-case-study/index.html",
