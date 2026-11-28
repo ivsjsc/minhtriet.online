@@ -734,11 +734,12 @@ ul, ol { margin: 0; padding: 0; }
   .wrap, .wrap-narrow { padding-inline: 12px; }
   .feed-section, .content-card { padding: 16px; }
   .profile-hero-body { padding: 0 16px 18px; }
+  .brand { gap: 8px; }
   .brand small { display: none; }
-  .brand strong { font-size: 13.5px; }
+  .brand strong { font-size: 13px; }
   .header-cv-btn { display: none; }
-  .header-controls { gap: 6px; }
-  .control-select { padding: 6px 8px; font-size: 12.5px; }
+  .header-controls { gap: 4px; }
+  .control-select { padding: 5px 6px; font-size: 12px; }
   .article-body { padding: 18px; }
 }
 
