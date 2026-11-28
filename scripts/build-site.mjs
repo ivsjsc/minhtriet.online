@@ -261,6 +261,7 @@ function statusBadgeClass(status) {
 function renderProjectCard(project, categoryMap, t, projectsBase, options = {}) {
   const categoryName = t.categories?.[project.category]?.name || categoryMap.get(project.category)?.name || project.category;
   const statusLabel = t.statuses?.[project.status] || project.status;
+  const shortDesc = t.projects?.[project.id] || project.shortDescription;
   const hasDetail = Boolean(project.details || project.featured || project.playStoreUrl);
   const media = project.coverImage
     ? `<div class="project-card-media"><img src="${escapeHtml(project.coverImage)}" alt="${escapeHtml(project.name)}" width="1600" height="900" loading="lazy"></div>`
@@ -286,7 +287,7 @@ function renderProjectCard(project, categoryMap, t, projectsBase, options = {}) 
         <span class="status-badge ${statusBadgeClass(project.status)}">${escapeHtml(statusLabel)}</span>
       </div>
       <h3>${escapeHtml(project.name)}</h3>
-      <p>${escapeHtml(project.shortDescription)}</p>
+      <p>${escapeHtml(shortDesc)}</p>
       ${pkgLine}
       <div class="tag-list">${tags}</div>
       <div class="project-card-actions">${actions.join('')}</div>
@@ -480,12 +481,13 @@ async function renderProjects(assets, projectsData) {
         ? `${CANONICAL_ORIGIN}${project.coverImage}`
         : `${CANONICAL_ORIGIN}/images/ventures/portfolio-og.webp`;
 
+      const shortDesc = t.projects?.[project.id] || project.shortDescription;
       const detailValues = {
         LANG: lang,
         OG_LOCALE: ogLocale,
         SLUG: project.slug,
         TITLE: `${escapeHtml(project.name)} | Minh Triết`,
-        DESCRIPTION: escapeHtml(project.shortDescription),
+        DESCRIPTION: escapeHtml(shortDesc),
         CANONICAL: `${CANONICAL_ORIGIN}${projectsBase}${project.slug}/`,
         OG_IMAGE: ogImage,
         SCHEMA: projectDetailSchema(project),
@@ -501,7 +503,7 @@ async function renderProjects(assets, projectsData) {
         CATEGORY_NAME: escapeHtml(categoryName),
         STATUS_LABEL: escapeHtml(statusLabel),
         STATUS_CLASS: statusBadgeClass(project.status),
-        SHORT_DESCRIPTION: escapeHtml(project.shortDescription),
+        SHORT_DESCRIPTION: escapeHtml(shortDesc),
         FACTS_HTML: facts.join(''),
         COVER_HTML: coverHtml,
         DETAIL_SECTIONS: sections.join(''),

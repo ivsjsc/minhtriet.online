@@ -731,5 +731,11 @@ window.translations_th = {
   "sb_link_updates": "อัปเดตและมุมมอง",
   "sb_link_updates_sub": "บันทึกกรณีศึกษา",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "เครื่องมือ AI และอัตโนมัติ"
+  "sb_link_aivy_sub": "เครื่องมือ AI และอัตโนมัติ",
+  "sb_edu1_name": "สถาบันการบินเวียดนาม",
+  "sb_edu1_sub": "ศศ.บ. ภาษาอังกฤษ (2016) · บธ.บ. (2017)",
+  "sb_edu2_name": "วิทยาลัยบริหารการศึกษาโฮจิมินห์",
+  "sb_edu2_sub": "ประกาศนียบัตรบริหารการศึกษา (2024)",
+  "sb_email_lbl": "อีเมล",
+  "sb_phone_lbl": "โทรศัพท์ / Zalo"
 };

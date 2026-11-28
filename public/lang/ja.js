@@ -731,5 +731,11 @@ window.translations_ja = {
   "sb_link_updates": "アップデート・考察",
   "sb_link_updates_sub": "事例ノート",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "AI・自動化ツール"
+  "sb_link_aivy_sub": "AI・自動化ツール",
+  "sb_edu1_name": "ベトナム航空学院",
+  "sb_edu1_sub": "英語学士 (2016) · 経営学士 (2017)",
+  "sb_edu2_name": "ホーチミン市教育管理学院",
+  "sb_edu2_sub": "教育管理資格 (2024)",
+  "sb_email_lbl": "メール",
+  "sb_phone_lbl": "電話 / Zalo"
 };

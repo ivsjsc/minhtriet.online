@@ -731,5 +731,11 @@ window.translations_fr = {
   "sb_link_updates": "Actualités & Analyses",
   "sb_link_updates_sub": "Notes de cas",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "Outils IA & automatisation"
+  "sb_link_aivy_sub": "Outils IA & automatisation",
+  "sb_edu1_name": "Académie d'Aviation du Vietnam",
+  "sb_edu1_sub": "Licence d'Anglais (2016) · BBA (2017)",
+  "sb_edu2_name": "École de Gestion Éducative HCMC",
+  "sb_edu2_sub": "Certificat en Gestion Éducative (2024)",
+  "sb_email_lbl": "E-mail",
+  "sb_phone_lbl": "Téléphone / Zalo"
 };

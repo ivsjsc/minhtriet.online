@@ -269,5 +269,11 @@ window.translations_vi = {
   "sb_link_updates": "Cập nhật & Góc nhìn",
   "sb_link_updates_sub": "Ghi chép dự án",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "Công cụ AI & tự động hóa"
+  "sb_link_aivy_sub": "Công cụ AI & tự động hóa",
+  "sb_edu1_name": "Học viện Hàng không Việt Nam",
+  "sb_edu1_sub": "Cử nhân Ngôn ngữ Anh (2016) · QTKD (2017)",
+  "sb_edu2_name": "Trường CBQLGD TP.HCM",
+  "sb_edu2_sub": "Chứng chỉ Quản lý Giáo dục (2024)",
+  "sb_email_lbl": "Email",
+  "sb_phone_lbl": "Điện thoại / Zalo"
 };

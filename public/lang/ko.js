@@ -731,5 +731,11 @@ window.translations_ko = {
   "sb_link_updates": "업데이트 및 인사이트",
   "sb_link_updates_sub": "사례 노트",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "AI 및 자동화 도구"
+  "sb_link_aivy_sub": "AI 및 자동화 도구",
+  "sb_edu1_name": "베트남 항공 아카데미",
+  "sb_edu1_sub": "영어학 학사 (2016) · 경영학 학사 (2017)",
+  "sb_edu2_name": "호치민시 교육관리대학",
+  "sb_edu2_sub": "교육관리 수료증 (2024)",
+  "sb_email_lbl": "이메일",
+  "sb_phone_lbl": "전화 / Zalo"
 };

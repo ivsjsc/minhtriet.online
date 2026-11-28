@@ -731,5 +731,11 @@ window.translations_zh = {
   "sb_link_updates": "动态与洞察",
   "sb_link_updates_sub": "案例笔记",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "AI 与自动化工具"
+  "sb_link_aivy_sub": "AI 与自动化工具",
+  "sb_edu1_name": "越南航空学院",
+  "sb_edu1_sub": "英语学士 (2016) · 工商管理学士 (2017)",
+  "sb_edu2_name": "胡志明市教育管理学院",
+  "sb_edu2_sub": "教育管理证书 (2024)",
+  "sb_email_lbl": "邮箱",
+  "sb_phone_lbl": "电话 / Zalo"
 };

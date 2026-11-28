@@ -731,5 +731,11 @@ window.translations_de = {
   "sb_link_updates": "Updates & Einblicke",
   "sb_link_updates_sub": "Fallnotizen",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "KI- & Automatisierungstools"
+  "sb_link_aivy_sub": "KI- & Automatisierungstools",
+  "sb_edu1_name": "Vietnam Aviation Academy",
+  "sb_edu1_sub": "BA Englisch (2016) · BBA (2017)",
+  "sb_edu2_name": "HCMC School of Ed. Management",
+  "sb_edu2_sub": "Zertifikat Bildungsmanagement (2024)",
+  "sb_email_lbl": "E-Mail",
+  "sb_phone_lbl": "Telefon / Zalo"
 };

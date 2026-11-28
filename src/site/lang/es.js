@@ -731,5 +731,11 @@ window.translations_es = {
   "sb_link_updates": "Actualizaciones e Ideas",
   "sb_link_updates_sub": "Notas de casos",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "Herramientas de IA y automatización"
+  "sb_link_aivy_sub": "Herramientas de IA y automatización",
+  "sb_edu1_name": "Academia de Aviación de Vietnam",
+  "sb_edu1_sub": "Lic. en Inglés (2016) · BBA (2017)",
+  "sb_edu2_name": "Escuela de Gestión Educativa HCMC",
+  "sb_edu2_sub": "Cert. en Gestión Educativa (2024)",
+  "sb_email_lbl": "Correo",
+  "sb_phone_lbl": "Teléfono / Zalo"
 };

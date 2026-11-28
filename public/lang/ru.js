@@ -731,5 +731,11 @@ window.translations_ru = {
   "sb_link_updates": "Обновления и заметки",
   "sb_link_updates_sub": "Разборы кейсов",
   "sb_link_aivy": "Aivy AI Workspace",
-  "sb_link_aivy_sub": "ИИ и автоматизация"
+  "sb_link_aivy_sub": "ИИ и автоматизация",
+  "sb_edu1_name": "Вьетнамская академия авиации",
+  "sb_edu1_sub": "Бакалавр англ. яз. (2016) · BBA (2017)",
+  "sb_edu2_name": "Школа управления образованием Хошимина",
+  "sb_edu2_sub": "Сертификат управления образованием (2024)",
+  "sb_email_lbl": "Email",
+  "sb_phone_lbl": "Телефон / Zalo"
 };

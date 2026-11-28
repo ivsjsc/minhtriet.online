@@ -53,12 +53,59 @@
       "Completed": "Completed"
     },
     "categories": {
-      "education-edtech": { "name": "Education & EdTech", "description": "Digital platforms, center operations systems, and educational programs supporting schools, centers, and learners." },
-      "ai-automation": { "name": "AI & Automation", "description": "Applied AI workspaces, smart technology solutions, and workflow automation initiatives." },
-      "business-systems": { "name": "Business Systems & Operations", "description": "Operational software for inventory, financial ledgers, hospitality operations, and internal workflows." },
-      "digital-platforms": { "name": "Digital Platforms & Trust Technology", "description": "E-commerce, QR verification, trust infrastructure, regional portals, and interactive web platforms." },
-      "lifestyle-apps": { "name": "Lifestyle, Health & Applications", "description": "Consumer-facing mobile and web applications for nutrition, personal finance, and productivity." },
-      "client-projects": { "name": "Websites & Client Projects", "description": "External client websites and digital portals delivered with defined project scope." }
+      "education-edtech": {
+        "name": "Education & EdTech",
+        "description": "Digital platforms, center operations systems, and educational programs supporting schools, centers, and learners."
+      },
+      "ai-automation": {
+        "name": "AI & Automation",
+        "description": "Applied AI workspaces, smart technology solutions, and workflow automation initiatives."
+      },
+      "business-systems": {
+        "name": "Business Systems & Operations",
+        "description": "Operational software for inventory, financial ledgers, hospitality operations, and internal workflows."
+      },
+      "digital-platforms": {
+        "name": "Digital Platforms & Trust Technology",
+        "description": "E-commerce, QR verification, trust infrastructure, regional portals, and interactive web platforms."
+      },
+      "lifestyle-apps": {
+        "name": "Lifestyle, Health & Applications",
+        "description": "Consumer-facing mobile and web applications for nutrition, personal finance, and productivity."
+      },
+      "client-projects": {
+        "name": "Websites & Client Projects",
+        "description": "External client websites and digital portals delivered with defined project scope."
+      }
+    },
+    "projects": {
+      "centercare": "Education center operations app for managing students, teachers, classes, attendance, tuition, and internal reporting.",
+      "ivs-academy": "Education ecosystem connecting training programs, K-12 school partnerships, STEM, and international teacher operations.",
+      "ivs-lifeminds": "Life skills education program designed for students within the IVS Academy ecosystem.",
+      "ivs-global-teacher-hub": "Information and support portal for international teachers working in Vietnam.",
+      "aivy-smarthome": "Smart home, IoT, and residential automation solution.",
+      "aivy-ai": "Applied AI workspace and assistant initiative supporting internal documentation and workflow automation.",
+      "wms-by-ivs": "Real-time warehouse and stock ledger system supporting multi-channel inventory, consignment, and receivables.",
+      "bledger": "Business ledger application for tracking revenue, purchases, cash flow, and payables/receivables.",
+      "booking-ops": "Restaurant and hospitality operations system for table reservations, orders, kitchen flow, cashiering, and payments.",
+      "soldout-by-ivs": "Sales and commerce tool supporting product catalog management and order handling.",
+      "moonflow": "Internal process automation prototype for recurring operational tasks.",
+      "fleetcare-internal": "Internal vehicle tracking and fleet operations management tool.",
+      "biz-balance": "Prototype for tracking business income, expenses, invoices, and budgets.",
+      "staysmart": "Prototype for accommodation and rental room management.",
+      "acfmart": "E-commerce platform and partner management hub with integrated product catalog and order workflows.",
+      "qrverified": "Digital product verification system using QR codes with activation states and scan history tracking.",
+      "ivs-trust-platform": "Backend verification, certification, and data integrity infrastructure.",
+      "dongnaicity": "Regional information and real estate portal for Dong Nai province.",
+      "ivs-board-games": "Online board games platform featuring Chess, Xiangqi, Caro, and Monopoly-style gameplay.",
+      "nocnom": "Meal planning, food inventory, and calorie & macronutrient tracking Android application.",
+      "ledger2gether": "Shared group expense tracking and balance splitting web application.",
+      "nurseflow": "Prototype application supporting nursing study and clinical shift workflows.",
+      "healthybite": "Prototype nutrition planning utility.",
+      "strivestreak": "Prototype habit and activity streak tracker.",
+      "kha-dock-homes": "US waterfront construction and dock services digital platform (Florida, USA).",
+      "kha-home": "Architecture and interior design client website.",
+      "luv-yoga": "Yoga studio website with class booking and membership workflows."
     }
   },
   "vi": {
@@ -115,12 +162,59 @@
       "Completed": "Hoàn thành"
     },
     "categories": {
-      "education-edtech": { "name": "Giáo dục & EdTech", "description": "Các nền tảng số, hệ thống vận hành trung tâm và chương trình đào tạo hỗ trợ trường học và người học." },
-      "ai-automation": { "name": "AI & Tự động hóa", "description": "Không gian làm việc AI ứng dụng, giải pháp nhà thông minh và tự động hóa quy trình." },
-      "business-systems": { "name": "Hệ thống & Vận hành Doanh nghiệp", "description": "Phần mềm quản lý kho, sổ kinh doanh, vận hành nhà hàng và quy trình nội bộ." },
-      "digital-platforms": { "name": "Nền tảng số & Công nghệ Tin cậy", "description": "Thương mại điện tử, xác minh QR, hạ tầng tin cậy, cổng thông tin và nền tảng tương tác." },
-      "lifestyle-apps": { "name": "Ứng dụng Đời sống & Sức khỏe", "description": "Ứng dụng web và di động phục vụ dinh dưỡng, tài chính cá nhân và năng suất." },
-      "client-projects": { "name": "Website & Dự án Khách hàng", "description": "Các website và cổng thông tin triển khai cho khách hàng theo phạm vi dự án xác định." }
+      "education-edtech": {
+        "name": "Giáo dục & EdTech",
+        "description": "Các nền tảng số, hệ thống vận hành trung tâm và chương trình đào tạo hỗ trợ trường học và người học."
+      },
+      "ai-automation": {
+        "name": "AI & Tự động hóa",
+        "description": "Không gian làm việc AI ứng dụng, giải pháp nhà thông minh và tự động hóa quy trình."
+      },
+      "business-systems": {
+        "name": "Hệ thống & Vận hành Doanh nghiệp",
+        "description": "Phần mềm quản lý kho, sổ kinh doanh, vận hành nhà hàng và quy trình nội bộ."
+      },
+      "digital-platforms": {
+        "name": "Nền tảng số & Công nghệ Tin cậy",
+        "description": "Thương mại điện tử, xác minh QR, hạ tầng tin cậy, cổng thông tin và nền tảng tương tác."
+      },
+      "lifestyle-apps": {
+        "name": "Ứng dụng Đời sống & Sức khỏe",
+        "description": "Ứng dụng web và di động phục vụ dinh dưỡng, tài chính cá nhân và năng suất."
+      },
+      "client-projects": {
+        "name": "Website & Dự án Khách hàng",
+        "description": "Các website và cổng thông tin triển khai cho khách hàng theo phạm vi dự án xác định."
+      }
+    },
+    "projects": {
+      "centercare": "Ứng dụng quản lý và vận hành trung tâm giáo dục: học viên, giáo viên, lớp học, điểm danh, học phí và báo cáo nội bộ.",
+      "ivs-academy": "Hệ sinh thái chương trình đào tạo, hợp tác giáo dục K-12, STEM và vận hành giáo viên nước ngoài.",
+      "ivs-lifeminds": "Chương trình giáo dục kỹ năng sống cho học sinh trong hệ sinh thái IVS Academy.",
+      "ivs-global-teacher-hub": "Cổng thông tin và hỗ trợ dành cho giáo viên nước ngoài đang làm việc tại Việt Nam.",
+      "aivy-smarthome": "Giải pháp nhà thông minh, IoT và tự động hóa không gian sống.",
+      "aivy-ai": "Không gian làm việc AI ứng dụng hỗ trợ tài liệu nội bộ và tự động hóa quy trình.",
+      "wms-by-ivs": "Hệ thống quản lý kho và sổ giao dịch tồn kho theo thời gian thực, hỗ trợ đa kênh, ký gửi và công nợ.",
+      "bledger": "Ứng dụng sổ kinh doanh theo dõi doanh thu, mua bán, dòng tiền và công nợ.",
+      "booking-ops": "Hệ thống vận hành nhà hàng: đặt bàn, đơn hàng, điều phối bếp, thu ngân và thanh toán.",
+      "soldout-by-ivs": "Công cụ hỗ trợ bán hàng, quản lý danh mục sản phẩm và xử lý đơn hàng.",
+      "moonflow": "Nguyên mẫu tự động hóa quy trình nội bộ cho các tác vụ vận hành lặp lại.",
+      "fleetcare-internal": "Công cụ nội bộ theo dõi phương tiện và vận hành đội xe.",
+      "biz-balance": "Nguyên mẫu theo dõi thu chi, hóa đơn và ngân sách doanh nghiệp.",
+      "staysmart": "Nguyên mẫu quản lý lưu trú và phòng cho thuê.",
+      "acfmart": "Nền tảng thương mại điện tử và quản lý đối tác với danh mục sản phẩm và quy trình đơn hàng tích hợp.",
+      "qrverified": "Hệ thống xác minh sản phẩm bằng mã QR với trạng thái kích hoạt và lịch sử quét.",
+      "ivs-trust-platform": "Hạ tầng backend xác minh, chứng thực và bảo đảm tính toàn vẹn dữ liệu.",
+      "dongnaicity": "Nền tảng thông tin và bất động sản khu vực tỉnh Đồng Nai.",
+      "ivs-board-games": "Nền tảng trò chơi trực tuyến gồm cờ vua, cờ tướng, ca-rô và cờ tỷ phú.",
+      "nocnom": "Ứng dụng Android lập kế hoạch bữa ăn, quản lý thực phẩm, theo dõi calories và dinh dưỡng.",
+      "ledger2gether": "Ứng dụng web quản lý chi tiêu nhóm và chia sẻ số dư minh bạch.",
+      "nurseflow": "Nguyên mẫu ứng dụng hỗ trợ học tập và quy trình ca trực điều dưỡng.",
+      "healthybite": "Nguyên mẫu công cụ lập kế hoạch dinh dưỡng.",
+      "strivestreak": "Nguyên mẫu theo dõi thói quen và chuỗi hoạt động hằng ngày.",
+      "kha-dock-homes": "Nền tảng số cho doanh nghiệp xây dựng bến tàu và công trình ven sông tại Florida, Hoa Kỳ.",
+      "kha-home": "Website khách hàng trong lĩnh vực kiến trúc và thiết kế nội thất.",
+      "luv-yoga": "Website phòng tập yoga tích hợp đặt lịch lớp học và quản lý hội viên."
     }
   },
   "de": {
@@ -169,14 +263,67 @@
     "statusHeading": "Projektstatus",
     "currentStatusPrefix": "Aktueller Status:",
     "lastUpdatedPrefix": "Zuletzt aktualisiert:",
-    "statuses": { "Live": "Live", "In Development": "In Entwicklung", "Prototype": "Prototyp", "Internal": "Intern", "Completed": "Abgeschlossen" },
+    "statuses": {
+      "Live": "Live",
+      "In Development": "In Entwicklung",
+      "Prototype": "Prototyp",
+      "Internal": "Intern",
+      "Completed": "Abgeschlossen"
+    },
     "categories": {
-      "education-edtech": { "name": "Bildung & EdTech", "description": "Digitale Plattformen, Zentrumsbetriebssysteme und Bildungsprogramme." },
-      "ai-automation": { "name": "KI & Automatisierung", "description": "Angewandte KI-Workspaces, Smart-Technology-Lösungen und Workflow-Automatisierung." },
-      "business-systems": { "name": "Geschäftssysteme & Betrieb", "description": "Betriebssoftware für Lager, Finanzbücher, Gastronomie und interne Abläufe." },
-      "digital-platforms": { "name": "Digitale Plattformen & Trust-Technologie", "description": "E-Commerce, QR-Verifizierung, Trust-Infrastruktur und regionale Portale." },
-      "lifestyle-apps": { "name": "Lifestyle, Gesundheit & Anwendungen", "description": "Mobile und Web-Apps für Ernährung, persönliche Finanzen und Produktivität." },
-      "client-projects": { "name": "Websites & Kundenprojekte", "description": "Externe Kundenwebsites und digitale Portale mit definiertem Projektumfang." }
+      "education-edtech": {
+        "name": "Bildung & EdTech",
+        "description": "Digitale Plattformen, Zentrumsbetriebssysteme und Bildungsprogramme."
+      },
+      "ai-automation": {
+        "name": "KI & Automatisierung",
+        "description": "Angewandte KI-Workspaces, Smart-Technology-Lösungen und Workflow-Automatisierung."
+      },
+      "business-systems": {
+        "name": "Geschäftssysteme & Betrieb",
+        "description": "Betriebssoftware für Lager, Finanzbücher, Gastronomie und interne Abläufe."
+      },
+      "digital-platforms": {
+        "name": "Digitale Plattformen & Trust-Technologie",
+        "description": "E-Commerce, QR-Verifizierung, Trust-Infrastruktur und regionale Portale."
+      },
+      "lifestyle-apps": {
+        "name": "Lifestyle, Gesundheit & Anwendungen",
+        "description": "Mobile und Web-Apps für Ernährung, persönliche Finanzen und Produktivität."
+      },
+      "client-projects": {
+        "name": "Websites & Kundenprojekte",
+        "description": "Externe Kundenwebsites und digitale Portale mit definiertem Projektumfang."
+      }
+    },
+    "projects": {
+      "centercare": "App für Bildungszentren zur Verwaltung von Schülern, Lehrkräften, Klassen, Anwesenheit, Gebühren und Berichten.",
+      "ivs-academy": "Bildungsökosystem für Trainingsprogramme, K-12-Schulpartnerschaften, STEM und internationale Lehrkräfte.",
+      "ivs-lifeminds": "Lebenskompetenz-Programm für Schüler im Ökosystem der IVS Academy.",
+      "ivs-global-teacher-hub": "Informations- und Supportportal für internationale Lehrkräfte in Vietnam.",
+      "aivy-smarthome": "Smart-Home-, IoT- und Wohnautomatisierungslösung.",
+      "aivy-ai": "Angewandter KI-Workspace für interne Dokumentation und Workflow-Automatisierung.",
+      "wms-by-ivs": "Echtzeit-Lager- und Bestandsbuchsystem für Multichannel-Bestände, Konsignation und Forderungen.",
+      "bledger": "Geschäftsbuch-App zur Verfolgung von Umsatz, Einkäufen, Cashflow und offenen Posten.",
+      "booking-ops": "Gastronomie-Betriebssystem für Tischreservierungen, Bestellungen, Küche, Kasse und Zahlungen.",
+      "soldout-by-ivs": "Vertriebs- und Handelstool für Produktkataloge und Auftragsabwicklung.",
+      "moonflow": "Interner Prozessautomatisierungs-Prototyp für wiederkehrende Aufgaben.",
+      "fleetcare-internal": "Internes Tool zur Fahrzeugverfolgung und Fuhrparkverwaltung.",
+      "biz-balance": "Prototyp zur Verfolgung von Einnahmen, Ausgaben, Rechnungen und Budgets.",
+      "staysmart": "Prototyp für Unterkunfts- und Zimmerverwaltung.",
+      "acfmart": "E-Commerce-Plattform und Partner-Hub mit integriertem Produktkatalog und Bestellabläufen.",
+      "qrverified": "Digitales Produktverifizierungssystem per QR-Code mit Aktivierungsstatus und Scan-Historie.",
+      "ivs-trust-platform": "Backend-Infrastruktur für Verifizierung, Zertifizierung und Datenintegrität.",
+      "dongnaicity": "Regionales Informations- und Immobilienportal für die Provinz Dong Nai.",
+      "ivs-board-games": "Online-Brettspielplattform mit Schach, Xiangqi, Caro und Monopoly-Spielen.",
+      "nocnom": "Android-App für Essensplanung, Lebensmittelbestand sowie Kalorien- und Makronährstoff-Tracking.",
+      "ledger2gether": "Web-App zur gemeinsamen Gruppenausgaben-Verwaltung und Saldenaufteilung.",
+      "nurseflow": "Prototyp-App zur Unterstützung von Pflegestudium und Schichtabläufen.",
+      "healthybite": "Prototyp eines Ernährungsplanungs-Tools.",
+      "strivestreak": "Prototyp zur Verfolgung von Gewohnheiten und Aktivitätsserien.",
+      "kha-dock-homes": "Digitale Plattform für Wasserbau- und Dock-Services in Florida, USA.",
+      "kha-home": "Kundenwebsite für Architektur und Innenarchitektur.",
+      "luv-yoga": "Yoga-Studio-Website mit Kursbuchung und Mitgliederverwaltung."
     }
   },
   "es": {
@@ -225,14 +372,67 @@
     "statusHeading": "Estado del Proyecto",
     "currentStatusPrefix": "Estado actual:",
     "lastUpdatedPrefix": "Última actualización:",
-    "statuses": { "Live": "En vivo", "In Development": "En desarrollo", "Prototype": "Prototipo", "Internal": "Interno", "Completed": "Completado" },
+    "statuses": {
+      "Live": "En vivo",
+      "In Development": "En desarrollo",
+      "Prototype": "Prototipo",
+      "Internal": "Interno",
+      "Completed": "Completado"
+    },
     "categories": {
-      "education-edtech": { "name": "Educación y EdTech", "description": "Plataformas digitales, sistemas de gestión de centros y programas educativos." },
-      "ai-automation": { "name": "IA y Automatización", "description": "Espacios de trabajo de IA aplicada, tecnología inteligente y automatización de flujos." },
-      "business-systems": { "name": "Sistemas Empresariales y Operaciones", "description": "Software operativo para inventario, contabilidad, hostelería y flujos internos." },
-      "digital-platforms": { "name": "Plataformas Digitales y Tecnología de Confianza", "description": "Comercio electrónico, verificación QR, infraestructura de confianza y portales regionales." },
-      "lifestyle-apps": { "name": "Estilo de Vida, Salud y Aplicaciones", "description": "Aplicaciones web y móviles para nutrición, finanzas personales y productividad." },
-      "client-projects": { "name": "Sitios Web y Proyectos de Clientes", "description": "Sitios web y portales entregados para clientes externos con alcance definido." }
+      "education-edtech": {
+        "name": "Educación y EdTech",
+        "description": "Plataformas digitales, sistemas de gestión de centros y programas educativos."
+      },
+      "ai-automation": {
+        "name": "IA y Automatización",
+        "description": "Espacios de trabajo de IA aplicada, tecnología inteligente y automatización de flujos."
+      },
+      "business-systems": {
+        "name": "Sistemas Empresariales y Operaciones",
+        "description": "Software operativo para inventario, contabilidad, hostelería y flujos internos."
+      },
+      "digital-platforms": {
+        "name": "Plataformas Digitales y Tecnología de Confianza",
+        "description": "Comercio electrónico, verificación QR, infraestructura de confianza y portales regionales."
+      },
+      "lifestyle-apps": {
+        "name": "Estilo de Vida, Salud y Aplicaciones",
+        "description": "Aplicaciones web y móviles para nutrición, finanzas personales y productividad."
+      },
+      "client-projects": {
+        "name": "Sitios Web y Proyectos de Clientes",
+        "description": "Sitios web y portales entregados para clientes externos con alcance definido."
+      }
+    },
+    "projects": {
+      "centercare": "Aplicación para centros educativos: gestión de alumnos, docentes, clases, asistencia, matrículas e informes.",
+      "ivs-academy": "Ecosistema educativo que conecta programas de formación, alianzas K-12, STEM y gestión docente internacional.",
+      "ivs-lifeminds": "Programa de habilidades para la vida diseñado para estudiantes en el ecosistema IVS Academy.",
+      "ivs-global-teacher-hub": "Portal de información y apoyo para profesores internacionales en Vietnam.",
+      "aivy-smarthome": "Solución de hogar inteligente, IoT y automatización residencial.",
+      "aivy-ai": "Espacio de trabajo de IA aplicada para documentación interna y automatización de flujos.",
+      "wms-by-ivs": "Sistema de almacén y libro de inventario en tiempo real para multicanal, consignación y cuentas por cobrar.",
+      "bledger": "Aplicación de libro contable para ingresos, compras, flujo de caja y cuentas pendientes.",
+      "booking-ops": "Sistema operativo de restaurantes para reservas, pedidos, cocina, caja y pagos.",
+      "soldout-by-ivs": "Herramienta comercial para gestión de catálogos de productos y pedidos.",
+      "moonflow": "Prototipo interno de automatización de procesos para tareas operativas recurrentes.",
+      "fleetcare-internal": "Herramienta interna de seguimiento de vehículos y gestión de flotas.",
+      "biz-balance": "Prototipo para seguimiento de ingresos, gastos, facturas y presupuestos.",
+      "staysmart": "Prototipo para gestión de alojamiento y habitaciones en alquiler.",
+      "acfmart": "Plataforma de comercio electrónico y gestión de socios con catálogo y flujos de pedidos.",
+      "qrverified": "Sistema de verificación digital mediante códigos QR con estados de activación e historial de escaneo.",
+      "ivs-trust-platform": "Infraestructura backend de verificación, certificación e integridad de datos.",
+      "dongnaicity": "Portal regional de información y bienes raíces para la provincia de Dong Nai.",
+      "ivs-board-games": "Plataforma de juegos de mesa en línea con ajedrez, xiangqi, caro y juegos tipo Monopoly.",
+      "nocnom": "Aplicación Android para planificación de comidas, inventario de alimentos y seguimiento de calorías y macros.",
+      "ledger2gether": "Aplicación web para seguimiento de gastos compartidos y división de saldos.",
+      "nurseflow": "Prototipo de aplicación para apoyar estudios de enfermería y turnos clínicos.",
+      "healthybite": "Prototipo de utilidad para planificación nutricional.",
+      "strivestreak": "Prototipo de seguimiento de hábitos y rachas de actividad.",
+      "kha-dock-homes": "Plataforma digital para construcción costera y muelles en Florida, EE. UU.",
+      "kha-home": "Sitio web de cliente para arquitectura y diseño de interiores.",
+      "luv-yoga": "Sitio web de estudio de yoga con reservas de clases y membresías."
     }
   },
   "fr": {
@@ -281,14 +481,67 @@
     "statusHeading": "Statut du Projet",
     "currentStatusPrefix": "Statut actuel :",
     "lastUpdatedPrefix": "Dernière mise à jour :",
-    "statuses": { "Live": "En ligne", "In Development": "En développement", "Prototype": "Prototype", "Internal": "Interne", "Completed": "Terminé" },
+    "statuses": {
+      "Live": "En ligne",
+      "In Development": "En développement",
+      "Prototype": "Prototype",
+      "Internal": "Interne",
+      "Completed": "Terminé"
+    },
     "categories": {
-      "education-edtech": { "name": "Éducation & EdTech", "description": "Plateformes numériques, systèmes de gestion de centres et programmes éducatifs." },
-      "ai-automation": { "name": "IA & Automatisation", "description": "Espaces IA appliqués, solutions intelligentes et automatisation des flux." },
-      "business-systems": { "name": "Systèmes d'Entreprise & Opérations", "description": "Logiciels opérationnels pour stocks, comptabilité, restauration et flux internes." },
-      "digital-platforms": { "name": "Plateformes Numériques & Confiance", "description": "E-commerce, vérification QR, infrastructure de confiance et portails régionaux." },
-      "lifestyle-apps": { "name": "Style de vie, Santé & Applications", "description": "Applications web et mobiles pour la nutrition, les finances et la productivité." },
-      "client-projects": { "name": "Sites Web & Projets Clients", "description": "Sites web et portails livrés pour des clients externes avec périmètre défini." }
+      "education-edtech": {
+        "name": "Éducation & EdTech",
+        "description": "Plateformes numériques, systèmes de gestion de centres et programmes éducatifs."
+      },
+      "ai-automation": {
+        "name": "IA & Automatisation",
+        "description": "Espaces IA appliqués, solutions intelligentes et automatisation des flux."
+      },
+      "business-systems": {
+        "name": "Systèmes d'Entreprise & Opérations",
+        "description": "Logiciels opérationnels pour stocks, comptabilité, restauration et flux internes."
+      },
+      "digital-platforms": {
+        "name": "Plateformes Numériques & Confiance",
+        "description": "E-commerce, vérification QR, infrastructure de confiance et portails régionaux."
+      },
+      "lifestyle-apps": {
+        "name": "Style de vie, Santé & Applications",
+        "description": "Applications web et mobiles pour la nutrition, les finances et la productivité."
+      },
+      "client-projects": {
+        "name": "Sites Web & Projets Clients",
+        "description": "Sites web et portails livrés pour des clients externes avec périmètre défini."
+      }
+    },
+    "projects": {
+      "centercare": "Application de gestion pour centres éducatifs : étudiants, enseignants, classes, présences, frais et rapports.",
+      "ivs-academy": "Écosystème éducatif reliant programmes de formation, partenariats K-12, STEM et gestion d'enseignants internationaux.",
+      "ivs-lifeminds": "Programme d'éducation aux compétences de vie au sein de l'écosystème IVS Academy.",
+      "ivs-global-teacher-hub": "Portail d'information et d'assistance pour les enseignants internationaux au Vietnam.",
+      "aivy-smarthome": "Solution de maison connectée, IoT et domotique résidentielle.",
+      "aivy-ai": "Espace IA appliqué pour la documentation interne et l'automatisation des flux.",
+      "wms-by-ivs": "Système d'entrepôt et registre de stock en temps réel pour multicanal, consignation et créances.",
+      "bledger": "Application de livre comptable pour revenus, achats, trésorerie et dettes/créances.",
+      "booking-ops": "Système d'exploitation de restaurant pour réservations, commandes, cuisine, caisse et paiements.",
+      "soldout-by-ivs": "Outil commercial pour la gestion de catalogue produits et de commandes.",
+      "moonflow": "Prototype interne d'automatisation de processus pour tâches opérationnelles récurrentes.",
+      "fleetcare-internal": "Outil interne de suivi des véhicules et de gestion de flotte.",
+      "biz-balance": "Prototype de suivi des revenus, dépenses, factures et budgets.",
+      "staysmart": "Prototype de gestion d'hébergement et de chambres à louer.",
+      "acfmart": "Plateforme e-commerce et hub partenaires avec catalogue produits et flux de commandes.",
+      "qrverified": "Système de vérification numérique par QR code avec états d'activation et historique de scan.",
+      "ivs-trust-platform": "Infrastructure backend de vérification, certification et intégrité des données.",
+      "dongnaicity": "Portail régional d'information et d'immobilier pour la province de Dong Nai.",
+      "ivs-board-games": "Plateforme de jeux de société en ligne : échecs, xiangqi, caro et Monopoly.",
+      "nocnom": "Application Android de planification des repas, gestion des aliments et suivi des calories/macros.",
+      "ledger2gether": "Application web de suivi des dépenses partagées et de répartition des soldes.",
+      "nurseflow": "Prototype d'application pour les études en soins infirmiers et les gardes cliniques.",
+      "healthybite": "Prototype d'outil de planification nutritionnelle.",
+      "strivestreak": "Prototype de suivi d'habitudes et de séries d'activités.",
+      "kha-dock-homes": "Plateforme numérique pour la construction maritime et de quais en Floride, États-Unis.",
+      "kha-home": "Site web client d'architecture et de design d'intérieur.",
+      "luv-yoga": "Site web de studio de yoga avec réservation de cours et gestion d'abonnements."
     }
   },
   "ja": {
@@ -337,14 +590,67 @@
     "statusHeading": "プロジェクト状況",
     "currentStatusPrefix": "現在のステータス:",
     "lastUpdatedPrefix": "最終更新日:",
-    "statuses": { "Live": "公開中", "In Development": "開発中", "Prototype": "プロトタイプ", "Internal": "社内ツール", "Completed": "完了" },
+    "statuses": {
+      "Live": "公開中",
+      "In Development": "開発中",
+      "Prototype": "プロトタイプ",
+      "Internal": "社内ツール",
+      "Completed": "完了"
+    },
     "categories": {
-      "education-edtech": { "name": "教育・EdTech", "description": "学校・教育センター・学習者を支援するプラットフォームと教育プログラム。" },
-      "ai-automation": { "name": "AI・自動化", "description": "応用AIワークスペース、スマート技術、業務自動化ソリューション。" },
-      "business-systems": { "name": "業務システム・オペレーション", "description": "在庫管理、会計台帳、店舗運営、社内ワークフロー向けソフトウェア。" },
-      "digital-platforms": { "name": "デジタルプラットフォーム・トラスト技術", "description": "EC、QR認証、トラスト基盤、地域情報ポータル、Webプラットフォーム。" },
-      "lifestyle-apps": { "name": "ライフスタイル・健康・アプリ", "description": "栄養管理、家計管理、生産性向上のためのモバイル・Webアプリ。" },
-      "client-projects": { "name": "Webサイト・クライアント案件", "description": "明確なスコープで構築・納品した外部クライアント向けWebサイト。" }
+      "education-edtech": {
+        "name": "教育・EdTech",
+        "description": "学校・教育センター・学習者を支援するプラットフォームと教育プログラム。"
+      },
+      "ai-automation": {
+        "name": "AI・自動化",
+        "description": "応用AIワークスペース、スマート技術、業務自動化ソリューション。"
+      },
+      "business-systems": {
+        "name": "業務システム・オペレーション",
+        "description": "在庫管理、会計台帳、店舗運営、社内ワークフロー向けソフトウェア。"
+      },
+      "digital-platforms": {
+        "name": "デジタルプラットフォーム・トラスト技術",
+        "description": "EC、QR認証、トラスト基盤、地域情報ポータル、Webプラットフォーム。"
+      },
+      "lifestyle-apps": {
+        "name": "ライフスタイル・健康・アプリ",
+        "description": "栄養管理、家計管理、生産性向上のためのモバイル・Webアプリ。"
+      },
+      "client-projects": {
+        "name": "Webサイト・クライアント案件",
+        "description": "明確なスコープで構築・納品した外部クライアント向けWebサイト。"
+      }
+    },
+    "projects": {
+      "centercare": "受講生、講師、クラス、出欠、授業料、社内レポートを一元管理する教育センター運営アプリ。",
+      "ivs-academy": "研修プログラム、K-12学校連携、STEM教育、外国人講師運営をつなぐ教育エコシステム。",
+      "ivs-lifeminds": "IVS Academyエコシステム内で提供される生徒向けライフスキル教育プログラム。",
+      "ivs-global-teacher-hub": "ベトナムで働く外国人講師向けの情報・サポートポータル。",
+      "aivy-smarthome": "スマートホーム、IoT、住宅オートメーションソリューション。",
+      "aivy-ai": "社内ドキュメント作成と業務自動化を支援する応用AIワークスペース。",
+      "wms-by-ivs": "マルチチャネル在庫、委託販売、売掛金をリアルタイムに管理する倉庫・在庫台帳システム。",
+      "bledger": "売上、仕入、キャッシュフロー、買掛・売掛金を記録する事業帳簿アプリ。",
+      "booking-ops": "席予約、注文、キッチン連携、レジ会計、決済を統合する飲食店運営システム。",
+      "soldout-by-ivs": "商品カタログ管理と注文処理を支援する販売・コマースツール。",
+      "moonflow": "定型業務向けの社内プロセス自動化プロトタイプ。",
+      "fleetcare-internal": "車両追跡およびフリート運行管理のための社内ツール。",
+      "biz-balance": "事業の収支、請求書、予算を追跡するためのプロトタイプ。",
+      "staysmart": "宿泊施設および賃貸ルーム管理のためのプロトタイプ。",
+      "acfmart": "商品カタログと注文フローを統合したECプラットフォームおよびパートナー管理ハブ。",
+      "qrverified": "有効化ステータスとスキャン履歴を追跡できるQRコードデジタル認証システム。",
+      "ivs-trust-platform": "認証、証明、データ整合性を担保するバックエンド・トラスト基盤。",
+      "dongnaicity": "ドンナイ省向けの地域情報および不動産ポータル。",
+      "ivs-board-games": "チェス、シャンチー、五目並べ、モノポリー風ゲームを楽しめるオンラインボードゲーム基盤。",
+      "nocnom": "食事計画、食材在庫、カロリー・栄養素を追跡するAndroidアプリ。",
+      "ledger2gether": "グループでの共有支出管理と精算を行うWebアプリ。",
+      "nurseflow": "看護学習と臨床シフト業務を支援するプロトタイプアプリ。",
+      "healthybite": "栄養計画ユーティリティのプロトタイプ。",
+      "strivestreak": "習慣と継続記録を追跡するプロトタイプ。",
+      "kha-dock-homes": "米国フロリダ州のウォーターフロント建設・ドック工事向けデジタルプラットフォーム。",
+      "kha-home": "建築およびインテリアデザイン企業のクライアントWebサイト。",
+      "luv-yoga": "クラス予約と会員管理ワークフローを備えたヨガスタジオWebサイト。"
     }
   },
   "ko": {
@@ -393,14 +699,67 @@
     "statusHeading": "프로젝트 상태",
     "currentStatusPrefix": "현재 상태:",
     "lastUpdatedPrefix": "최근 업데이트:",
-    "statuses": { "Live": "운영 중", "In Development": "개발 중", "Prototype": "프로토타입", "Internal": "내부 도구", "Completed": "완료" },
+    "statuses": {
+      "Live": "운영 중",
+      "In Development": "개발 중",
+      "Prototype": "프로토타입",
+      "Internal": "내부 도구",
+      "Completed": "완료"
+    },
     "categories": {
-      "education-edtech": { "name": "교육 및 EdTech", "description": "학교, 교육 센터 및 학습자를 지원하는 디지털 플랫폼과 교육 프로그램." },
-      "ai-automation": { "name": "AI 및 자동화", "description": "응용 AI 워크스페이스, 스마트 기술 솔루션 및 워크플로우 자동화." },
-      "business-systems": { "name": "비즈니스 시스템 및 운영", "description": "재고, 재무 원장, 매장 운영 및 내부 워크플로우를 위한 운영 소프트웨어." },
-      "digital-platforms": { "name": "디지털 플랫폼 및 신뢰 기술", "description": "전자상거래, QR 인증, 신뢰 인프라, 지역 포털 및 인터랙티브 웹 플랫폼." },
-      "lifestyle-apps": { "name": "라이프스타일, 건강 및 앱", "description": "영양, 개인 금융 및 생산성을 위한 모바일 및 웹 애플리케이션." },
-      "client-projects": { "name": "웹사이트 및 클라이언트 프로젝트", "description": "정의된 프로젝트 범위로 제공된 외부 클라이언트 웹사이트 및 포털." }
+      "education-edtech": {
+        "name": "교육 및 EdTech",
+        "description": "학교, 교육 센터 및 학습자를 지원하는 디지털 플랫폼과 교육 프로그램."
+      },
+      "ai-automation": {
+        "name": "AI 및 자동화",
+        "description": "응용 AI 워크스페이스, 스마트 기술 솔루션 및 워크플로우 자동화."
+      },
+      "business-systems": {
+        "name": "비즈니스 시스템 및 운영",
+        "description": "재고, 재무 원장, 매장 운영 및 내부 워크플로우를 위한 운영 소프트웨어."
+      },
+      "digital-platforms": {
+        "name": "디지털 플랫폼 및 신뢰 기술",
+        "description": "전자상거래, QR 인증, 신뢰 인프라, 지역 포털 및 인터랙티브 웹 플랫폼."
+      },
+      "lifestyle-apps": {
+        "name": "라이프스타일, 건강 및 앱",
+        "description": "영양, 개인 금융 및 생산성을 위한 모바일 및 웹 애플리케이션."
+      },
+      "client-projects": {
+        "name": "웹사이트 및 클라이언트 프로젝트",
+        "description": "정의된 프로젝트 범위로 제공된 외부 클라이언트 웹사이트 및 포털."
+      }
+    },
+    "projects": {
+      "centercare": "학생, 강사, 수업, 출석, 수강료 및 내부 보고서를 관리하는 교육 센터 운영 앱입니다.",
+      "ivs-academy": "교육 프로그램, K-12 학교 협력, STEM 및 외국인 교사 운영을 연결하는 교육 생태계입니다.",
+      "ivs-lifeminds": "IVS Academy 생태계 내 학생들을 위한 생활 기술 교육 프로그램입니다.",
+      "ivs-global-teacher-hub": "베트남에서 근무하는 외국인 교사를 위한 정보 및 지원 포털입니다.",
+      "aivy-smarthome": "스마트홈, IoT 및 주거 자동화 솔루션입니다.",
+      "aivy-ai": "내부 문서화 및 워크플로우 자동화를 지원하는 응용 AI 워크스페이스입니다.",
+      "wms-by-ivs": "멀티채널 재고, 위탁 판매 및 매출채권을 실시간으로 지원하는 창고·재고 원장 시스템입니다.",
+      "bledger": "매출, 매입, 현금 흐름 및 미수·미지급금을 추적하는 비즈니스 장부 앱입니다.",
+      "booking-ops": "테이블 예약, 주문, 주방 연동, 계산 및 결제를 위한 레스토랑 운영 시스템입니다.",
+      "soldout-by-ivs": "상품 카탈로그 관리 및 주문 처리를 지원하는 판매·커머스 도구입니다.",
+      "moonflow": "반복적인 운영 작업을 위한 내부 프로세스 자동화 프로토타입입니다.",
+      "fleetcare-internal": "차량 추적 및 차량 운영 관리를 위한 내부 도구입니다.",
+      "biz-balance": "비즈니스 수입, 지출, 송장 및 예산을 추적하는 프로토타입입니다.",
+      "staysmart": "숙박 및 임대 객실 관리를 위한 프로토타입입니다.",
+      "acfmart": "상품 카탈로그와 주문 워크플로우가 통합된 전자상거래 및 파트너 관리 허브입니다.",
+      "qrverified": "활성화 상태 및 스캔 기록 추적을 지원하는 QR 코드 디지털 제품 인증 시스템입니다.",
+      "ivs-trust-platform": "검증, 인증 및 데이터 무결성을 위한 백엔드 신뢰 인프라입니다.",
+      "dongnaicity": "동나이 성 지역 정보 및 부동산 포털입니다.",
+      "ivs-board-games": "체스, 장기(샹치), 오목, 모노폴리 스타일 게임을 제공하는 온라인 보드게임 플랫폼입니다.",
+      "nocnom": "식단 계획, 식품 재고, 칼로리 및 영양소 추적을 지원하는 Android 앱입니다.",
+      "ledger2gether": "그룹 공동 지출 추적 및 잔액 정산 웹 애플리케이션입니다.",
+      "nurseflow": "간호 학습 및 임상 교대 근무 워크플로우를 지원하는 프로토타입 앱입니다.",
+      "healthybite": "영양 계획 유틸리티 프로토타입입니다.",
+      "strivestreak": "습관 및 활동 연속 기록 추적 프로토타입입니다.",
+      "kha-dock-homes": "미국 플로리다 해안 건설 및 도크 서비스 디지털 플랫폼입니다.",
+      "kha-home": "건축 및 인테리어 디자인 클라이언트 웹사이트입니다.",
+      "luv-yoga": "수업 예약 및 멤버십 워크플로우를 갖춘 요가 스튜디오 웹사이트입니다."
     }
   },
   "ru": {
@@ -449,14 +808,67 @@
     "statusHeading": "Статус проекта",
     "currentStatusPrefix": "Текущий статус:",
     "lastUpdatedPrefix": "Последнее обновление:",
-    "statuses": { "Live": "Работает", "In Development": "В разработке", "Prototype": "Прототип", "Internal": "Внутренний", "Completed": "Завершён" },
+    "statuses": {
+      "Live": "Работает",
+      "In Development": "В разработке",
+      "Prototype": "Прототип",
+      "Internal": "Внутренний",
+      "Completed": "Завершён"
+    },
     "categories": {
-      "education-edtech": { "name": "Образование и EdTech", "description": "Цифровые платформы, системы управления центрами и образовательные программы." },
-      "ai-automation": { "name": "ИИ и автоматизация", "description": "Прикладные ИИ-инструменты, умные технологии и автоматизация процессов." },
-      "business-systems": { "name": "Бизнес-системы и операции", "description": "ПО для складского учёта, финансов, сферы гостеприимства и внутренних процессов." },
-      "digital-platforms": { "name": "Цифровые платформы и доверие", "description": "Электронная коммерция, QR-верификация, инфраструктура доверия и порталы." },
-      "lifestyle-apps": { "name": "Здоровье, быт и приложения", "description": "Мобильные и веб-приложения для питания, личных финансов и продуктивности." },
-      "client-projects": { "name": "Сайты и клиентские проекты", "description": "Внешние клиентские веб-сайты и порталы, выполненные в рамках заданного объёма." }
+      "education-edtech": {
+        "name": "Образование и EdTech",
+        "description": "Цифровые платформы, системы управления центрами и образовательные программы."
+      },
+      "ai-automation": {
+        "name": "ИИ и автоматизация",
+        "description": "Прикладные ИИ-инструменты, умные технологии и автоматизация процессов."
+      },
+      "business-systems": {
+        "name": "Бизнес-системы и операции",
+        "description": "ПО для складского учёта, финансов, сферы гостеприимства и внутренних процессов."
+      },
+      "digital-platforms": {
+        "name": "Цифровые платформы и доверие",
+        "description": "Электронная коммерция, QR-верификация, инфраструктура доверия и порталы."
+      },
+      "lifestyle-apps": {
+        "name": "Здоровье, быт и приложения",
+        "description": "Мобильные и веб-приложения для питания, личных финансов и продуктивности."
+      },
+      "client-projects": {
+        "name": "Сайты и клиентские проекты",
+        "description": "Внешние клиентские веб-сайты и порталы, выполненные в рамках заданного объёма."
+      }
+    },
+    "projects": {
+      "centercare": "Приложение для учебных центров: учёт студентов, преподавателей, расписания, посещаемости, оплат и отчётов.",
+      "ivs-academy": "Образовательная экосистема: учебные программы, партнёрство со школами K-12, STEM и работа с иностранными преподавателями.",
+      "ivs-lifeminds": "Программа обучения жизненным навыкам для школьников в экосистеме IVS Academy.",
+      "ivs-global-teacher-hub": "Информационный и сервисный портал для иностранных преподавателей во Вьетнаме.",
+      "aivy-smarthome": "Решение для умного дома, IoT и автоматизации жилья.",
+      "aivy-ai": "Прикладное ИИ-пространство для внутренней документации и автоматизации рабочих процессов.",
+      "wms-by-ivs": "Складской и товарный учёт в реальном времени: мультиканальные остатки, консигнация и дебиторка.",
+      "bledger": "Бизнес-реестр для учёта выручки, закупок, денежного потока и расчётов с контрагентами.",
+      "booking-ops": "Система управления рестораном: бронь столов, заказы, кухня, касса и платежи.",
+      "soldout-by-ivs": "Инструмент продаж для управления каталогом товаров и обработки заказов.",
+      "moonflow": "Внутренний прототип автоматизации повторяющихся операционных задач.",
+      "fleetcare-internal": "Внутренний инструмент мониторинга транспорта и управления автопарком.",
+      "biz-balance": "Прототип для учёта доходов, расходов, счетов и бюджетов.",
+      "staysmart": "Прототип для управления размещением и арендными номерами.",
+      "acfmart": "Платформа электронной коммерции и управления партнёрами с каталогом и заказами.",
+      "qrverified": "Система цифровой проверки подлинности по QR-кодам с отслеживанием активации и сканирований.",
+      "ivs-trust-platform": "Бэкенд-инфраструктура верификации, сертификации и целостности данных.",
+      "dongnaicity": "Региональный информационный и риелторский портал провинции Донгнай.",
+      "ivs-board-games": "Онлайн-платформа настольных игр: шахматы, сянци, каро и монополия.",
+      "nocnom": "Android-приложение для планирования питания, учёта продуктов, калорий и макронутриентов.",
+      "ledger2gether": "Веб-приложение для совместного учёта групповых расходов и расчёта балансов.",
+      "nurseflow": "Прототип приложения для обучения сестринскому делу и рабочих смен.",
+      "healthybite": "Прототип инструмента для планирования питания.",
+      "strivestreak": "Прототип трекера привычек и серий активности.",
+      "kha-dock-homes": "Цифровая платформа для прибрежного строительства и причалов во Флориде, США.",
+      "kha-home": "Клиентский сайт по архитектуре и дизайну интерьеров.",
+      "luv-yoga": "Сайт йога-студии с записью на занятия и управлением абонементами."
     }
   },
   "th": {
@@ -505,14 +917,67 @@
     "statusHeading": "สถานะโครงการ",
     "currentStatusPrefix": "สถานะปัจจุบัน:",
     "lastUpdatedPrefix": "อัปเดตล่าสุด:",
-    "statuses": { "Live": "ใช้งานจริง", "In Development": "กำลังพัฒนา", "Prototype": "ต้นแบบ", "Internal": "ภายใน", "Completed": "เสร็จสมบูรณ์" },
+    "statuses": {
+      "Live": "ใช้งานจริง",
+      "In Development": "กำลังพัฒนา",
+      "Prototype": "ต้นแบบ",
+      "Internal": "ภายใน",
+      "Completed": "เสร็จสมบูรณ์"
+    },
     "categories": {
-      "education-edtech": { "name": "การศึกษาและ EdTech", "description": "แพลตฟอร์มดิจิทัล ระบบบริหารศูนย์การศึกษา และโปรแกรมการเรียนรู้" },
-      "ai-automation": { "name": "AI และระบบอัตโนมัติ", "description": "พื้นที่ทำงาน AI ประยุกต์ โซลูชันสมาร์ทเทคโนโลยี และระบบอัตโนมัติ" },
-      "business-systems": { "name": "ระบบธุรกิจและการดำเนินงาน", "description": "ซอฟต์แวร์จัดการคลังสินค้า บัญชีธุรกิจ งานบริการ และเวิร์กโฟลว์ภายใน" },
-      "digital-platforms": { "name": "แพลตฟอร์มดิจิทัลและความน่าเชื่อถือ", "description": "อีคอมเมิร์ซ การตรวจสอบ QR โครงสร้างพื้นฐานความน่าเชื่อถือ และพอร์ทัล" },
-      "lifestyle-apps": { "name": "ไลฟ์สไตล์ สุขภาพ และแอปพลิเคชัน", "description": "แอปมือถือและเว็บสำหรับโภชนาการ การเงินส่วนบุคคล และผลิตภาพ" },
-      "client-projects": { "name": "เว็บไซต์และโครงการลูกค้า", "description": "เว็บไซต์และพอร์ทัลสำหรับลูกค้าภายนอกตามขอบเขตงานที่กำหนด" }
+      "education-edtech": {
+        "name": "การศึกษาและ EdTech",
+        "description": "แพลตฟอร์มดิจิทัล ระบบบริหารศูนย์การศึกษา และโปรแกรมการเรียนรู้"
+      },
+      "ai-automation": {
+        "name": "AI และระบบอัตโนมัติ",
+        "description": "พื้นที่ทำงาน AI ประยุกต์ โซลูชันสมาร์ทเทคโนโลยี และระบบอัตโนมัติ"
+      },
+      "business-systems": {
+        "name": "ระบบธุรกิจและการดำเนินงาน",
+        "description": "ซอฟต์แวร์จัดการคลังสินค้า บัญชีธุรกิจ งานบริการ และเวิร์กโฟลว์ภายใน"
+      },
+      "digital-platforms": {
+        "name": "แพลตฟอร์มดิจิทัลและความน่าเชื่อถือ",
+        "description": "อีคอมเมิร์ซ การตรวจสอบ QR โครงสร้างพื้นฐานความน่าเชื่อถือ และพอร์ทัล"
+      },
+      "lifestyle-apps": {
+        "name": "ไลฟ์สไตล์ สุขภาพ และแอปพลิเคชัน",
+        "description": "แอปมือถือและเว็บสำหรับโภชนาการ การเงินส่วนบุคคล และผลิตภาพ"
+      },
+      "client-projects": {
+        "name": "เว็บไซต์และโครงการลูกค้า",
+        "description": "เว็บไซต์และพอร์ทัลสำหรับลูกค้าภายนอกตามขอบเขตงานที่กำหนด"
+      }
+    },
+    "projects": {
+      "centercare": "แอปบริหารจัดการศูนย์การศึกษา: นักเรียน ครู ชั้นเรียน การเช็กชื่อ ค่าเล่าเรียน และรายงานภายใน",
+      "ivs-academy": "ระบบนิเวศการศึกษาเชื่อมโยงหลักสูตร ความร่วมมือโรงเรียน K-12 สะเต็มศึกษา และการบริหารครูต่างชาติ",
+      "ivs-lifeminds": "หลักสูตรทักษะชีวิตสำหรับนักเรียนในระบบนิเวศของ IVS Academy",
+      "ivs-global-teacher-hub": "พอร์ทัลข้อมูลและสนับสนุนสำหรับครูต่างชาติที่ทำงานในเวียดนาม",
+      "aivy-smarthome": "โซลูชันบ้านอัจฉริยะ IoT และระบบอัตโนมัติสำหรับที่อยู่อาศัย",
+      "aivy-ai": "พื้นที่ทำงาน AI ประยุกต์สำหรับจัดทำเอกสารภายในและระบบอัตโนมัติ",
+      "wms-by-ivs": "ระบบคลังสินค้าและสมุดบัญชีสต็อกเรียลไทม์ รองรับหลายช่องทาง ฝากขาย และลูกหนี้",
+      "bledger": "แอปสมุดบัญชีธุรกิจสำหรับติดตามรายได้ การซื้อ กระแสเงินสด และเจ้าหนี้/ลูกหนี้",
+      "booking-ops": "ระบบปฏิบัติการร้านอาหาร: จองโต๊ะ รับออเดอร์ ครัว แคชเชียร์ และการชำระเงิน",
+      "soldout-by-ivs": "เครื่องมือช่วยขาย จัดการแคตตาล็อกสินค้า และจัดการคำสั่งซื้อ",
+      "moonflow": "ต้นแบบระบบอัตโนมัติภายในสำหรับงานปฏิบัติการที่ทำซ้ำ",
+      "fleetcare-internal": "เครื่องมือภายในสำหรับติดตามยานพาหนะและบริหารกองรถ",
+      "biz-balance": "ต้นแบบติดตามรายรับ รายจ่าย ใบแจ้งหนี้ และงบประมาณธุรกิจ",
+      "staysmart": "ต้นแบบระบบจัดการที่พักและห้องเช่า",
+      "acfmart": "แพลตฟอร์มอีคอมเมิร์ซและจัดการพันธมิตรพร้อมแคตตาล็อกสินค้าและระบบสั่งซื้อ",
+      "qrverified": "ระบบตรวจสอบสินค้าดิจิทัลด้วย QR Code พร้อมสถานะการเปิดใช้งานและประวัติการสแกน",
+      "ivs-trust-platform": "โครงสร้างพื้นฐานแบ็กเอนด์สำหรับการตรวจสอบ รับรอง และความถูกต้องของข้อมูล",
+      "dongnaicity": "พอร์ทัลข้อมูลท้องถิ่นและอสังหาริมทรัพย์สำหรับจังหวัดด่งนาย",
+      "ivs-board-games": "แพลตฟอร์มเกมกระดานออนไลน์ ทั้งหมากรุกสากล หมากรุกจีน โอเอ็กซ์ และเกมเศรษฐี",
+      "nocnom": "แอป Android วางแผนมื้ออาหาร จัดการวัตถุดิบ และติดตามแคลอรีและสารอาหาร",
+      "ledger2gether": "เว็บแอปบันทึกรายจ่ายกลุ่มและคำนวณยอดแบ่งจ่าย",
+      "nurseflow": "ต้นแบบแอปสนับสนุนการเรียนพยาบาลและตารางเวรปฏิบัติงาน",
+      "healthybite": "ต้นแบบเครื่องมือวางแผนโภชนาการ",
+      "strivestreak": "ต้นแบบติดตามนิสัยและความต่อเนื่องของกิจกรรม",
+      "kha-dock-homes": "แพลตฟอร์มดิจิทัลสำหรับงานก่อสร้างริมน้ำและท่าเรือในฟลอริดา สหรัฐอเมริกา",
+      "kha-home": "เว็บไซต์ลูกค้าด้านสถาปัตยกรรมและการออกแบบตกแต่งภายใน",
+      "luv-yoga": "เว็บไซต์สตูดิโอโยคะพร้อมระบบจองคลาสและสมาชิก"
     }
   },
   "zh": {
@@ -561,14 +1026,67 @@
     "statusHeading": "项目状态",
     "currentStatusPrefix": "当前状态：",
     "lastUpdatedPrefix": "最近更新：",
-    "statuses": { "Live": "已上线", "In Development": "开发中", "Prototype": "原型", "Internal": "内部工具", "Completed": "已完成" },
+    "statuses": {
+      "Live": "已上线",
+      "In Development": "开发中",
+      "Prototype": "原型",
+      "Internal": "内部工具",
+      "Completed": "已完成"
+    },
     "categories": {
-      "education-edtech": { "name": "教育与 EdTech", "description": "服务学校、培训中心与学习者的数字平台、运营管理系统及教学项目。" },
-      "ai-automation": { "name": "AI 与自动化", "description": "应用型 AI 工作台、智能家居物联网及工作流自动化方案。" },
-      "business-systems": { "name": "企业系统与运营", "description": "面向仓储库存、商业账簿、餐饮运营及内部流程的管理系统。" },
-      "digital-platforms": { "name": "数字平台与信任技术", "description": "电子商务、二维码防伪验证、信任基础设施与区域信息门户。" },
-      "lifestyle-apps": { "name": "生活、健康与实用应用", "description": "面向营养膳食、个人财务与效率提升的移动端和 Web 应用。" },
-      "client-projects": { "name": "网站与客户项目", "description": "按明确范围交付的外部客户网站与数字门户。" }
+      "education-edtech": {
+        "name": "教育与 EdTech",
+        "description": "服务学校、培训中心与学习者的数字平台、运营管理系统及教学项目。"
+      },
+      "ai-automation": {
+        "name": "AI 与自动化",
+        "description": "应用型 AI 工作台、智能家居物联网及工作流自动化方案。"
+      },
+      "business-systems": {
+        "name": "企业系统与运营",
+        "description": "面向仓储库存、商业账簿、餐饮运营及内部流程的管理系统。"
+      },
+      "digital-platforms": {
+        "name": "数字平台与信任技术",
+        "description": "电子商务、二维码防伪验证、信任基础设施与区域信息门户。"
+      },
+      "lifestyle-apps": {
+        "name": "生活、健康与实用应用",
+        "description": "面向营养膳食、个人财务与效率提升的移动端和 Web 应用。"
+      },
+      "client-projects": {
+        "name": "网站与客户项目",
+        "description": "按明确范围交付的外部客户网站与数字门户。"
+      }
+    },
+    "projects": {
+      "centercare": "教育中心运营应用，用于管理学员、教师、班级、考勤、学费与内部报表。",
+      "ivs-academy": "连接培训项目、K-12 校企合作、STEM 教育及外籍教师运营的教育生态系统。",
+      "ivs-lifeminds": "IVS Academy 生态体系内面向学生的生活技能教育项目。",
+      "ivs-global-teacher-hub": "面向在越外籍教师的信息与支持门户。",
+      "aivy-smarthome": "智能家居、物联网（IoT）与住宅自动化解决方案。",
+      "aivy-ai": "支持内部文档编写与工作流自动化的应用型 AI 工作台。",
+      "wms-by-ivs": "实时仓储与库存台账系统，支持多渠道库存、寄售与应收账款管理。",
+      "bledger": "商业账簿应用，用于追踪营收、采购、现金流及应收应付款。",
+      "booking-ops": "餐饮运营系统，涵盖订座、点单、后厨流转、收银与支付。",
+      "soldout-by-ivs": "支持商品目录管理与订单处理的销售电商工具。",
+      "moonflow": "面向重复性运营任务的内部流程自动化原型。",
+      "fleetcare-internal": "用于车辆追踪与车队运营管理的内部工具。",
+      "biz-balance": "用于追踪企业收支、发票与预算的原型。",
+      "staysmart": "用于住宿与出租客房管理的原型。",
+      "acfmart": "集成商品目录与订单流程的电子商务平台及合作伙伴管理中心。",
+      "qrverified": "基于二维码的数字防伪验证系统，支持激活状态与扫码历史追踪。",
+      "ivs-trust-platform": "用于验证、认证与数据完整性保障的后端信任基础设施。",
+      "dongnaicity": "面向同奈省的区域信息与房产门户平台。",
+      "ivs-board-games": "在线棋牌桌游平台，包含国际象棋、中国象棋、五子棋与大富翁类游戏。",
+      "nocnom": "用于膳食规划、食材库存以及热量与宏量营养素追踪的 Android 应用。",
+      "ledger2gether": "用于群组共同记账与余额分摊的 Web 应用。",
+      "nurseflow": "支持护理学习与临床排班流程的原型应用。",
+      "healthybite": "营养规划工具原型。",
+      "strivestreak": "习惯养成与连续打卡追踪原型。",
+      "kha-dock-homes": "美国佛罗里达州滨水建筑与码头工程企业的数字平台。",
+      "kha-home": "建筑与室内设计客户官网。",
+      "luv-yoga": "集成课程预约与会员管理流程的瑜伽馆网站。"
     }
   }
 }
