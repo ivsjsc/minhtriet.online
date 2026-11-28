@@ -285,11 +285,14 @@ ul, ol { margin: 0; padding: 0; }
 .profile-main { padding: 20px 0 36px; }
 
 .profile-hero {
-  overflow: hidden;
+  overflow: visible;
+  position: relative;
+  z-index: 25;
   margin-bottom: 18px;
 }
 .profile-cover {
   height: 168px;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
   background: linear-gradient(125deg, var(--color-cover-start) 0%, var(--color-cover-mid) 58%, var(--color-cover-end) 100%);
   position: relative;
 }
