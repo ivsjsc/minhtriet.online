@@ -329,6 +329,13 @@ ul, ol { margin: 0; padding: 0; }
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-card);
   line-height: 1.25;
+  text-decoration: none;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+a.cap-badge-card:hover {
+  transform: translateY(-1px);
+  border-color: var(--color-accent);
+  text-decoration: none;
 }
 .cap-badge-icon {
   flex: 0 0 auto; width: 32px; height: 32px; border-radius: 8px;
@@ -685,8 +692,13 @@ ul, ol { margin: 0; padding: 0; }
   .profile-avatar-wrap { width: 100px; height: 100px; }
   .profile-hero-top { margin-top: -50px; }
   .profile-capability-cards {
-    order: 3; position: static; width: 100%; padding: 0 16px 16px; gap: 8px;
+    position: absolute; top: 10px; right: 12px;
+    width: calc(100% - 140px); max-width: 215px; gap: 6px;
   }
+  .cap-badge-card { padding: 5px 8px; gap: 7px; }
+  .cap-badge-icon { width: 24px; height: 24px; font-size: 11px; border-radius: 6px; }
+  .cap-badge-text strong { font-size: 11.5px; }
+  .cap-badge-text small { font-size: 10px; }
   .hero-socials { margin-left: 0; width: 100%; justify-content: flex-start; padding-top: 4px; }
   .profile-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .profile-actions .btn { width: 100%; justify-content: center; min-height: 42px; }
