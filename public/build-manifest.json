@@ -9,17 +9,17 @@
     {
       "path": "404.html",
       "bytes": 3601,
-      "sha256": "08112f514427c6f73906ae7eed25aacba5fc98173dfa385a0c7c113ee3e62d64"
+      "sha256": "1723b13bace07734bc863a7c212192d1c94a91f5ac1475adaf85cc825c704356"
     },
     {
-      "path": "assets/site.189d16f70a57.js",
-      "bytes": 14500,
-      "sha256": "189d16f70a57c1f7d719308b3702af434f6910e5c996f4a997e1630600f774a2"
+      "path": "assets/site.4b6b2dd898f7.css",
+      "bytes": 40461,
+      "sha256": "4b6b2dd898f7d8b347164841cf2e4e1e5ce917712c19174205987c9ac6d4886d"
     },
     {
-      "path": "assets/site.e26efe20831a.css",
-      "bytes": 36163,
-      "sha256": "e26efe20831a63d8492dc3ee7b56abd66dafce09c99bace7c4e16fe0a3777992"
+      "path": "assets/site.b91f36adbd18.js",
+      "bytes": 15579,
+      "sha256": "b91f36adbd1821c504eab115d85d48e1c281f0ad9ff7eb8b60e3c053dc45b746"
     },
     {
       "path": "aura.html",
@@ -40,6 +40,11 @@
       "path": "content/PROJECT_PORTFOLIO_MASTER.json",
       "bytes": 34189,
       "sha256": "945476acd6657909e24d5887644969b0f1c1e86d704cdf022cbed14fe8d01eff"
+    },
+    {
+      "path": "content/projects.json",
+      "bytes": 33357,
+      "sha256": "990ebca6c5af645081bc93ec4921f706d206da3ede67fdcb1e6d7f56b6a73d3d"
     },
     {
       "path": "content/updates/centercare-saas-case-study.json",
@@ -94,27 +99,27 @@
     {
       "path": "de/index.html",
       "bytes": 61342,
-      "sha256": "45dbbfa0eb0fc92d0196853e515a1bc07415c3d7bec1288d723a289b134952d1"
+      "sha256": "3e54d954359da073e52afaa81de1adf66c552f350926f59a07dc39c833bb236c"
     },
     {
       "path": "de/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "4b8f323f116d09c8af3125532b527b9b784b437c1ee2d865e6fcc6abab7ff7b8"
+      "bytes": 11389,
+      "sha256": "fec4c1d67e9291fc675c9aa6f1f630daab4446ee0892fbfe89b71811dd3239c6"
     },
     {
       "path": "de/updates/index.html",
-      "bytes": 8961,
-      "sha256": "93c8ef9b1d32867e81f76b6ac0b1d5e6b654a45c93c1bc9a55e452e0dfcbbc5b"
+      "bytes": 8955,
+      "sha256": "8694aaa2a3f5031e8daa426d1bde946c72c56a0dd302b09926e397e0266770a1"
     },
     {
       "path": "de/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "2d94754550cab1ab98d8791feeef5498d8ef31a84d8b3dc16676445a90ada219"
+      "bytes": 11036,
+      "sha256": "f709b576f8f6e6993404f25317307ec7bf88651164dd6058c631dd8f61f2961d"
     },
     {
       "path": "de/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "69dfa930736a4d2ae7fc146233a104dbc97078558e551b2303821c2611b0f67e"
+      "bytes": 11369,
+      "sha256": "c338cb8616e46b5776273c57f89e37a8790987fb10c602f1e42ec3b02bf4c12c"
     },
     {
       "path": "ecommerce.html",
@@ -124,77 +129,77 @@
     {
       "path": "en/index.html",
       "bytes": 61342,
-      "sha256": "6ced7f6b9ab79874af5e640bf3f261f9e7422da33a4ac267961a17e8253ecd3a"
+      "sha256": "c095b3e6f4a97906692207366689a47e1c1ce02654473a3bfebf651e7394b2f2"
     },
     {
       "path": "en/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "81c1414cce9890d1bfc96746eb0414f9dbeaa24154d0904aa4351e751321d8ed"
+      "bytes": 11389,
+      "sha256": "b2f7dcf4dfcb462d028024e48379a9ae65c9d16c7dbf23121bd081dbba0436b7"
     },
     {
       "path": "en/updates/index.html",
-      "bytes": 8961,
-      "sha256": "e56e1a1953f70ca5f948eefff9c43a67f1e299b8ff56fe13746b9076cb24508b"
+      "bytes": 8955,
+      "sha256": "155ba607f7d7c94d3801ceaebf899aa233f3998cf474738a2c3ddfe0131277d4"
     },
     {
       "path": "en/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "1e43da81c495cc7cf43edb338696f8e391ae187203c36f4b1da9d6f9a0df9ab4"
+      "bytes": 11036,
+      "sha256": "9297c694ff24545d1cae8ec66201a0e6f431cced755b4b41525fda59eec9d778"
     },
     {
       "path": "en/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "8b590e13dd60f4b82c82e663a8a62aba1076c3b149ee5776d1f0dbe0c21f6aed"
+      "bytes": 11369,
+      "sha256": "6d91d8992ec695840f415e7fb5868a1aa4705cd4ced48719f604cfd04d5d31a4"
     },
     {
       "path": "es/index.html",
       "bytes": 61342,
-      "sha256": "613cd47a1fe04ff20b83e2f900dd9a626a3f158f13286453e98203356ed23f4b"
+      "sha256": "a197dccb9dd0983d7734cea723e35bd9e0c3e8f3fa502f8018c9f4db5d5f8dac"
     },
     {
       "path": "es/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "da6ab33050cc4cdb30c1b38b9e3f878f2915aa350534fe612f12bb5226968c7a"
+      "bytes": 11389,
+      "sha256": "391819b344bc5d161ad42ad603984b99851328b6a8d232b6cd63d0812b944257"
     },
     {
       "path": "es/updates/index.html",
-      "bytes": 8961,
-      "sha256": "8b0a011e0f429bf17f8ea9746a0eb336d971451817bbaceaf567bbb2039a1c2e"
+      "bytes": 8955,
+      "sha256": "ab889f958201ef0a470e765e5b95fef47baf0f63789d2fad47b6b1fec14796b8"
     },
     {
       "path": "es/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "be0488fe28a327ee11247b0df396e0191a3e62abbb929d3c3c313c8e286efeb1"
+      "bytes": 11036,
+      "sha256": "2eae2db9a1c1c4544bb24f0f13d800bc7cfe4ab4a6324bf99ef72a9a410edbc6"
     },
     {
       "path": "es/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "2a1dc9ef41e21bfa68221e55f8c31b62ff2626f20545fb695bbb1f2c634d714c"
+      "bytes": 11369,
+      "sha256": "d40de79beee356399c05cc90ef2aa584c81ab85067e1050bcf96a8d8a315b900"
     },
     {
       "path": "fr/index.html",
       "bytes": 61342,
-      "sha256": "3c0b923465512c753b77d8a72e796396776d68fbf1ae97902f25b9eae2e7a52c"
+      "sha256": "57f423bec0903ef03f7e5f3068cc6bc83a4a40e9fe936cd07fbc0e9c66ecde60"
     },
     {
       "path": "fr/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "031ebbc26f3e15802286643325b7d2eea72361161d069c6fbd8a8adfd3c582ba"
+      "bytes": 11389,
+      "sha256": "6b65545f085fb9e91eb77e8d11a1ff3c3d0e64eeca17898629c31c3a48795d9c"
     },
     {
       "path": "fr/updates/index.html",
-      "bytes": 8961,
-      "sha256": "cdd19de6721c5c7a5c6890821a09b1c044357b2ecf1fd50b496197df9b6d99e5"
+      "bytes": 8955,
+      "sha256": "67393055d381f3c27a390c455563209d6c7345c2340f617cc6880a6159893be0"
     },
     {
       "path": "fr/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "2dffcde7b598cf19fe0efff6f36c6b25c659b1bed10a8fe0de83bb45c389e886"
+      "bytes": 11036,
+      "sha256": "62260e3c57b47fa0aaa1b6e4f8544cbc1bbee31130859aee4c7f4fc7351c5b12"
     },
     {
       "path": "fr/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "61acd5abd40d1a1cd4bc1428c295dabf65e58c56f96047b36e3fd0cac6ff4305"
+      "bytes": 11369,
+      "sha256": "cf28aab0d21d646f9ee710d81e6deaf517a37bc7bf0b837082f3036c702046f0"
     },
     {
       "path": "images/avatar.webp",
@@ -404,7 +409,7 @@
     {
       "path": "index.html",
       "bytes": 61342,
-      "sha256": "6ced7f6b9ab79874af5e640bf3f261f9e7422da33a4ac267961a17e8253ecd3a"
+      "sha256": "c095b3e6f4a97906692207366689a47e1c1ce02654473a3bfebf651e7394b2f2"
     },
     {
       "path": "ivs-aitool.html",
@@ -414,27 +419,27 @@
     {
       "path": "ja/index.html",
       "bytes": 61342,
-      "sha256": "79a94c4faf2472dc30941ff975c6cd1e7a59889a376423cdaa93765d90df673d"
+      "sha256": "86cfcb9819f0c1758e79eafb79f3fb7295d03437c95f49571d3c82ee24c54ccf"
     },
     {
       "path": "ja/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "319c69c88204a4991c68b2344fc09e60ada46cd01520cd20ceb70d89dc706ab5"
+      "bytes": 11389,
+      "sha256": "f3a12d14016cd0fabff446cfef705c02ece346e2ba617101a50dcbcbab78734c"
     },
     {
       "path": "ja/updates/index.html",
-      "bytes": 8961,
-      "sha256": "e3dbfa412c78d90d5413bbe1b7714e96fc81a632e98cf5452c078e3106517dd8"
+      "bytes": 8955,
+      "sha256": "ed3cd8acf2c46161de81d33358c0331c9d0700a6f4fd9639eb0e3278891c81b7"
     },
     {
       "path": "ja/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "ee5290a7eabbaaa97754f12a3fec771a10c7d384e3a790df9ede0d5dbee76b20"
+      "bytes": 11036,
+      "sha256": "efe38fac9013195c5ba95e1b081b556b03d7f45f9717d85d47a268fe27e8e761"
     },
     {
       "path": "ja/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "ff93205ea2f2d7e4dbd32b1f7edf62f66823dc0040ed47bfd7fb2843fa8df8f8"
+      "bytes": 11369,
+      "sha256": "cfca5ca2f96a6560ae6e7bf726a11667dfd5a5192123a304f1b2831a652ab45b"
     },
     {
       "path": "js/i18n-manager.js",
@@ -459,27 +464,27 @@
     {
       "path": "ko/index.html",
       "bytes": 61342,
-      "sha256": "866056088f0c483b8576f495e46698effd378e24adaada6b64367691c853205f"
+      "sha256": "18e12ebff468a0ff01dcbc92a65158c408bd6ea8a502036aa68179461234669a"
     },
     {
       "path": "ko/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "83aa3b58580dd046eef3e434fd4c498762284f540e6c27e90ebe455da31a02cb"
+      "bytes": 11389,
+      "sha256": "94cce467dd6b5a80b9dabd04e4deb092a69f5bede07b1f07586dcb1f3c8d9b47"
     },
     {
       "path": "ko/updates/index.html",
-      "bytes": 8961,
-      "sha256": "9bcb71d3d1e7cbb124d258f863eea0266eb22e28bf7b1add838583b6ce2cf8d8"
+      "bytes": 8955,
+      "sha256": "feb751d7e72ae5d101d4b66ec3eeb86acc2d09ae201fbb353a12d9608162cde3"
     },
     {
       "path": "ko/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "1a0ce3a4d7c2cd223403a8cb4ea6ff10a46f5ab4755c17534290ea7ab03a2b0d"
+      "bytes": 11036,
+      "sha256": "c2549b24d68ebefb620692b30a9959689dce7b94ba01caad0fba2537ed642707"
     },
     {
       "path": "ko/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "0f215ca3346306f8aa328347d392504573d8602af369a1c55a201b9e2cdaafb3"
+      "bytes": 11369,
+      "sha256": "eb34f99e4793d42540d8a27c3e82419b53ff0df5cc5515e3794a27f20726aaab"
     },
     {
       "path": "lang/de.js",
@@ -537,6 +542,71 @@
       "sha256": "33446c54645dc86f3246604544ee0d6d3e2bba9bb3e68ef3cb3d0eda7a7da7a0"
     },
     {
+      "path": "projects/acfmart/index.html",
+      "bytes": 8253,
+      "sha256": "02b0bfe08f09419c89552b03aefb3167ef842eab7881d7959a95d074e6c9c1a0"
+    },
+    {
+      "path": "projects/aivy-ai/index.html",
+      "bytes": 8646,
+      "sha256": "eafe544e94a34dfec0e6d114dafad8f5ece9b069296b966a2c56773da2999cdc"
+    },
+    {
+      "path": "projects/aivy-smarthome/index.html",
+      "bytes": 8441,
+      "sha256": "12f01ea8ee0995a097a2de70a1a43396f0e00324d3e8c938fdccd8d3d9ce43ad"
+    },
+    {
+      "path": "projects/bledger/index.html",
+      "bytes": 8206,
+      "sha256": "c3abdeac104b7d6f30d6e69625a334728e72231ffd5ff249f70ce1e87d9bb60b"
+    },
+    {
+      "path": "projects/booking-ops/index.html",
+      "bytes": 8378,
+      "sha256": "7753e29984fb6df2e04ebe13556bc587a8f4c2464da31668664a0c269d7d0b54"
+    },
+    {
+      "path": "projects/centercare/index.html",
+      "bytes": 9506,
+      "sha256": "41b947b9be2bcb534a220f72754e4482cf50e5bffa943b7a55044e8462c46bfa"
+    },
+    {
+      "path": "projects/dongnaicity/index.html",
+      "bytes": 8110,
+      "sha256": "a9527b11fd17d32b173ea90f4e6afbe7f4140af3b9393cf934e123f8607d52ff"
+    },
+    {
+      "path": "projects/index.html",
+      "bytes": 58245,
+      "sha256": "d0c9f9b1d7f77db3a9a18f19a7cebf884940ea380adbf14c7effd664b698e099"
+    },
+    {
+      "path": "projects/ivs-academy/index.html",
+      "bytes": 9318,
+      "sha256": "0d3df5c717b32f3c717c17ff3f4562ce7960812dea2ff84a391a73fce7f9093e"
+    },
+    {
+      "path": "projects/ivs-trust-platform/index.html",
+      "bytes": 8402,
+      "sha256": "4698b2a782a651cd8686ef5a42c75e42009a8bf1f8ff71a5775f772b960c7493"
+    },
+    {
+      "path": "projects/nocnom/index.html",
+      "bytes": 8403,
+      "sha256": "424bbd9d62b40b88e41f92e1635bbb47be3837314959d935d5c255e8c32933cb"
+    },
+    {
+      "path": "projects/qrverified/index.html",
+      "bytes": 8711,
+      "sha256": "b803e714a290553bd31a1a95f8fbdf0d6a670f6e38b81feb0298c14c18f3872e"
+    },
+    {
+      "path": "projects/wms-by-ivs/index.html",
+      "bytes": 9157,
+      "sha256": "d1034b6fe4d9ba5a87236207a59af485251eb354c8f2eaf1fea7f6b5bf6fcbfa"
+    },
+    {
       "path": "redesign.html",
       "bytes": 37293,
       "sha256": "7ecdfbfb4fc0aa9c498b1da0c0e6b839925e06f013cd359a4d7937ea6608ad42"
@@ -549,37 +619,37 @@
     {
       "path": "ru/index.html",
       "bytes": 61342,
-      "sha256": "fb8a2a12012db26205c25dc21f3d8985a77cf44902c9cc42224332208a4eb859"
+      "sha256": "0aee32aed0d94dc062d4c502a47c8d1e585f7eaf601b837642d5a5c8f301c64d"
     },
     {
       "path": "ru/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "a404002717f9f74c412711fc3cfba6ba1488570bd7d64293dee1c5913d5c95ae"
+      "bytes": 11389,
+      "sha256": "b767bedfc650c14d1d3d0289630153c2bd11f341d7623847b13de1e24f8721da"
     },
     {
       "path": "ru/updates/index.html",
-      "bytes": 8961,
-      "sha256": "d39f3647ed2922cb9107848bca343019671c32649c93d3f1484bdba32eb36841"
+      "bytes": 8955,
+      "sha256": "3e82d642e51a1b72a02f3c1f2a5722ccf40b877893743e17423d442a77508b80"
     },
     {
       "path": "ru/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "d72e5a1595107edeab85307d16f7ecadb96211b6260332d20383fc44d94172d6"
+      "bytes": 11036,
+      "sha256": "703a639bff16f96fd1e66606dc2693e82b42bb35bb26e08b4eba8a93bc89f669"
     },
     {
       "path": "ru/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "0c8cbf13b13f27b042fbbb008a26bd1b4f52af7baa354d4955dca2fc5cb389e6"
+      "bytes": 11369,
+      "sha256": "81ad5472ee87fc1b1135cb4de1d380db999b703db618c0c4c4baf42338bac71c"
     },
     {
       "path": "sitemap-multilingual.xml",
-      "bytes": 1333,
-      "sha256": "77be582f752fe19812a40dd3d79337559ee298b0db0096a922651ecaa5fd9015"
+      "bytes": 2946,
+      "sha256": "23415e57dbe093c1f2488fb1cf90e13f52481e6a04bd3369bdba9d2265bff8b2"
     },
     {
       "path": "sitemap.xml",
-      "bytes": 1333,
-      "sha256": "77be582f752fe19812a40dd3d79337559ee298b0db0096a922651ecaa5fd9015"
+      "bytes": 2946,
+      "sha256": "23415e57dbe093c1f2488fb1cf90e13f52481e6a04bd3369bdba9d2265bff8b2"
     },
     {
       "path": "sw.js",
@@ -589,52 +659,52 @@
     {
       "path": "th/index.html",
       "bytes": 61342,
-      "sha256": "3bf092a90b10f3bc815f38bceb14093789f85ec4e867ae533050ef227dbe2e8c"
+      "sha256": "a791de86597782416b865c882429e3ffafb08a87f9b07e6053e2bb831a3fe9a9"
     },
     {
       "path": "th/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "338303a1419044f52656cf018cce00480043592fd3898e998b0a0a41940ad1cc"
+      "bytes": 11389,
+      "sha256": "4cbb6d0f09338de436762682a16499bfce55ccc0cd283cc40195009d9e3818d2"
     },
     {
       "path": "th/updates/index.html",
-      "bytes": 8961,
-      "sha256": "003c8857cfbab6e802add58909c9489585693d90691ffdae4bae74fa29354fe0"
+      "bytes": 8955,
+      "sha256": "6738f64ca70c4f7840b916e6410c2c69197d69e98295150e225f751ebd133acd"
     },
     {
       "path": "th/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "5c249f165c30392f4910ee20e9ce1b05eb13cf44318c8a3e318626d9d5c299c0"
+      "bytes": 11036,
+      "sha256": "f732b4541bf12cbcb6333eb7324c5bacbe10702c4d7984657e5414375ef613b9"
     },
     {
       "path": "th/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "41b648402cd41f721b3d3ba089066dd1a53746a2497fe98bbfb0ba603db2baf3"
+      "bytes": 11369,
+      "sha256": "5b51b64e30ba7738b34f337d8bc217c35ab0e4fb255096f7b7ed3cbdc37881f0"
     },
     {
       "path": "vi/index.html",
       "bytes": 61342,
-      "sha256": "668b22a048caa6e2f51d7accc606f5171420db86b60f9b0362e90a8feafb8fd1"
+      "sha256": "346820e24b4c655093aa5e5a0332376bc85b7faad1a694640339aeadc7b1d0ba"
     },
     {
       "path": "vi/updates/centercare-saas-case-study/index.html",
-      "bytes": 12613,
-      "sha256": "5e737c3931f52bdba0e82d86f766e75e70833654bae61435800c120009066cf8"
+      "bytes": 12607,
+      "sha256": "0c406bfd3cc2eeb37cd8497dffaf1697b630c4c085315386cfc0fde785a7fd7c"
     },
     {
       "path": "vi/updates/index.html",
-      "bytes": 9476,
-      "sha256": "c1b5727ce6e9de3a1d06d488880570ff61de82ea4de6cd0d8618254fb52e656f"
+      "bytes": 9470,
+      "sha256": "bcc59139781454de98715d4c063476b0fe2ae660c4f83ba01acc3d4583eb74bb"
     },
     {
       "path": "vi/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 12079,
-      "sha256": "147b598ac6575a053fde809582d58cc8508d71028bf95e51879ec6a7f984dd48"
+      "bytes": 12073,
+      "sha256": "7e148949cf5443c6545062c52f43efd846487c7444487f3cb64d70af9891cfe3"
     },
     {
       "path": "vi/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 12413,
-      "sha256": "0ac756f3aac676c9571e6b2330e99fefb4221732daaf2f0b53755d561148a6bf"
+      "bytes": 12407,
+      "sha256": "dc04efe123f0ce1710da0344d0a8aecfe33e2daa26286e84a1006e3bd69064ae"
     },
     {
       "path": "videos/ivs-coding.mp4",
@@ -654,27 +724,27 @@
     {
       "path": "zh/index.html",
       "bytes": 61342,
-      "sha256": "34ea8fc2a789992a8318723875aeaa9bf59e7defe6bbb4b221d6d4569b0d737d"
+      "sha256": "87f206a88b981029903eb07f5d44cb0b773c0dea5bc1d5000672001f3caec921"
     },
     {
       "path": "zh/updates/centercare-saas-case-study/index.html",
-      "bytes": 11395,
-      "sha256": "80aa274c85279de7e9ae1144a4807d26b7d0d9013d7cbd6ff43a44a245e83342"
+      "bytes": 11389,
+      "sha256": "7031d77c1fb78d16d0d28c62326dc1b5d5ed7f402955857a7b543746fcd7c01a"
     },
     {
       "path": "zh/updates/index.html",
-      "bytes": 8961,
-      "sha256": "08cd2c6c27b2c390683f66ded3d165bbbea974df18d84cac2942234366c68b06"
+      "bytes": 8955,
+      "sha256": "4dd1fd87998c8a8cb10995b9242a7850d69a26601125833ebb0e825b1070c148"
     },
     {
       "path": "zh/updates/ivs-academy-ecosystem/index.html",
-      "bytes": 11042,
-      "sha256": "b1945b03d416202821a6b519192c3893807e1646dc926ba1bcead2e5a63a1335"
+      "bytes": 11036,
+      "sha256": "2abc0c9f0c8f612d229d6c552a91bec68d0bf7c7d890dd7d0aaddbbdb404a528"
     },
     {
       "path": "zh/updates/ivs-tech-new-positioning/index.html",
-      "bytes": 11375,
-      "sha256": "7ff02ed238e70939af3e765da7ac6a9209b5f051d5914cf732e18e582a131f58"
+      "bytes": 11369,
+      "sha256": "ea7471844b178d1850b2817c11433e4575546be89b6646fccb6367c3f6576730"
     }
   ]
 }

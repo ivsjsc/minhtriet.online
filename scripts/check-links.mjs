@@ -16,6 +16,17 @@ for (const lang of ['en', 'vi']) {
   }
   await collect(updatesRoot);
 }
+const projectsRoot = path.join(output, 'projects');
+try {
+  async function collectProjects(directory) {
+    for (const entry of await fs.readdir(directory, { withFileTypes: true })) {
+      const full = path.join(directory, entry.name);
+      if (entry.isDirectory()) await collectProjects(full);
+      else if (entry.name === 'index.html') pages.push(path.relative(output, full).replaceAll('\\', '/'));
+    }
+  }
+  await collectProjects(projectsRoot);
+} catch {}
 
 const failures = [];
 let checked = 0;

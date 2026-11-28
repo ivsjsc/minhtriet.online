@@ -72,6 +72,7 @@
     const slug = document.body.dataset.pageSlug;
     if (type === 'update-article' && slug) return `/${lang}/updates/${slug}/`;
     if (type === 'updates-index') return `/${lang}/updates/`;
+    if (type === 'projects-index' || type === 'project-detail') return location.pathname;
     return `/${lang}/`;
   };
 
@@ -286,7 +287,28 @@
     })();
   }
 
-  /* 8. Service Worker */
+  /* 8. Projects Status Filter (/projects) */
+  const statusFilterBtns = document.querySelectorAll('[data-project-status-filter]');
+  if (statusFilterBtns.length) {
+    const cards = document.querySelectorAll('.project-card[data-project-status]');
+    const sections = document.querySelectorAll('[data-project-section]');
+    statusFilterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.projectStatusFilter;
+        statusFilterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        cards.forEach((card) => {
+          const match = target === 'all' || card.dataset.projectStatus === target;
+          card.classList.toggle('hidden', !match);
+        });
+        sections.forEach((sec) => {
+          const visibleCards = sec.querySelectorAll('.project-card:not(.hidden)');
+          sec.classList.toggle('hidden', target !== 'all' && visibleCards.length === 0);
+        });
+      });
+    });
+  }
+
+  /* 9. Service Worker */
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   }

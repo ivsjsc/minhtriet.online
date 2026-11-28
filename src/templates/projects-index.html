@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a66c2">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="author" content="Nguyen Minh Triet">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:image" content="https://minhtriet-online.pages.dev/images/ventures/portfolio-og.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}}">
+  <meta name="twitter:description" content="{{DESCRIPTION}}">
+  <meta name="twitter:image" content="https://minhtriet-online.pages.dev/images/ventures/portfolio-og.webp">
+  <link rel="canonical" href="{{CANONICAL}}">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <script>(function(){try{var m=localStorage.getItem('mt_theme')||'light';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{SITE_CSS}}">
+  <title>{{TITLE}}</title>
+  <script type="application/ld+json">{{SCHEMA}}</script>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xpcqvt0srp");
+  </script>
+</head>
+<body data-page-lang="{{LANG}}" data-page-type="projects-index">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {{HEADER}}
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero-inner">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Projects &amp; Products</h1>
+        <p>Selected projects, digital products and technology solutions across education, AI, business systems and digital platforms.</p>
+        <div class="projects-filter-bar" role="region" aria-label="Filter projects">
+          <div class="projects-filter-group" role="group" aria-label="Filter by status">
+            <button class="category-btn active" type="button" data-project-status-filter="all">All</button>
+            <button class="category-btn" type="button" data-project-status-filter="Live">Live</button>
+            <button class="category-btn" type="button" data-project-status-filter="In Development">In Development</button>
+            <button class="category-btn" type="button" data-project-status-filter="Prototype">Prototype</button>
+            <button class="category-btn" type="button" data-project-status-filter="Internal">Internal</button>
+          </div>
+          <nav class="projects-jump-links" aria-label="Project categories">
+            {{CATEGORY_JUMP_LINKS}}
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-plain" id="featured-projects" aria-labelledby="featured-projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Highlights</p>
+            <h2 id="featured-projects-title">Featured Projects</h2>
+            <p class="section-intro">Core live platforms and applications across education, business operations, trust technology, and mobile.</p>
+          </div>
+        </div>
+        <div class="projects-grid">{{FEATURED_CARDS}}</div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="android-apps" aria-labelledby="android-apps-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Google Play · Public Releases</p>
+            <h2 id="android-apps-title">Android Apps</h2>
+            <p class="section-intro">Verified public Android applications published on Google Play.</p>
+          </div>
+        </div>
+        <div class="projects-grid projects-grid--3">{{ANDROID_CARDS}}</div>
+      </div>
+    </section>
+
+    {{CATEGORY_SECTIONS}}
+
+    <section class="section section-plain" id="experiments-prototypes" aria-labelledby="experiments-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">R&amp;D &amp; Internal Tools</p>
+            <h2 id="experiments-title">Experiments &amp; Prototypes</h2>
+            <p class="section-intro">Early-stage prototypes and internal tools built to validate workflows and operational concepts.</p>
+          </div>
+        </div>
+        <div class="projects-grid">{{PROTOTYPE_CARDS}}</div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="projects-contact" aria-labelledby="projects-contact-title">
+      <div class="wrap">
+        <div class="card projects-contact-card">
+          <div>
+            <h2 id="projects-contact-title">Interested in a project or collaboration?</h2>
+            <p>Get in touch to discuss product architecture, operations systems, or digital transformation initiatives.</p>
+          </div>
+          <a class="btn btn-primary" href="/en/#contact">Contact</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  {{FOOTER}}
+  <script src="{{SITE_JS}}" defer></script>
+</body>
+</html>

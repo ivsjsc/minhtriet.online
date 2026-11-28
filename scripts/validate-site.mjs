@@ -63,6 +63,21 @@ const pages = ['index.html'];
 for (const lang of allLangs) pages.push(`${lang}/index.html`);
 for (const item of updates) for (const lang of allLangs) pages.push(`${lang}/updates/${item.slug}/index.html`);
 for (const lang of allLangs) pages.push(`${lang}/updates/index.html`);
+pages.push('projects/index.html');
+try {
+  const projectsJson = JSON.parse(await fs.readFile(path.join(root, 'src', 'content', 'projects.json'), 'utf8'));
+  const seenProjectIds = new Set();
+  const seenProjectSlugs = new Set();
+  for (const p of projectsJson.projects || []) {
+    if (seenProjectIds.has(p.id)) fail(`projects.json: duplicate id ${p.id}`);
+    if (seenProjectSlugs.has(p.slug)) fail(`projects.json: duplicate slug ${p.slug}`);
+    seenProjectIds.add(p.id);
+    seenProjectSlugs.add(p.slug);
+    if (p.visibility !== 'Hidden' && p.status !== 'Unverified' && (p.details || p.featured || p.playStoreUrl)) {
+      pages.push(`projects/${p.slug}/index.html`);
+    }
+  }
+} catch (error) { fail(`projects.json: invalid (${error.message})`); }
 
 for (const relative of pages) {
   const full = path.join(output, relative);
