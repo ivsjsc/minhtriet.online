@@ -778,18 +778,16 @@
   <div class="topbar">
     <div class="topbar-inner">
       <a class="brand-mini" href="/" aria-label="Về trang chủ minhtriet.online" title="Trang chủ">
-        <span class="monogram"><img src="/images/logo/nmt-logo.png" alt="NMT" width="40" height="40" /></span>
+        <span class="monogram"><img src="/images/logo/nmt-logo.png" alt="NMT" width="34" height="34" /></span>
         <span>
-          <strong>Nguyen Minh Triet</strong>
-          <span>Online CV 2026</span>
+          <span style="font-size:11px;opacity:.75;display:block;line-height:1.1">minhtriet.online</span>
+          <strong style="font-size:14px;line-height:1.2">Nguyen Minh Triet</strong>
         </span>
       </a>
-      <div class="actions" aria-label="CV actions">
-        <a href="/CV.NguyenMinhTriet-vi.pdf" target="_blank" download class="button">Tải CV Tiếng Việt</a>
-        <a href="/CV.NguyenMinhTriet-en.pdf" target="_blank" download class="button">Download English CV</a>
+      <div class="actions" aria-label="CV actions" style="display:flex;align-items:center;gap:6px;flex-wrap:nowrap">
         <button type="button" id="btnVi" class="is-active" aria-pressed="true" onclick="setLang('vi')">VI</button>
         <button type="button" id="btnEn" aria-pressed="false" onclick="setLang('en')">EN</button>
-        <button type="button" class="button-print" onclick="window.print()">Print / PDF</button>
+        <button type="button" class="button-print" onclick="window.print()" title="Print / PDF">Print</button>
       </div>
     </div>
   </div>
