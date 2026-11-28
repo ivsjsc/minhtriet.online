@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 3601,
-      "sha256": "02364659a03a39e58ab5ee7b1c03cc319e1c5737186404f078a9636ce5f138bf"
+      "sha256": "0b4542fb8f6057508b130c1c9b637f87cee80ccdb60c57fb2d735940beea0f15"
     },
     {
       "path": "assets/site.4b6b2dd898f7.css",
@@ -17,9 +17,9 @@
       "sha256": "4b6b2dd898f7d8b347164841cf2e4e1e5ce917712c19174205987c9ac6d4886d"
     },
     {
-      "path": "assets/site.7feb03050f90.js",
-      "bytes": 15634,
-      "sha256": "7feb03050f905a617401341635c2471b7a824f3b49ec9533d4f0c26e60364f69"
+      "path": "assets/site.f72ffc389a1c.js",
+      "bytes": 15398,
+      "sha256": "f72ffc389a1c1ef37eb592d37edcbe9b28bf07348412b19a1e986d7104b762cc"
     },
     {
       "path": "aura.html",
@@ -103,93 +103,93 @@
     },
     {
       "path": "de/index.html",
-      "bytes": 61509,
-      "sha256": "63fa01e1da724ef8512cc31823238fc012cc95d6f022e5b83316f27c92d7b9e1"
+      "bytes": 62071,
+      "sha256": "a18fb0a0a0766bc977c53e4c16a7f0cd866c28976c3947b00afbfe7c78693971"
     },
     {
       "path": "de/projects/acfmart/index.html",
       "bytes": 8341,
-      "sha256": "b93623e098e03dded814525d8f9cc9b8d78b97d051bd8d6656f2fd385af3f905"
+      "sha256": "38a7d90000317fcaa9a70310da492d730ba8ce72714010687981ed5f48ec5507"
     },
     {
       "path": "de/projects/aivy-ai/index.html",
       "bytes": 8726,
-      "sha256": "697eb589774f49d2e6b664a82c9a2b9b9bb7527046eafe622110896095b7a04b"
+      "sha256": "e2797222c13c5cf6c1c603beb84aa8a8b6f21fad9764f1fee48b5ca6b4100ab0"
     },
     {
       "path": "de/projects/aivy-smarthome/index.html",
       "bytes": 8529,
-      "sha256": "7072ffc83dcf7e9c99281e5024a4421f2effe5435ef7500700baca4f1f0c5374"
+      "sha256": "eb61c52cd8c32a70477ab7e1f9ccd6c8c26d3200a73f26bbef842b9bc25a015c"
     },
     {
       "path": "de/projects/bledger/index.html",
       "bytes": 8288,
-      "sha256": "b67f53990da0c02dd9dd542630b62d1d1f11551097bed17bf4e33d997f61dc42"
+      "sha256": "c2249f1d0df3e75678941ceb63f61abcb22d0af9d8f153e6482ec73f4e68e567"
     },
     {
       "path": "de/projects/booking-ops/index.html",
       "bytes": 8460,
-      "sha256": "003388587104a227426ff089b49e28d0569c5007fc80ee92c9ed654019010e4f"
+      "sha256": "eac0b293b6bf7cf90ec730ec2c8903e41e74584e0eae2590ee9b6add912473ef"
     },
     {
       "path": "de/projects/centercare/index.html",
       "bytes": 9586,
-      "sha256": "9c31b62afb23af4a7da1b626c881f3f00adcd96819d2f56f1e7838388f90911a"
+      "sha256": "f1b169e8ca525e467bb63f08476db976f19f51888d65ab50ddbf1a90ae626a1f"
     },
     {
       "path": "de/projects/dongnaicity/index.html",
       "bytes": 8198,
-      "sha256": "5e8d4228c60ac525b433917b4fa8cd59cbfc90afa630c14afa80566bdeb552c0"
+      "sha256": "636a979ba562bdcc40d96672ab3fe41f0bfb7250755b7c796b51cf2535f3adae"
     },
     {
       "path": "de/projects/index.html",
       "bytes": 58709,
-      "sha256": "b6a7645505644e8ab7fabf66cdecfc2db95a5c899f5825bedce5ce752cc7b344"
+      "sha256": "f3aada201a12340f0987a25abc82fadf79c4e17393be6acf735cc374da769078"
     },
     {
       "path": "de/projects/ivs-academy/index.html",
       "bytes": 9395,
-      "sha256": "355ca4a4e4c6b5f28b1a6c6a07d70088c798f249843147459021dd295d468316"
+      "sha256": "bbec99bca44073a1ac70deea9a9b7dba7c3e6782c03b33ee578e23163f7e91a9"
     },
     {
       "path": "de/projects/ivs-trust-platform/index.html",
       "bytes": 8487,
-      "sha256": "d66f94341029fec4e87616b603cdcb2520aec05d86f9c7351d056f3720b2c3d2"
+      "sha256": "3e9214fee9891eb9c3b51ec42b3228c76b353bfcb3035dae033d61f33f2b5db8"
     },
     {
       "path": "de/projects/nocnom/index.html",
       "bytes": 8493,
-      "sha256": "d492fe1d29bf877725d3372e7dafa658ee12167d6223042de681dde71c5ceddf"
+      "sha256": "21e953a7b642ebe84444becec796ea8a827bd4c934c66c81b1995305e4e9b020"
     },
     {
       "path": "de/projects/qrverified/index.html",
       "bytes": 8793,
-      "sha256": "1e8cdce73fd6771e2e700346e90d0d367930cd44357370dc352fd1beb9310b65"
+      "sha256": "1c2419d63699c761cf595ea9c507ab2a97121e9d1631bb8b0824a8d69a382802"
     },
     {
       "path": "de/projects/wms-by-ivs/index.html",
       "bytes": 9239,
-      "sha256": "fda7e91c62d4355d06c08a181f45be7638759df1c8c3eb2834c2d0f175912fe1"
+      "sha256": "aa15c1dc0dfdaca4c7f6a7cc744a6df6f8981051de240518e8057787f67f28ff"
     },
     {
       "path": "de/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "885cc2967200108e548dcafb6068e660d0c69491b4cda7479d64447cabf96163"
+      "sha256": "8f6b37774aa6ff82af3afa43a8c91ebaea35546f113094a68c140790d3ff84ad"
     },
     {
       "path": "de/updates/index.html",
       "bytes": 8997,
-      "sha256": "d590f04aa4535e63b81ee40b2a4482e9ad1aa6e4ff5e318b711e70cd073c014e"
+      "sha256": "9828d5d38ce4866a2e1285d3a745488b3d8b4a1b3ab800a94e5fc9cd8603808f"
     },
     {
       "path": "de/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "40707aa66eb498eed30bcca0c3b091263e9880b860bce40cd1a70ff9c73eac36"
+      "sha256": "a5a80853e70d6b48264af2489ff951285d996f61185dba5eedc0a88ab276b0a3"
     },
     {
       "path": "de/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "92a9bff67c44acce8e7b49ff96f1a5c1e05a487d8ede96f0ec88ed7b249f5f36"
+      "sha256": "8c6348d46d8ba3577627c0a767155f5326618d9d168ab0b8a334897538cf72fe"
     },
     {
       "path": "ecommerce.html",
@@ -198,273 +198,273 @@
     },
     {
       "path": "en/index.html",
-      "bytes": 61509,
-      "sha256": "fec41e93a4c64ad52109a8f756451fca0ffecc0c7ad2054d2b6c07ea01781bb3"
+      "bytes": 62071,
+      "sha256": "e8d8a339ef2478c86a54ca6c8e70c128443f338b97b6beb82c4c32d9eaa3a9e6"
     },
     {
       "path": "en/projects/acfmart/index.html",
       "bytes": 8307,
-      "sha256": "bb277dfa382d539e82d194b0960445bfcea0b754d220bf3a2b5074bde1c1511e"
+      "sha256": "30d075f694dc19a7aaf6f579788a50d5d612baf6d01449a27be6b740a633ec86"
     },
     {
       "path": "en/projects/aivy-ai/index.html",
       "bytes": 8700,
-      "sha256": "a8b411b77b0b54816eb16401c19015d5aa27969773ad80ce5f526fb0e903ff84"
+      "sha256": "64034685c2e159928762d46b7e5acfab60e44a57d28cf71058ceeade653ef6f9"
     },
     {
       "path": "en/projects/aivy-smarthome/index.html",
       "bytes": 8495,
-      "sha256": "e069a0884536ad2cbc9e9d08db9206482cbaf3587a9fb91edb127af10b87c1ed"
+      "sha256": "fcdb9c4a9dc45b3859e48d960e55ea39e4c8d08c8fd0ce123bd1fec728417a65"
     },
     {
       "path": "en/projects/bledger/index.html",
       "bytes": 8260,
-      "sha256": "7e32aab9dc0b05b17203fe24e3bdadae3bfb94877420885144dfbbb9ad570656"
+      "sha256": "96918863d2ba797073be5d8c9a7ea43aa1f6c0e0e0a0ff737657493c24bfb0cb"
     },
     {
       "path": "en/projects/booking-ops/index.html",
       "bytes": 8432,
-      "sha256": "ae2dd53f632cd5ce26ecc9f1b38f2031556e0412d41550b45f6ffbac0dfd8fec"
+      "sha256": "cb0dd781ffe8e75028d505edc75afb62644568ca44a6b6605de955b9b1b80b29"
     },
     {
       "path": "en/projects/centercare/index.html",
       "bytes": 9560,
-      "sha256": "dc734bd9032a3040d2cbd1147f0d55a17498d92a60c9f1ab225e1de68091e4f5"
+      "sha256": "4e4b165149c1fd50f4166bfd457895e12cac1ea06856cb9787566f0d1175e6a1"
     },
     {
       "path": "en/projects/dongnaicity/index.html",
       "bytes": 8164,
-      "sha256": "1246a6d00c61f1db9fe6c5d25f564b7a78f1e9d885b47a4a9991b851171e2b40"
+      "sha256": "3d48e537cd87610b7dbf9fbd99b60747ed078d733cf817758a00ff3ecd481432"
     },
     {
       "path": "en/projects/index.html",
       "bytes": 58517,
-      "sha256": "e533704a9214c9ecce2c7afded5bccb2e0a215b156dc8ca975a9224b3462957e"
+      "sha256": "8e4fc91df5392b76998288dbd8a02577a17eb6379254f5d533b31b6b3282c302"
     },
     {
       "path": "en/projects/ivs-academy/index.html",
       "bytes": 9372,
-      "sha256": "75a4431145a303331d1461f2995e82b4f73105cc1f86381f552e38f596648310"
+      "sha256": "c15ae80f3805045ed4d566335f5a9a3e6518523a2c4e3660bc0c169dae13beff"
     },
     {
       "path": "en/projects/ivs-trust-platform/index.html",
       "bytes": 8456,
-      "sha256": "af5adfe36e0deb842a85ea80beed755c9c853dc165524eafc075c7c65932fdc1"
+      "sha256": "5f33a99f3b8457c7886398ec20c789171a1a63631e35061f4a374988da0aedfd"
     },
     {
       "path": "en/projects/nocnom/index.html",
       "bytes": 8457,
-      "sha256": "80cccc58950ba4b4c6da632391ce8c50d9da9403f1a68d9fdc2daecb116703b6"
+      "sha256": "ca222efef21c4fb39cd0355cf986c0e97126e27db9e3506c8c7fe405041b2cd3"
     },
     {
       "path": "en/projects/qrverified/index.html",
       "bytes": 8765,
-      "sha256": "b22bd7e432a2bdb6d73f70bcf3a369aa9de97bee0c0c6e20e872f7c544b93be8"
+      "sha256": "dee436ab3eeac1516fed256d7ffd7a869a0fe210c3746105a7ca6e432343131a"
     },
     {
       "path": "en/projects/wms-by-ivs/index.html",
       "bytes": 9211,
-      "sha256": "c55b49556887755722c07a301c39bd04a892899c38358df3261c93471c6bdbc5"
+      "sha256": "629c50a9f8bb6e934f65a331931c772a5bf0614c7d7e0af1c81034354fee941b"
     },
     {
       "path": "en/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "3fbc42f3fef5cf8e62a132646647df6225fd5e16d4665609533c41e84a8797d9"
+      "sha256": "003c071454966a985ab4e2fe6fc04243eb1eef777db49e79b2af2a8b3e60cfd0"
     },
     {
       "path": "en/updates/index.html",
       "bytes": 8997,
-      "sha256": "70d470bc135f6f899a0b191a3a716868c375198ad55a914603b59cb47c8dfe05"
+      "sha256": "7264ea763f396108522364607ac3968bbc23420f70fcbd08221da7e27fd80ae6"
     },
     {
       "path": "en/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "68a1a6d063367a56bd232a8c6d91b2131405b679cb1d726ba5d57ed79e1ce131"
+      "sha256": "564050fb9ea814fb8cea06730f43e96c018277c659fd99783ccf6c6f1495ef5c"
     },
     {
       "path": "en/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "8218d5e89714f9ba8a4a459a7934fd8b86f2dabbf4a82e091c17c7c4823ef096"
+      "sha256": "5cddc38cd6f8ee61b7f34f831241f1a72bfbb86c46f34382b5b5efb5e4a87be8"
     },
     {
       "path": "es/index.html",
-      "bytes": 61509,
-      "sha256": "4a265e06b1f11ae06c5946575aefd3d54b0ac88be54a688a5b38b41e98975441"
+      "bytes": 62071,
+      "sha256": "a6517abbc364357c82cb8509db49c7b4403802007e298d49aa14daa559bf040e"
     },
     {
       "path": "es/projects/acfmart/index.html",
       "bytes": 8351,
-      "sha256": "ff5c24f96d9cb030ab7ad90b15006c2e499fdce38f6381b24f4cbab50b90652d"
+      "sha256": "89ab95430e53f501c55b073192a54f7aae38e145f7e82f0c51c2b6faa036d290"
     },
     {
       "path": "es/projects/aivy-ai/index.html",
       "bytes": 8722,
-      "sha256": "7cc24d691e50b5eef423e47f86652387b72ae190c29ff89ac5df842c0dfcb3c5"
+      "sha256": "98a95750373c7c6a245cdd872882d7698e9bc45f22d3fe2f0c6dbcb5ffba0e28"
     },
     {
       "path": "es/projects/aivy-smarthome/index.html",
       "bytes": 8533,
-      "sha256": "abd93d2b8722791b67cfab7fd089e64f3e689550fe61e20fef19ee8b0eb086c3"
+      "sha256": "f448a4a43fc2d6a963c3e00df1746fab1e4879b9a65002ad61274eb251217d2c"
     },
     {
       "path": "es/projects/bledger/index.html",
       "bytes": 8299,
-      "sha256": "e73a7f1704e5965b0f553045e8a2cb37f80f3b5230dfc260a43e77bc46e23767"
+      "sha256": "0c60ea0c99501240904b53dd10778db6155f0513a5012a50f8b7c0aef84b0f76"
     },
     {
       "path": "es/projects/booking-ops/index.html",
       "bytes": 8471,
-      "sha256": "0efe9ceba5c873a10d9cc88a3ce79fd9b465e2fdf143c91659903d2e27ce0bbe"
+      "sha256": "2a52515d1853f34707a358c7a5e5bfb9aa5030372ab7c7262f96039f9ef6fb18"
     },
     {
       "path": "es/projects/centercare/index.html",
       "bytes": 9601,
-      "sha256": "410ca9761fcab288338a734710e903607ff26caa32885a6ee32a4eb12a843e1c"
+      "sha256": "616ac4a1ccfc0d4ff56924561cf730d543b51120897278742038c8af219ae13a"
     },
     {
       "path": "es/projects/dongnaicity/index.html",
       "bytes": 8208,
-      "sha256": "c270316fcffc1e64d0737e32e5db263e5d67805ff86fc4bfeacc4e3464155938"
+      "sha256": "b50269df626c3906d0439f90f87631bb1deb91239cedc5b6ad079b380e9c7b1a"
     },
     {
       "path": "es/projects/index.html",
       "bytes": 58926,
-      "sha256": "b098250449c2cd7957b59e6e47a5c42d8523521aca8e8dcf68409fe6eead4aca"
+      "sha256": "e57494556812f907c14345460a1109e15f8fcbf0605d837dee87263ded79500f"
     },
     {
       "path": "es/projects/ivs-academy/index.html",
       "bytes": 9407,
-      "sha256": "01c1ab177837c82f0cbb9896fd0e0a34b9f86e76a673ef01f6f6295feb2ac2c2"
+      "sha256": "cbbb0150b0025f7e90ca7fe44385d8377f23b279314c520dd9d9356525a8b8e3"
     },
     {
       "path": "es/projects/ivs-trust-platform/index.html",
       "bytes": 8490,
-      "sha256": "1d34e8650cb99da7cfd05076d6c2469527093cea494180237d00d2268c188ec1"
+      "sha256": "ef64a402ac7d3a2576fba97113d4df511d8477fa2416ed3ca45942753b67daa4"
     },
     {
       "path": "es/projects/nocnom/index.html",
       "bytes": 8499,
-      "sha256": "cb6e3b5eee42182b0aead0e027240bf67b934afb5efc78f691ccf38d69e0349a"
+      "sha256": "423e46a6ca096dd20f4fc00923f2c3f0b5d07d7d49ccdb9359452d6f90dbb44e"
     },
     {
       "path": "es/projects/qrverified/index.html",
       "bytes": 8806,
-      "sha256": "60841f8c715859290e941140770ae97b33f0c07a286ba4c42581a7d97a11308f"
+      "sha256": "c987d4b9ccf299506ea161f99a12986a21d4b86d09c150fa95f3060fd127399f"
     },
     {
       "path": "es/projects/wms-by-ivs/index.html",
       "bytes": 9257,
-      "sha256": "3add34c909a22e2e79ba94fe6573a366ecfa1433d42f69c73dc7d849c2f2087a"
+      "sha256": "908b78cfc09fa1ee3550863b08ae49943eeab041debb3c978e47fdba0c24a7ba"
     },
     {
       "path": "es/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "4ce3934600f1876bb20298965d1b84ab2e855f539c6ed77514c2e524111bdb4d"
+      "sha256": "ec0ac3134011d255ce18c1dae5d2f393b60483b73a28b5290e09777f67078f70"
     },
     {
       "path": "es/updates/index.html",
       "bytes": 8997,
-      "sha256": "d32498ae35373ab4d82a46712891a4a2113b294de34c514493d9b79d8e24b019"
+      "sha256": "97b909e1dfab071ae35a628cf7c4de148423566d5aad6eb8c348cc3424abf6b2"
     },
     {
       "path": "es/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "7468963e44b7a19b4c8cebb8e0ae1e755b6de614f16b9c496d5762351e7a2ab4"
+      "sha256": "9ade658f82e55500488b468800876796d3fdc0dae85661606adea83bbe15e21f"
     },
     {
       "path": "es/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "73a166e7c4dd96539d22f1e357f549b3a50b9a33ae430658e5084e4edd9c955a"
+      "sha256": "144dffe119116b6b3f710302d196b94ee4ff2471fa5b373db9208b684e968a50"
     },
     {
       "path": "fr/index.html",
-      "bytes": 61509,
-      "sha256": "3ed2970225437fef79cd37fc14a84f9c80fea3bc0ea9382c58b8e5952e4bd449"
+      "bytes": 62071,
+      "sha256": "4d83a2d2a8c1826a7e67edd576242df6fda7af70bd7512529340083fd4f20015"
     },
     {
       "path": "fr/projects/acfmart/index.html",
       "bytes": 8346,
-      "sha256": "8d07cb0188241210bcb623c236d2e7600d9c270c1c085a649ee097eeffc23fb1"
+      "sha256": "76bbc90f60b6108c8849250b5f24700eae1c3927dd6708fae18cc1404caad729"
     },
     {
       "path": "fr/projects/aivy-ai/index.html",
       "bytes": 8746,
-      "sha256": "7def6a0da35bb08a53c053141ca63b3344c00fa795006056583151e7a780e93f"
+      "sha256": "480dc8a8f0da9e92f7b95ea616c721072ba05b1ea3bb4c61a4c3b7ed54ecf152"
     },
     {
       "path": "fr/projects/aivy-smarthome/index.html",
       "bytes": 8539,
-      "sha256": "fde9edabf0b387c636d4405586cce8b436675f0c57ee2082c6c1796bc6f0f0cb"
+      "sha256": "f42c4b81f59bb11ad2dcb6b04834825fac953206a2834355ed15b2c09ad9566b"
     },
     {
       "path": "fr/projects/bledger/index.html",
       "bytes": 8311,
-      "sha256": "27b1f7b6a42885009deb8c3f7b23b814b06ffc87cacf33725ab214381000a5d1"
+      "sha256": "1502579880217e83b03a0be550a909b6770413555e862f36476265dedcb01f75"
     },
     {
       "path": "fr/projects/booking-ops/index.html",
       "bytes": 8483,
-      "sha256": "1161eb9f8b2da6f05e49c31a4853969e2fb53ebb504b431d960bc0eecd8ed969"
+      "sha256": "2f2775863d17763274f62e8cdf1c45cba90f53aed331ea1ad2a34a24b8e5b1c6"
     },
     {
       "path": "fr/projects/centercare/index.html",
       "bytes": 9625,
-      "sha256": "c39949048cc7de4effca08d3af3a2d0e88b154af03cabea34c49e5816bc1a45b"
+      "sha256": "9886ce4ccefc1921098dd7c4d6a708e145ece02d2bd24a8a635029c7d20ab0a8"
     },
     {
       "path": "fr/projects/dongnaicity/index.html",
       "bytes": 8203,
-      "sha256": "f28504e7c90b1bac0ba307d1a89b5cdeb9127d259fffd3b50ef7f78ca3b47743"
+      "sha256": "29b322f91c6db317ae924f84530b088e0f61bc7901ff2e1a570f389f036c3434"
     },
     {
       "path": "fr/projects/index.html",
       "bytes": 59229,
-      "sha256": "437410270117d125f87e55f781030aff4da8677f1ce8d0a23ce28de210586fb0"
+      "sha256": "40c6c2731e385c31337726bb027426f57474923c57c54ddd840e804963ec42ca"
     },
     {
       "path": "fr/projects/ivs-academy/index.html",
       "bytes": 9428,
-      "sha256": "b4c85a1567f0fb2a6a53f06e82f7deb5d83cf0d6b345ada6abcb8de63ea35034"
+      "sha256": "25586ff439059647df7412194899fcef7c049a358293d7d77b05b879ed5d55dd"
     },
     {
       "path": "fr/projects/ivs-trust-platform/index.html",
       "bytes": 8485,
-      "sha256": "d9df1a007549eeafae41bc3ba71fc79441b6df3a9db207d2e8589fb80e38f7d2"
+      "sha256": "71f5b5c5a8b74ac7befb6a2c94c97e8ac98f51e3a2becc0bc4dee26f2d36c729"
     },
     {
       "path": "fr/projects/nocnom/index.html",
       "bytes": 8509,
-      "sha256": "aee3b27ff1f8d470a010ff3d96a0a2f16d39e9632561584be60de5c8696b46f6"
+      "sha256": "65363c7e2d0d7afa68a7c2f5ff43a4834e314e5e0bbd8762302ac35cd65f7515"
     },
     {
       "path": "fr/projects/qrverified/index.html",
       "bytes": 8810,
-      "sha256": "8f3f01772fb703f8c7eefb2c587bc22a7fcfafc288b88c566ba1efac3d1f44f7"
+      "sha256": "493d6114fa6c4dde633556450d42912d0cb69ccd082290fb74cb6e1cd856e2ba"
     },
     {
       "path": "fr/projects/wms-by-ivs/index.html",
       "bytes": 9279,
-      "sha256": "e35bf2c195d6b4ecbcfe1cfe0fac9b55ed6305528380ae1dabc013d1cbf0e6ab"
+      "sha256": "6b3c8b025f5b0808518b80184b714d8ab7ca6742ac049bbd3ca1a5d38e2542a7"
     },
     {
       "path": "fr/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "8f4a77d086d7c42b55e8cbbc3983f051ab7ded1b3a5659a7258666614ab1ea58"
+      "sha256": "115b4950c5666c01d6dfdee1a68e2ab305668b5b3b1daed863a86040419524d5"
     },
     {
       "path": "fr/updates/index.html",
       "bytes": 8997,
-      "sha256": "e22b2fd7d498c019a985824124fbdcb21d299ea6bacfccf444340caa8f3a69b8"
+      "sha256": "3509c1306f093187299630c60a02509037cc1e8ec2f9199d79c3e6bc47cdd9a3"
     },
     {
       "path": "fr/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "65f9949b6f37021e8e7d44030c3ab63a1aeb008bd8f2b39c18e9032d9846642a"
+      "sha256": "afe32731d11ccb72f8454bc03cc3688765c3e05b2765938b53aba1627b0fd602"
     },
     {
       "path": "fr/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "5365005ad5f0d71925c59d32453ca0f720e19b006a23658051086f6ab35a0b26"
+      "sha256": "1566a99baa55c174b6f60ee26082c4ecf25c860b3bb46f14a59e1c3d8dfed5cc"
     },
     {
       "path": "images/avatar.webp",
@@ -673,8 +673,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 61509,
-      "sha256": "fec41e93a4c64ad52109a8f756451fca0ffecc0c7ad2054d2b6c07ea01781bb3"
+      "bytes": 62071,
+      "sha256": "e8d8a339ef2478c86a54ca6c8e70c128443f338b97b6beb82c4c32d9eaa3a9e6"
     },
     {
       "path": "ivs-aitool.html",
@@ -683,93 +683,93 @@
     },
     {
       "path": "ja/index.html",
-      "bytes": 61509,
-      "sha256": "cdc8194e538ce39370a185fb4a6c5c24c8cdcd96de78504e3a7a013a176c1415"
+      "bytes": 62071,
+      "sha256": "f15dc6160c37cc12b261aa43beaf0619ab5e193029e96013b0c979bca11dc400"
     },
     {
       "path": "ja/projects/acfmart/index.html",
       "bytes": 8433,
-      "sha256": "41fb437786bcf46f66ad22c74d73fd472ec1d149a0aac7c0511c626d4de2eb14"
+      "sha256": "28cce72de8080bf88ebbfd9dd18a7afb3e45db07422f7cee83f2c518a623fbaa"
     },
     {
       "path": "ja/projects/aivy-ai/index.html",
       "bytes": 8783,
-      "sha256": "a12c66e80bd5c75ebfdccaef36fef428ffbcbf123476b3c6f7c745ca0c6c2a16"
+      "sha256": "3f81995323e70efc6746712ca4fc188400ae0ae0b64f9123ab86a3a9ea50b9c4"
     },
     {
       "path": "ja/projects/aivy-smarthome/index.html",
       "bytes": 8612,
-      "sha256": "5b54320689811d0e3159c622532109c2f40fdd5b29dc458f95ef604223418d83"
+      "sha256": "3c9fe2e994f53429aba1dd35299d7b03c3938d2093065a3e57e540b3c96c6d7f"
     },
     {
       "path": "ja/projects/bledger/index.html",
       "bytes": 8378,
-      "sha256": "062bfc71452361c599183cdd9a33a6a191a757bf48648d4f2c4e134c514696ee"
+      "sha256": "8c230fae6949c94d67b5ca0cf062cb67bcd0d7093bbcc2676231a828c3bf02e2"
     },
     {
       "path": "ja/projects/booking-ops/index.html",
       "bytes": 8550,
-      "sha256": "5bf53a90635f841f991b8e8a4a6f6502b440afcb75c8f163a722a932f98b3a9c"
+      "sha256": "8001fe0dfeb30b010ab51fd1569a1f8a7d97950a5e1bfe5e840fd91c9db45ea5"
     },
     {
       "path": "ja/projects/centercare/index.html",
       "bytes": 9671,
-      "sha256": "623cda54d7d11abebdf4ab0ac974403dff0abc8f5a403535926cdc7b72a9e915"
+      "sha256": "33c7d0d93a6c6a722e8ae3d15847828ae289e7c0ca0bbe3fbc8da74f4f93e514"
     },
     {
       "path": "ja/projects/dongnaicity/index.html",
       "bytes": 8290,
-      "sha256": "de70ff101398c20f9fcd06ed4a5c320d56a8bd2d5ef10c11563a69d9c308844e"
+      "sha256": "dc0c6de6304a596832a41cc61f69d21b65671be1a8fe8074645cce490796ca08"
     },
     {
       "path": "ja/projects/index.html",
       "bytes": 59831,
-      "sha256": "94c36e4905d6d176a1b8aeeeb15e7ed2404ccb1add1bb6f78c5b222807074d5d"
+      "sha256": "8f141c692f4353cb93341be7f4684a962b0fe45ac830f4ad52dce1ed38cd274e"
     },
     {
       "path": "ja/projects/ivs-academy/index.html",
       "bytes": 9478,
-      "sha256": "62aa3bc20f125162bb44304c98d100d53307622d4104ca9cb8d83da36cd1526e"
+      "sha256": "b1d894499acaa1fc85be6dcee15a5df826ffc0169eefd2b472608283831ef351"
     },
     {
       "path": "ja/projects/ivs-trust-platform/index.html",
       "bytes": 8582,
-      "sha256": "1448163de73adb3202dc69de7ab5d131083ee4a4b1a964c6cb6760f1bf14ded3"
+      "sha256": "9bb4b8f26b913df4167bbed7b49feed343f65ad98dd746551faabe6e2ba156cb"
     },
     {
       "path": "ja/projects/nocnom/index.html",
       "bytes": 8577,
-      "sha256": "fd6dc1d7c2e250a45bd736694e018483e30924dabeffdf08047e316de5984488"
+      "sha256": "49ac86753440efaf4d9e8dfeeaaf82ec67e312982e83afdcb808a280a3f8f94f"
     },
     {
       "path": "ja/projects/qrverified/index.html",
       "bytes": 8895,
-      "sha256": "38c61556a5ac52c77eabf51742e24aec080401ae40f54215d7a340652157287f"
+      "sha256": "0717760e60ea4838e08a6a6b0998f37866c5c266ef6035d19ff6c762e5e5f74c"
     },
     {
       "path": "ja/projects/wms-by-ivs/index.html",
       "bytes": 9343,
-      "sha256": "e8dfcbe819ef77afb5233ef1da026829ba565c182f2a618357c9af9626e47231"
+      "sha256": "1be70c4761e1b027ed48fa1c9e5edb37f3440d1ff68e406c3bd30bd411381943"
     },
     {
       "path": "ja/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "9b56c0cbc5f85fb506b091d9d697152d3515902ec4ff9e97240564f8b968b48d"
+      "sha256": "b09bff8c439204c90b130517e3b39a0b18eb85a52df259a981d767ae236888d5"
     },
     {
       "path": "ja/updates/index.html",
       "bytes": 8997,
-      "sha256": "ca605d5f7f6cb5a80edb702fad4c2804e182f1a8ad929d0775aad7bb000ed269"
+      "sha256": "1089119d180d343f946920c26a87f2e966334034f6a21e8f27530a0ec3508aee"
     },
     {
       "path": "ja/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "cac1ab5a459bffa57a545c64f79ec8c06f34bfc8052721a40b6d93c80cbea04f"
+      "sha256": "40d4958c9b212bebc89d9cf26bfb4f0c9472700197b0e1fa69c617038c507e01"
     },
     {
       "path": "ja/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "3350f55c21f51a4a29bc9beb3212e8b179ed1978d6d163be139a9667a2fc5f69"
+      "sha256": "510638067eb4e48a0264ef3661aa95e2ee28de4a804edad168291a0d11d044aa"
     },
     {
       "path": "js/i18n-manager.js",
@@ -793,113 +793,113 @@
     },
     {
       "path": "ko/index.html",
-      "bytes": 61509,
-      "sha256": "97844063ecd685de994f4139d40ada021fa02e74416ff8d9fa018961288b5522"
+      "bytes": 62071,
+      "sha256": "419affa0533846a0eaf215f87c57088f2ee6306bb5c21c164714ff582d1c2154"
     },
     {
       "path": "ko/projects/acfmart/index.html",
       "bytes": 8349,
-      "sha256": "5a0232ee19c7c9c726b994cca603a0d7b3a4b5cce15e0c5f9f0e31b1dff04f48"
+      "sha256": "fc05446645b1c1971017f978326ddd8dd25776f99406711451723556957b9414"
     },
     {
       "path": "ko/projects/aivy-ai/index.html",
       "bytes": 8710,
-      "sha256": "130ced4dd4f75046734407265e3c35c267c4391627ecd6baec038e71ad642896"
+      "sha256": "c75fa8f4f7c9e0d75acc67f58d916cd93d24ba4551b7060e321756dd37bfbfd3"
     },
     {
       "path": "ko/projects/aivy-smarthome/index.html",
       "bytes": 8538,
-      "sha256": "d25213c326f16b3f0189e62ae2be243ce3bdc0a69c7e6146de8713073ea70a82"
+      "sha256": "63722c6dc88746f843febea16c2384ea59ebc4e8ed32c75a10ab20af87b17605"
     },
     {
       "path": "ko/projects/bledger/index.html",
       "bytes": 8305,
-      "sha256": "271530d044b258db325d5c7b2672ad727191843a33e2d13dbc565c4f972539e3"
+      "sha256": "dc49561103de8bef88120d2a52ad024794e330c416bb169feb9c8608272def87"
     },
     {
       "path": "ko/projects/booking-ops/index.html",
       "bytes": 8477,
-      "sha256": "642bdb1737940eb5a7b4fe4429a5a8ac0e073da4794b26abcb5a32bbac98e262"
+      "sha256": "cd783e75daa686a0b2e4808467a522b02b41e856257319ae8204c2541a4ecc01"
     },
     {
       "path": "ko/projects/centercare/index.html",
       "bytes": 9602,
-      "sha256": "d876948f5d87c34c9d445a39a1bba2d1eb58585d52ae8ae50d59e7e7a992bcbf"
+      "sha256": "614fc7e066912f36893275c50641497538cbca77f7e11bc6ff4522459fe7b29a"
     },
     {
       "path": "ko/projects/dongnaicity/index.html",
       "bytes": 8206,
-      "sha256": "942770af41453e857448e7a5781e9b468ced52762ad079e1a1a7bfcfd34c9ea9"
+      "sha256": "418b97dd01fef4f3b061cb93e0a37418e112de7178d37548830812444797cab1"
     },
     {
       "path": "ko/projects/index.html",
       "bytes": 59222,
-      "sha256": "7938487fdd33a2ec7fa2eca1ed4b867760b49e56d8fdae700af73110808972ea"
+      "sha256": "f0613b48d921e1b3064eaf8ae1e9728537b37893d20c61ad0d37cb03539d6b33"
     },
     {
       "path": "ko/projects/ivs-academy/index.html",
       "bytes": 9411,
-      "sha256": "1fae63d74ac382acd733b29b102c2efa578c78860d9c5722b69f821243502ccd"
+      "sha256": "c33c1ed8e5e7e7184418bf512cc6609c0488bf25f092261478f1caf4682f53e2"
     },
     {
       "path": "ko/projects/ivs-trust-platform/index.html",
       "bytes": 8497,
-      "sha256": "eb331c286cb7793170b59d1a0873a853b89003ff6c08d05e0b9404a02a331ae5"
+      "sha256": "78871b45a032bd9f9c227ccd27f0045482dd0f594c1cb2b43350dbffd09e271d"
     },
     {
       "path": "ko/projects/nocnom/index.html",
       "bytes": 8503,
-      "sha256": "30f0c6d7e9ff831251e8eaa0ed51419a2d45be414101b0ea6e5f6f0bb2060f2c"
+      "sha256": "b7900a6383e9cface122eabaa8fb78d118e6b9d523c106db29cec8c7ad5378af"
     },
     {
       "path": "ko/projects/qrverified/index.html",
       "bytes": 8801,
-      "sha256": "89727f82ebfda48fd938d732fb567aa2762c6499d4522fe985c0892519467cdf"
+      "sha256": "a4c17674eeca0b6ab1bfdb7121a18b6cbcf0a752c156cb50367eaa69b9dff419"
     },
     {
       "path": "ko/projects/wms-by-ivs/index.html",
       "bytes": 9259,
-      "sha256": "c329058842c61d875318512b78e8e9cd841e817dfde62174eb3a123cdb550247"
+      "sha256": "a003c05a9ac246f4053117f1594f4bfaa95596d8ed8fb3cbd85efe45b4afb069"
     },
     {
       "path": "ko/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "a7ba4b5958d0875ffca740ebf673fa0ff618fcb6f051708d6d17020b830aec88"
+      "sha256": "89e391f36210c0178391146544d08708cff28dbd757ee3e94e9fbf48a54d0bc1"
     },
     {
       "path": "ko/updates/index.html",
       "bytes": 8997,
-      "sha256": "62109fe7af90d1bce6d374dc8506ede4cceed61689c200e6be47debfa1b0e07d"
+      "sha256": "79c095774b1666faad0f9c46d42b658182953a638386d621750a84a09b91679c"
     },
     {
       "path": "ko/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "8bcf186d8eb4b847dd17053c7f1614fe6429cf5774e98e9d8a0800722540b675"
+      "sha256": "9471a50dfc49079545e4a565d6f72b3d6f5af07deedcf399f035d0452c5379d6"
     },
     {
       "path": "ko/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "21c4e1c32f984e26fee209a74818b335f07b48f9878a0cc1d8d37358195cc7ff"
+      "sha256": "9da14c17ecfe9cfbd33c0895614976a3270426d5ab27ee77c868d29ca627174e"
     },
     {
       "path": "lang/de.js",
-      "bytes": 52485,
-      "sha256": "ab18c3b3e063b491d5ddf7dd71a090c88941fe96f08e54899cc039626c1ab589"
+      "bytes": 53415,
+      "sha256": "3e53b4c9d6cfc55895c8f91bf574b4a2330b3d5ddebcd4cf32d4bc3cf62acca6"
     },
     {
       "path": "lang/en.js",
-      "bytes": 20382,
-      "sha256": "1e9f10ca7a11c00d17241163e07ee7976eafc60eeb8164f9af753fda065661d1"
+      "bytes": 21295,
+      "sha256": "7f2f7d4cdf8b442cdeae1a1605128d496fde7bbfeb60ec1858b7631113c9abe6"
     },
     {
       "path": "lang/es.js",
-      "bytes": 53345,
-      "sha256": "e6415236e9bf176eed8bc4b3f7956e8d549f4bf64a38ad74cc982a5cc43a8907"
+      "bytes": 54364,
+      "sha256": "c61a4b710e2d71eef199d32d974176003e3ba88d961ac30e81d00256d6adc2cf"
     },
     {
       "path": "lang/fr.js",
-      "bytes": 54070,
-      "sha256": "91f1ab521355f6ddd7215262236246e4f5bede27559b42c5252f3674598f56e0"
+      "bytes": 55041,
+      "sha256": "8e356c604a4ce63849d1f5329da322a3dcee45ab11d306c56bb4a9c731bd079a"
     },
     {
       "path": "lang/fr.js.bak",
@@ -908,98 +908,98 @@
     },
     {
       "path": "lang/ja.js",
-      "bytes": 54940,
-      "sha256": "dc6d09b6d17431c2bee20ff375247b7c4e142db7a5d3831495b6ad5ad6c3cc91"
+      "bytes": 56022,
+      "sha256": "9e87d10a4f29e946735ead370c869d671db2c8d4ae7a03a1ff9b479b0a2bdf12"
     },
     {
       "path": "lang/ko.js",
-      "bytes": 52306,
-      "sha256": "63bd512709d155641c8c3fdd8cfc7c98734b74ce318288481cfa9e68842157c0"
+      "bytes": 53274,
+      "sha256": "9882334f651c700dde20b4deb928b63f76661ea1379b3d84994face5845eb7d5"
     },
     {
       "path": "lang/ru.js",
-      "bytes": 67393,
-      "sha256": "4b6109d52ed99d9b8d35ef00f0a993c2f2a6b29c8fa89823163d21fed63d66cd"
+      "bytes": 68696,
+      "sha256": "55a965aec0ff26311fc90093b4fac0a2bbdf6679b638ec559b23b3d319233f1a"
     },
     {
       "path": "lang/th.js",
-      "bytes": 78338,
-      "sha256": "e2373891e6fb6b09b6460c5d3dc026dde31d7896ae9d7aa64dbaa819d5d6b1bb"
+      "bytes": 80170,
+      "sha256": "e9b022f7b6f8f31d5415ac918d41617aec0a32d4ee81fe723f038b00f2502b2d"
     },
     {
       "path": "lang/vi.js",
-      "bytes": 24825,
-      "sha256": "4f4f2564e30be33cd74e78dddc10433ab1c1fe3d69b6933e5e919adb7ecd3262"
+      "bytes": 25878,
+      "sha256": "4d70ef4f65f833b8bb0e858d8503c8341a9c289bd12a045acbaa64657d46aee9"
     },
     {
       "path": "lang/zh.js",
-      "bytes": 48217,
-      "sha256": "e5b03595ee696b8587d22b71ee89ff195b9ca76ff6bed38ec27b1ad18fdc35d6"
+      "bytes": 49064,
+      "sha256": "907b270c0b7002bb8ea1fb13f105de8426e58dc9891dd44758d554139fb1d40a"
     },
     {
       "path": "projects/acfmart/index.html",
       "bytes": 8295,
-      "sha256": "23c07ec655960091430b1498510efa0d6166fefea48bfe4a3518d99f82b52657"
+      "sha256": "2b6b0f82d9bf4391b2e021431b530a002368ddedd63ed2a2f0a2d1c832d31b63"
     },
     {
       "path": "projects/aivy-ai/index.html",
       "bytes": 8688,
-      "sha256": "9cccb14dde4b81d5ac46545ae5bcc6674341ca60325166916fa0764525c0a3b1"
+      "sha256": "92f3ba47d7053288cb4de95273486d69f55f5b0a35a3d3e435f4d7c141945133"
     },
     {
       "path": "projects/aivy-smarthome/index.html",
       "bytes": 8483,
-      "sha256": "e049bf19919cf9028329ba0f25abfe171a5a6512b3bd55d4f9fdef158a93fb8f"
+      "sha256": "c9e5ad62bbe3c34744354c5dd67c9ba6c66ae0440dae1f1ed18801234c998ca0"
     },
     {
       "path": "projects/bledger/index.html",
       "bytes": 8248,
-      "sha256": "2bfae712d1e215cc61b22b4e1817da419805c4d4743c168998e9175d98357a62"
+      "sha256": "9de07e45a7f6009a7f9b6f52839cc90f2196fe98579b0674a71d4254be189879"
     },
     {
       "path": "projects/booking-ops/index.html",
       "bytes": 8420,
-      "sha256": "982b5f1630e7d2aa58c9d61dec9f82ae63c5f5c19d8070a516f1085145ba620d"
+      "sha256": "19fbb65c6d2fdebc896a051e7db3f03760cac9fe04e1ee701e4f4f2d0dbddc2a"
     },
     {
       "path": "projects/centercare/index.html",
       "bytes": 9548,
-      "sha256": "9b9f6865fb8e59a77784b5d3a61cddf35d69efd0dbce7c7d8bd19b68a011dbb7"
+      "sha256": "0cf0e6f91cae0fbc021a9537c1d2f52ad1ac152f616faa430dc2f91f286dcea4"
     },
     {
       "path": "projects/dongnaicity/index.html",
       "bytes": 8152,
-      "sha256": "c282601447fa8a5a52279ade1e079121aff151fcead0da9fba46ad314dc52e99"
+      "sha256": "fc7b449d465b3cbc97e71713bdf7ff22a5343c23ab467124db7b41a378ad5f21"
     },
     {
       "path": "projects/index.html",
       "bytes": 58431,
-      "sha256": "20877aad306e66602e91c84b49a8fecbb3b086888967ff284a2b081e4bff5aba"
+      "sha256": "25a8ff258f78d652b256f5aba080e055993321d6a91e8189a23ef911f3d6a59e"
     },
     {
       "path": "projects/ivs-academy/index.html",
       "bytes": 9360,
-      "sha256": "9eb8c4549177788dd4513d3bd70ec7ca301f6f574b6a5915819c2e9ea9f6e253"
+      "sha256": "dfd7cca04674ddac50269570c0f1118214685df24d9c29aac5e9cfa584e86770"
     },
     {
       "path": "projects/ivs-trust-platform/index.html",
       "bytes": 8444,
-      "sha256": "4eafcf1d1afbcf415aa269b102b1f89093863e1f2067d55f82ca5498565e8b06"
+      "sha256": "8f3df97280d944ea71901aede882db72c67dda4f19684879606cf718233cec94"
     },
     {
       "path": "projects/nocnom/index.html",
       "bytes": 8445,
-      "sha256": "3f0532f44e26d0dc0c05f1139600ca5c62deaa7e95db594e9571f9d9f83a1b2f"
+      "sha256": "3ffda9e615bb742b19f592067d6ae07471a52cf8ff3c8ee00246031684908216"
     },
     {
       "path": "projects/qrverified/index.html",
       "bytes": 8753,
-      "sha256": "099cebc68af85f602d9abc6eacd3c9653b752b82be2e478ce5f50b7c0dbb9118"
+      "sha256": "7f98fd8f12f4450360386cdce24956548a661256173ffb71f2b22f62e96a3383"
     },
     {
       "path": "projects/wms-by-ivs/index.html",
       "bytes": 9199,
-      "sha256": "026711e93af781fcad587defe91ec75c5c5fe4b0da8f5f0b06d96b080af6405a"
+      "sha256": "717e50991d5e089ee965fe8dabefe0a6f6437c6f668456326c607212a5e6a927"
     },
     {
       "path": "redesign.html",
@@ -1013,93 +1013,93 @@
     },
     {
       "path": "ru/index.html",
-      "bytes": 61509,
-      "sha256": "e475475aed78fd7478d86d063d5a77cf0419fbd07bb9a59a7118664b3c124f17"
+      "bytes": 62071,
+      "sha256": "1f5b1bc76b29a828fd7c7a256465103d3f19f2cd2655d4627436d64b6e80ffe3"
     },
     {
       "path": "ru/projects/acfmart/index.html",
       "bytes": 8496,
-      "sha256": "d0586c8225019557eb583e1d359413769781b91f5f2b889edc61e4d872154878"
+      "sha256": "5b0a151b09d96d441088166e1f3febfa411dc63e30a14cd2e497f28d18f6e729"
     },
     {
       "path": "ru/projects/aivy-ai/index.html",
       "bytes": 8881,
-      "sha256": "eb6e3b83e5c4e06e698d7a8a2d831074bfb7d307fda617a95b83fab4ed7b0813"
+      "sha256": "67e396da77287e31d1819a201144498a9be017d9c1380edaf69d635d993eecab"
     },
     {
       "path": "ru/projects/aivy-smarthome/index.html",
       "bytes": 8692,
-      "sha256": "54a481c0dfc6af7c269753a56144ed2948708f9d5d2f6c15edff819325e85bc4"
+      "sha256": "015d72148db3f1daf40973a97e51124af6298536dd80b37bc3ed4a0e808e22b3"
     },
     {
       "path": "ru/projects/bledger/index.html",
       "bytes": 8450,
-      "sha256": "b50d68c664351f1738e93f93f6f055ce350e4fbbbdc02577d1b9a446e0666a59"
+      "sha256": "a996bd8efd090a7dfae176894eb316f018029ee268d6f689d3ce44276e783cd3"
     },
     {
       "path": "ru/projects/booking-ops/index.html",
       "bytes": 8622,
-      "sha256": "8ee70cb84b0e11c7ffca62280edb0ce6331dd4a4b39204c496e0f9034b240968"
+      "sha256": "7ba40819747c895e1e2c944b892c00a985290961d57302b3001f4b6c4cfd6cbf"
     },
     {
       "path": "ru/projects/centercare/index.html",
       "bytes": 9778,
-      "sha256": "5819d9d85a54ab7b51853cb1d7903b8f1a5ffe04611bc3ec506388a290585d6a"
+      "sha256": "692e31cf6ed9007c657767bb2e1a32423028bbf4bd7b0d2e11c2fde1562bbfd4"
     },
     {
       "path": "ru/projects/dongnaicity/index.html",
       "bytes": 8353,
-      "sha256": "afd6dcea451671fdc5bbc9a69ac9f12891539420cd868666b12c84f82c5a5222"
+      "sha256": "42320c9032a0b94596694fec15b18c1423c469e1fb681f4298d6f7b0c083b8d0"
     },
     {
       "path": "ru/projects/index.html",
       "bytes": 61652,
-      "sha256": "a5bb3c65bd79d523ac44a35a9385cb3b20fdd175d52d9811bba6aee843464097"
+      "sha256": "63148d79c5b12c01d472a111e9d4cab42a2ac15abdba1b7f87848ff2ddf0fdd5"
     },
     {
       "path": "ru/projects/ivs-academy/index.html",
       "bytes": 9570,
-      "sha256": "ced7915dfb22f3bfdfc501e2b2abca45d94b14790e9aa3ba768b9f40e0f540a5"
+      "sha256": "5fc11528625dc934f8f9ab46cef2d663d50cbea7d19bc6a0d7dea7ff0110280c"
     },
     {
       "path": "ru/projects/ivs-trust-platform/index.html",
       "bytes": 8626,
-      "sha256": "332a151f3df3dbc89cb51645892477fce77a85cbde85173b4719151bc9b1f872"
+      "sha256": "342a2eb5202c790953c2481deaf7bcb420d9480f5fecb7c3641dee91718dc549"
     },
     {
       "path": "ru/projects/nocnom/index.html",
       "bytes": 8665,
-      "sha256": "bd2aff6e817056f3256c6eeab74a64ade2c54cdf92cfd355f2cfc27bf0a6c68c"
+      "sha256": "055ea0be42b5bed44c03546bb87707b4f8ab3560459d889bc3a13f1675fa4230"
     },
     {
       "path": "ru/projects/qrverified/index.html",
       "bytes": 8960,
-      "sha256": "dac1128dbdb6d821855ce0bf76e636c3d6da62d3eb507e5ee6a0d68c3a709202"
+      "sha256": "83349ab26c0798c85e6db9311df80ade1d41a461913516f9e867d93b7a7f6259"
     },
     {
       "path": "ru/projects/wms-by-ivs/index.html",
       "bytes": 9437,
-      "sha256": "2baa73143f94c03e513587757757a65774a3b2657283456fb4e9bee844c32c61"
+      "sha256": "f3c22e91dbdb3a9d08330b6eedb4034f0d10d6151a0b0f7e028b31100a630299"
     },
     {
       "path": "ru/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "20d929d7ee93ab3e2708a0e2aa2dc17a1332203d2438a182a254971d2da2f94a"
+      "sha256": "10a5cef6405b076751351750b4dadd5fee9d5aac2f7da06e520cf81b9db457e8"
     },
     {
       "path": "ru/updates/index.html",
       "bytes": 8997,
-      "sha256": "30c1da7fc4bf90146bbff0ec9e7ad64039f74d28fdb6bbbe3fd307fdccd145fc"
+      "sha256": "f510351bc81a0a3697da01cc949991886d5e2234c862b04de195fcee2b1e6e51"
     },
     {
       "path": "ru/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "2414cede2ac7b5ee0c13fd34ad14dd6b91dbd478f0b04d32c39b2cad70b0e3b1"
+      "sha256": "0731c5bdafd8ee35903e8413ede992970df8c90d1422337d6cf0674ad8c0272f"
     },
     {
       "path": "ru/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "20c0e5e691f6b8613af78954b70de1726d2b25d8d1d959405926fdb070f9d23c"
+      "sha256": "726b9ef340e27c46bb82d5b6a936ab0254563c87f18c67d9059ceb1e587ad07d"
     },
     {
       "path": "sitemap-multilingual.xml",
@@ -1118,183 +1118,183 @@
     },
     {
       "path": "th/index.html",
-      "bytes": 61509,
-      "sha256": "38be6b5b85a2e16fdf35a6c12ff2e17bffe450e8662d08cdfd86771289e95d1f"
+      "bytes": 62071,
+      "sha256": "74199276ff715e585c1996912a6f0e4d6a6ff9a4dccc2fe82597454e64408015"
     },
     {
       "path": "th/projects/acfmart/index.html",
       "bytes": 8733,
-      "sha256": "6a9625d2178ee129b07cbbf622431c06ff4837ad08660e5029ca5447c1e1c992"
+      "sha256": "036b3f478d5296624bab353133c86dba94846bdaf035dd47f816bccbdfddf0a6"
     },
     {
       "path": "th/projects/aivy-ai/index.html",
       "bytes": 9096,
-      "sha256": "daddb2363db824240d0d4752a73ec1fc6a733311ed00a60f8002ebc7ed8be80d"
+      "sha256": "8fb586de53bd08b534763fc35b84d4f3976f5b70340669257b3ad21435606685"
     },
     {
       "path": "th/projects/aivy-smarthome/index.html",
       "bytes": 8904,
-      "sha256": "a1c473104bfd523b39aecaad63353072708b9c15465c03e9f89a05cf3337cca8"
+      "sha256": "8796b93a7bad1fb8cd0c0402d64675199a0cde48f8550bc558113f8071c486c0"
     },
     {
       "path": "th/projects/bledger/index.html",
       "bytes": 8666,
-      "sha256": "a8b07e660c4fe8772619c32cff06656e14a6e4db90cf9582ecb335cf7dc5fd9e"
+      "sha256": "87027bfdf333cdbf6b50993066d7f3a804420150cacceb38ca9972d4ae201bfe"
     },
     {
       "path": "th/projects/booking-ops/index.html",
       "bytes": 8838,
-      "sha256": "3d3f6f5a5fb18e8e0ebe773c47d8ada53cf6716c32b13c62b49c0a85ecd5ef3b"
+      "sha256": "46c0cc660238ea5fa986e1bb152bfa0a157c6a87ad0e3dcc074eb0403c8a228f"
     },
     {
       "path": "th/projects/centercare/index.html",
       "bytes": 10024,
-      "sha256": "18775d73c3ddf827101c70e747bc8ad1b11ce7ce1f08562491e3fef50c52a148"
+      "sha256": "dc51cb11d301dac39d0f8da9b59618b53674172b35f8312e2ce3f3138c34922e"
     },
     {
       "path": "th/projects/dongnaicity/index.html",
       "bytes": 8590,
-      "sha256": "74371d24235afeaba18bfb3e7572b6f0bf8ce743a4b043c18492079ce426a99e"
+      "sha256": "597f227b6cfc68af63ca2ebeb724ef3937bbc9a66344786054a7ab165335377c"
     },
     {
       "path": "th/projects/index.html",
       "bytes": 66084,
-      "sha256": "9c7095c62c5f99b9f7d330dbf53335779e20a11ef7bd78028cb151b21c3b3c35"
+      "sha256": "ab34c7deca9d9da3f58839a063dc6c2afaafcff46358a258b1d2e31c5ddbc59d"
     },
     {
       "path": "th/projects/ivs-academy/index.html",
       "bytes": 9827,
-      "sha256": "da6442b177fdc78ea4e847967681e4f580636ef005e12b933aacad79efe43ac3"
+      "sha256": "92944863f227f96815c931b314cc15b5efae45bee0e11b48593ffe112d200e6b"
     },
     {
       "path": "th/projects/ivs-trust-platform/index.html",
       "bytes": 8861,
-      "sha256": "293eecb0034496c6a64416ace0699d6cc727234c6cd86ad6947fab4a1b4ddfcf"
+      "sha256": "b1ce8a7d673dd42bc8d9c32df0bb65bef7dfd0784a0e1af6be8f8b88601485df"
     },
     {
       "path": "th/projects/nocnom/index.html",
       "bytes": 8883,
-      "sha256": "44c8fc03b7863b5e6540f98a2f82c52cff30c208b23d562ea0b39b665166bb7c"
+      "sha256": "a79e61febd570227bc5494d817d2f62ea6381057094c43b2d1fe07e4c63369ac"
     },
     {
       "path": "th/projects/qrverified/index.html",
       "bytes": 9240,
-      "sha256": "4caa6f609699d868f0f4ebfaff14e236060777ab0abb6a41ae43ee9539bc0f1b"
+      "sha256": "4f0bd61db7d00ed6ffec9fcba73e1ff7f238a7382354a919ea2ce853f4b15cec"
     },
     {
       "path": "th/projects/wms-by-ivs/index.html",
       "bytes": 9704,
-      "sha256": "ea1e14d98a8e7aab124f75f3722a1c9e9175b36b8f71fe221dffbccc3db394f5"
+      "sha256": "f5d499b746733da844cff266b6b2fd489c7f4a0e1a7b1369057b89729831f0e9"
     },
     {
       "path": "th/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "c3bf20360c519cff228b05b248260f53a507a5490cf31f38c037f748c0d9861b"
+      "sha256": "43e43ccf62fcd6dba9f25ce937a304e86fbd1cf1f0efdaacd28e330907aab6ff"
     },
     {
       "path": "th/updates/index.html",
       "bytes": 8997,
-      "sha256": "f7141c4bca0f383c8617ea5027cad71ab862d317d93b4db70ba4d0112b6b2647"
+      "sha256": "ad00b259493f9ee4790b08afe60c22bcee8cc102e325fdd0e0d3e0274c2187e6"
     },
     {
       "path": "th/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "c3b0e5ff3eb006469dfa31b65a35554cbfefe282fe01fb809e52e8a14aae21c8"
+      "sha256": "a74e8617aae140bcab85854a920e46a5d4cc37a15f9358af4bc6b68dbb8ff690"
     },
     {
       "path": "th/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "14f28a7d855b0e8a1c8b7b6c25ed35fece5182ae5e358191c00acbe095eb48bf"
+      "sha256": "03b5e7d7a10d9035d0669dd2fbc9fef39f790aabfcef266783df23c853b2eaa1"
     },
     {
       "path": "vi/index.html",
-      "bytes": 61509,
-      "sha256": "62d0188645250bfd991fd28b36720af474ea2c190d5bb52394c9547954e1f9fa"
+      "bytes": 62071,
+      "sha256": "4b37cf6bc7f22fbf01cc96184ab5115a9a8bfd457feeee916efe563230a1ebbc"
     },
     {
       "path": "vi/projects/acfmart/index.html",
       "bytes": 8515,
-      "sha256": "8af4416e0e9a16c1632affa3ec0cd7371f8671cffa33b861c2e1985ddc8b99e2"
+      "sha256": "104858605749115a5f431ca40584d19b7127e3aa891af205b3813a9710238179"
     },
     {
       "path": "vi/projects/aivy-ai/index.html",
       "bytes": 8890,
-      "sha256": "cf36fc313b59d1853e73508e16394e63b7a490721bf19024c366356fb83104c1"
+      "sha256": "69383ecbcf9c0d87d5bfb52ad3a6ac1dc24b5bc0c1d600472ecf0f7b240edf44"
     },
     {
       "path": "vi/projects/aivy-smarthome/index.html",
       "bytes": 8708,
-      "sha256": "d4461150765c19a82771308490c3f63989e0465ae8038565cc8aa6a34652f5c5"
+      "sha256": "ec1a537b52cae1e7fee4aad60f652cac5fa761684305d0b2b08f57fcc67f7bd7"
     },
     {
       "path": "vi/projects/bledger/index.html",
       "bytes": 8474,
-      "sha256": "b72cc6a776653ceaeba93fb8015f5f806865f3a3395bc495036a21078f49f821"
+      "sha256": "afc7b09cc23543a7e4cf0f4e7902746e24409b99ea6c3eb1e2aabbc8734b5bca"
     },
     {
       "path": "vi/projects/booking-ops/index.html",
       "bytes": 8646,
-      "sha256": "7b9feeae4513599c37bb768e009037ecf81b477ba119ca59866e83133df3eda2"
+      "sha256": "bca34b650c015c0b50237b72c352572539e7d7ebf12b52160f2d349e3029e348"
     },
     {
       "path": "vi/projects/centercare/index.html",
       "bytes": 9779,
-      "sha256": "e3c733aa9da63840970e4aeec5e0402f540b8a356db38176216f791333396531"
+      "sha256": "622c424530089089703393adbfeb09083d1246a1cef2b271113f48abd2f31dbc"
     },
     {
       "path": "vi/projects/dongnaicity/index.html",
       "bytes": 8372,
-      "sha256": "27652ee9317dff5f4f9fbf06dc3b5bfc7f0c504d2ce82fc182beb8b92e3dc13a"
+      "sha256": "1e0625d068aa3e95f79b041db0e88c0493d1094bab202e56c1312b957348d919"
     },
     {
       "path": "vi/projects/index.html",
       "bytes": 60706,
-      "sha256": "aba8e5bc3dec59ce8ef0d5305b8db4133367d99512f26be775b5e86fd629f712"
+      "sha256": "c4613ab48b59a28f792b23a0039af865b7b423d3dc50570ee6e9c94e7b916266"
     },
     {
       "path": "vi/projects/ivs-academy/index.html",
       "bytes": 9586,
-      "sha256": "6b07a9e916e36bb11937485e65f2592cb05780029d49346b631806620ec287c9"
+      "sha256": "3a3e2c454fdf9c1e9ce4a866b57b949f48bedc9a5fa9cae78e39c7336465cbcc"
     },
     {
       "path": "vi/projects/ivs-trust-platform/index.html",
       "bytes": 8658,
-      "sha256": "542b02b578f161638d7b8337148a87539dd4977d959e5e56684dd33ed3adec9d"
+      "sha256": "286ab88263a1423a5237f12d16f5f13a5f3fa44339711c09122a37b48d8c4a99"
     },
     {
       "path": "vi/projects/nocnom/index.html",
       "bytes": 8673,
-      "sha256": "e66bf1621f84df6fd38a5c1e5429c881d6b50a1edab10f616b9f2ecc6653d077"
+      "sha256": "e08b26e700385fff2aad512818b8fc760d444aee833a23078c3cf31ac40ca4b2"
     },
     {
       "path": "vi/projects/qrverified/index.html",
       "bytes": 8981,
-      "sha256": "f403bd2fa5ec90f087d434931735917afccc2309bfe428e510d583c6f47449d8"
+      "sha256": "84a8933659dea0013eada31cf3aa3e91a0fee81c6158b2af6815061b2efd61be"
     },
     {
       "path": "vi/projects/wms-by-ivs/index.html",
       "bytes": 9443,
-      "sha256": "dda70a391b0316d6a42f75578b34feb16b21fe5dd0d855d9d6f1327bebb4c8be"
+      "sha256": "8811f2923e16de5816d4a654d091c29b265d75a30799ef989a368406893c74de"
     },
     {
       "path": "vi/updates/centercare-saas-case-study/index.html",
       "bytes": 12649,
-      "sha256": "c40401ce899b8a212da7a5f08395824ef8413933b9ded5283a78d782749d974d"
+      "sha256": "f24fd88a141469a19b0c49988f71acbab312978f2c909107a1e30941ffe03cbd"
     },
     {
       "path": "vi/updates/index.html",
       "bytes": 9512,
-      "sha256": "98526cdc5dbf5c4e0070708f442f10ed51878bb38bb0aea7b22dac44bf456e31"
+      "sha256": "c35dc609fb48ffb02ca1d52443bf5a6cbbc8ad4926c17032a98eb352dcd520e7"
     },
     {
       "path": "vi/updates/ivs-academy-ecosystem/index.html",
       "bytes": 12115,
-      "sha256": "a09f7c2a248166261d142fbf74c81786e0069b8a64c68c527066b76030769a44"
+      "sha256": "6985ae2161c41be907c0e1f96de0c883abee52da8815a801633473b9b6456457"
     },
     {
       "path": "vi/updates/ivs-tech-new-positioning/index.html",
       "bytes": 12449,
-      "sha256": "b7ee95e188930c9bfe6aeadf44445664cd86b691d2ec2a61e4a1f21970849be7"
+      "sha256": "f73dc24d0337ea2a47a2047cf723779769dfba7e6fe85bd36a6d316c9bdcc315"
     },
     {
       "path": "videos/ivs-coding.mp4",
@@ -1313,93 +1313,93 @@
     },
     {
       "path": "zh/index.html",
-      "bytes": 61509,
-      "sha256": "d8f0ddc6c2298d878af15512df97aad58d9f62646f7003ec67efc475d36da0de"
+      "bytes": 62071,
+      "sha256": "67db3afe2b8eac6eb8f57d4fa8a7670c67a026e276b9cdff4130b1ae458bfda4"
     },
     {
       "path": "zh/projects/acfmart/index.html",
       "bytes": 8291,
-      "sha256": "eaa8434e4fde0c3a666c111141d432c77ef9d42b46252481d304af075b6b71c9"
+      "sha256": "5905663b9a1d45cd44d312cc9618b42bac73b597a8cf43e80c58b83f2b932352"
     },
     {
       "path": "zh/projects/aivy-ai/index.html",
       "bytes": 8669,
-      "sha256": "29e32cb630deb4c869709e7e2d59ab508b230bd146e1451e357aaac113b23ca4"
+      "sha256": "0368bade4bf08bc559f43de10f9e8d5765ecea7520b180d951d19448fee04cac"
     },
     {
       "path": "zh/projects/aivy-smarthome/index.html",
       "bytes": 8492,
-      "sha256": "dc2a20116111f3a92782eff2ed37d5626e2e489708e4db0269279c5412b746ef"
+      "sha256": "a11dd110a07f30d0aa8c6c26c09e3b062dcf099a55f622458e70e4f7368c24a8"
     },
     {
       "path": "zh/projects/bledger/index.html",
       "bytes": 8245,
-      "sha256": "4785d9e286316eb5f102ca1a58155c16e3b3928cf4fe14620b5317edf098007a"
+      "sha256": "a964b32538596ef8bed4e181114309ed7628dd1b5524aa7a2a93257841c631f2"
     },
     {
       "path": "zh/projects/booking-ops/index.html",
       "bytes": 8417,
-      "sha256": "c6105cff42a359234be787e69c02195dccb69deb82c22e119ef4daf73d5de925"
+      "sha256": "77971ce95db6fb6b6a379560ca354c16f1297c014364a2dbacb31bece015cd18"
     },
     {
       "path": "zh/projects/centercare/index.html",
       "bytes": 9545,
-      "sha256": "8c65923d2d65a28cc09407207390519435f119bfc0178fa9b39a6459e1aa11ed"
+      "sha256": "3e9cc0702e9e4ee72da77436a030d60d1900fdfaf65f408d1bb60ef634fc97b5"
     },
     {
       "path": "zh/projects/dongnaicity/index.html",
       "bytes": 8148,
-      "sha256": "cb2adb472307614246d193c982dbc9a8ccd0fbc9dfe3ac428e8198e8887d29e4"
+      "sha256": "f1542f8e2ba30ac8e80e493cb797e5de7d80bbd7f7d100169f8587e89d8573dd"
     },
     {
       "path": "zh/projects/index.html",
       "bytes": 57965,
-      "sha256": "90965498cbb0302e938eb619ce7d31af01121a936434633307cf556d41eca326"
+      "sha256": "fb8eefa30c132beadf7530febb77b27e37666c94a4f3b2a2bbf170ddc3f3bbd1"
     },
     {
       "path": "zh/projects/ivs-academy/index.html",
       "bytes": 9355,
-      "sha256": "3a021bd3cf9bd57f0a58b93af03c6d6ae7b33e4c21d2673c1f854ec242cdc252"
+      "sha256": "be6dc3b3febb50000889ab9a0d63b95079399709748adae362c128f5592e6be2"
     },
     {
       "path": "zh/projects/ivs-trust-platform/index.html",
       "bytes": 8440,
-      "sha256": "40b15ce0fa33a908a5c51f12db205b350fde6e4ae9456253c79363b36d7a5591"
+      "sha256": "64cb5733fd47ce575ff10c858886054f0c7a07096d83b8e299b598cb9e95bad2"
     },
     {
       "path": "zh/projects/nocnom/index.html",
       "bytes": 8450,
-      "sha256": "2f5abab6efd3682f47b0c95b21fd066a343cc9dd40cbdce6e47b7ae7b3bcc998"
+      "sha256": "5d99d3d37b6fce8c24eb49e135daa1665fc405a767946bf89363517cd333edc0"
     },
     {
       "path": "zh/projects/qrverified/index.html",
       "bytes": 8744,
-      "sha256": "d769cfad38553516bf5d4cdb4d9ca1816cc18e52553f1882e594cce67c4b1abf"
+      "sha256": "def398e633a0b6bb8349404c72054ad2043f832f03d4522cae0e37312f9dc694"
     },
     {
       "path": "zh/projects/wms-by-ivs/index.html",
       "bytes": 9192,
-      "sha256": "82073160a805f1198f2949f14f399c7b86c91768f1a7f30bad4f11a143fb9a77"
+      "sha256": "e2dba085ed63623ccdbab996d0deb135c84c56342818d21121fec4d8fa654add"
     },
     {
       "path": "zh/updates/centercare-saas-case-study/index.html",
       "bytes": 11431,
-      "sha256": "3b551343d3e227f273f70d0a2d93a5c4f4de3981b3a6d5fb9d9e9f5deac83b1e"
+      "sha256": "be26c9c25ae98fdd7d840f441c284663c3a6764911c5a74f1495ace27c436898"
     },
     {
       "path": "zh/updates/index.html",
       "bytes": 8997,
-      "sha256": "cdd28ea7b323482b08f773f85e3931ad827db91dfa8363d656250c5825b8263b"
+      "sha256": "b458ac257013ae3dd6c45cbbf56ae0ec74a9d411d50a15c3ef6e816f2c5cbc17"
     },
     {
       "path": "zh/updates/ivs-academy-ecosystem/index.html",
       "bytes": 11078,
-      "sha256": "fcca5a60159a353a18a3bbf6c47b7199704d3db194ad848c05993a008f2c487e"
+      "sha256": "b58e76a4876aa37962bee1a576b5f8b1fe7322dcce704c09452f341545c9bff3"
     },
     {
       "path": "zh/updates/ivs-tech-new-positioning/index.html",
       "bytes": 11411,
-      "sha256": "37cf965cba4ba128fc2d0054e87289cea773a3efec75b2959462ded9c1f73507"
+      "sha256": "6744c27b7d608747de485971c2f1c7d6e97b970b7d8806099cac54b871648dc4"
     }
   ]
 }

@@ -94,14 +94,12 @@
     const selected = lang === 'en' ? english : await loadDictionary(lang).catch(() => ({}));
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.dataset.i18n;
-      const enOnly = lang !== 'en' && lang !== 'vi' && el.closest('[data-en-vi-content]');
-      const value = enOnly ? english[key] : (selected[key] ?? english[key]);
+      const value = selected[key] ?? english[key];
       if (typeof value === 'string') el.textContent = value;
     });
     document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
       const key = el.dataset.i18nAlt;
-      const enOnly = lang !== 'en' && lang !== 'vi' && el.closest('[data-en-vi-content]');
-      const value = enOnly ? english[key] : (selected[key] ?? english[key]);
+      const value = selected[key] ?? english[key];
       if (typeof value === 'string') el.setAttribute('alt', value);
     });
     const title = selected.page_title ?? english.page_title;
