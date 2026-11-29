@@ -60,7 +60,10 @@
   "canonical_domain": "https://minhtriet.online",
   "profile_image": "ast_profile_avatar",
   "social_links": [
+    "cnt_facebook",
+    "cnt_instagram",
     "cnt_linkedin",
+    "cnt_x",
     "cnt_github"
   ],
   "verification_status": "USER_CONFIRMED",

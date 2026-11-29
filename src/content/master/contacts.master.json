@@ -24,6 +24,42 @@
     "publication_status": "PUBLISHED"
   },
   {
+    "contact_id": "cnt_facebook",
+    "channel": "FACEBOOK",
+    "value": "https://www.facebook.com/ngmi.triet",
+    "label": "Facebook",
+    "purpose": "Personal social profile and public updates",
+    "visibility": "PUBLIC",
+    "priority": 3,
+    "verified_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "contact_id": "cnt_instagram",
+    "channel": "INSTAGRAM",
+    "value": "https://www.instagram.com/ngmi.triet/",
+    "label": "Instagram",
+    "purpose": "Personal social profile",
+    "visibility": "PUBLIC",
+    "priority": 4,
+    "verified_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "contact_id": "cnt_x",
+    "channel": "X",
+    "value": "https://x.com/nminhtr29",
+    "label": "X",
+    "purpose": "Public notes and social profile",
+    "visibility": "PUBLIC",
+    "priority": 5,
+    "verified_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
     "contact_id": "cnt_email_personal",
     "channel": "EMAIL",
     "value": "nmi.triet@gmail.com",
