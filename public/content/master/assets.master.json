@@ -1,0 +1,62 @@
+[
+  {
+    "asset_id": "ast_profile_avatar",
+    "asset_type": "IMAGE",
+    "file_path": "/images/avatar.webp",
+    "alt_text_vi": "Ảnh chân dung Nguyễn Minh Triết",
+    "alt_text_en": "Portrait of Nguyen Minh Triet",
+    "copyright_owner": "Nguyen Minh Triet",
+    "usage_permission": "OWNED",
+    "related_entity": "prf_nmt",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "asset_id": "ast_logo_nmt",
+    "asset_type": "LOGO",
+    "file_path": "/images/logo/nmt-logo.png",
+    "alt_text_vi": "Biểu trưng Nguyễn Minh Triết",
+    "alt_text_en": "Nguyen Minh Triet monogram",
+    "copyright_owner": "Nguyen Minh Triet",
+    "usage_permission": "OWNED",
+    "related_entity": "prf_nmt",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "asset_id": "ast_logo_ivs",
+    "asset_type": "LOGO",
+    "file_path": "/images/logo/logo-ivs.png",
+    "alt_text_vi": "Logo chính thức IVS JSC",
+    "alt_text_en": "IVS JSC official logo",
+    "copyright_owner": "IVS JSC",
+    "usage_permission": "OWNED",
+    "related_entity": "vnt_ivs_academy",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "asset_id": "ast_cover_ivs_academy",
+    "asset_type": "IMAGE",
+    "file_path": "/images/ventures/ivs-academy-cover.webp",
+    "alt_text_vi": "Hệ sinh thái giáo dục và hợp tác IVS Academy",
+    "alt_text_en": "IVS Academy education and partnership ecosystem",
+    "copyright_owner": "IVS JSC",
+    "usage_permission": "OWNED",
+    "related_entity": "vnt_ivs_academy",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "asset_id": "ast_cover_ivs_tech",
+    "asset_type": "IMAGE",
+    "file_path": "/images/ventures/ivs-tech-cover.webp",
+    "alt_text_vi": "Giải pháp công nghệ ứng dụng và hệ thống số IVS Tech",
+    "alt_text_en": "IVS Tech applied technology and digital solutions",
+    "copyright_owner": "IVS JSC",
+    "usage_permission": "OWNED",
+    "related_entity": "vnt_ivs_tech",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  }
+]

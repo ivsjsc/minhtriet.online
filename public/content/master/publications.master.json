@@ -1,0 +1,52 @@
+[
+  {
+    "publication_id": "pub_ivs_tech_positioning",
+    "translation_group_id": "tg_ivs_tech_positioning",
+    "slug": "ivs-tech-new-positioning",
+    "category": "Technology & Digital Transformation",
+    "title": {
+      "vi": "IVS Tech: Xây dựng hệ thống số cho vận hành thực tế",
+      "en": "IVS Tech: Building Digital Systems for Real Operations"
+    },
+    "summary": {
+      "vi": "Định vị rõ hơn cho IVS Tech — từ website đơn lẻ đến hệ thống số thực tiễn theo cách tổ chức vận hành.",
+      "en": "A clearer positioning for IVS Tech — from standalone websites to practical digital operating systems."
+    },
+    "author": "prf_nmt",
+    "cover_asset": "ast_cover_ivs_tech",
+    "published_at": null,
+    "updated_at": null,
+    "canonical_url": {
+      "en": "https://minhtriet.online/insights/ivs-tech-new-positioning/",
+      "vi": "https://minhtriet.online/vi/insights/ivs-tech-new-positioning/"
+    },
+    "source_update_slug": "ivs-tech-new-positioning",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "DRAFT"
+  },
+  {
+    "publication_id": "pub_ivs_academy_ecosystem",
+    "translation_group_id": "tg_ivs_academy_ecosystem",
+    "slug": "ivs-academy-ecosystem",
+    "category": "EdTech & Education",
+    "title": {
+      "vi": "Tái cấu trúc hệ sinh thái IVS Academy",
+      "en": "Restructuring the IVS Academy Ecosystem"
+    },
+    "summary": {
+      "vi": "Cách IVS Academy tổ chức chương trình giáo dục, hợp tác trường học, giáo viên quốc tế và EdTech quanh một hành trình rõ ràng.",
+      "en": "How IVS Academy organizes education programs, school partnerships, international teachers, and EdTech around one clearer journey."
+    },
+    "author": "prf_nmt",
+    "cover_asset": "ast_cover_ivs_academy",
+    "published_at": null,
+    "updated_at": null,
+    "canonical_url": {
+      "en": "https://minhtriet.online/insights/ivs-academy-ecosystem/",
+      "vi": "https://minhtriet.online/vi/insights/ivs-academy-ecosystem/"
+    },
+    "source_update_slug": "ivs-academy-ecosystem",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "DRAFT"
+  }
+]

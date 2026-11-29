@@ -1,0 +1,78 @@
+[
+  {
+    "contact_id": "cnt_linkedin",
+    "channel": "LINKEDIN",
+    "value": "https://www.linkedin.com/in/mtrietng/",
+    "label": "LinkedIn",
+    "purpose": "Career opportunities and executive networking",
+    "visibility": "PUBLIC",
+    "priority": 1,
+    "verified_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "contact_id": "cnt_github",
+    "channel": "GITHUB",
+    "value": "https://github.com/ivsjsc",
+    "label": "GitHub (IVS JSC)",
+    "purpose": "Technical repositories and organization profile",
+    "visibility": "PUBLIC",
+    "priority": 2,
+    "verified_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "contact_id": "cnt_email_personal",
+    "channel": "EMAIL",
+    "value": "nmi.triet@gmail.com",
+    "label": "Personal Email",
+    "purpose": "Direct career inquiries",
+    "visibility": "RESTRICTED",
+    "priority": 3,
+    "verified_at": null,
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Held RESTRICTED until public contact policy is approved."
+  },
+  {
+    "contact_id": "cnt_email_work",
+    "channel": "EMAIL",
+    "value": "info@ivsacademy.edu.vn",
+    "label": "IVS Work Email",
+    "purpose": "Business collaboration",
+    "visibility": "RESTRICTED",
+    "priority": 4,
+    "verified_at": null,
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Held RESTRICTED until public contact policy is approved."
+  },
+  {
+    "contact_id": "cnt_zalo",
+    "channel": "ZALO",
+    "value": "0795 555 789",
+    "label": "Zalo",
+    "purpose": "Direct messaging",
+    "visibility": "RESTRICTED",
+    "priority": 5,
+    "verified_at": null,
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Held RESTRICTED until public contact policy is approved."
+  },
+  {
+    "contact_id": "cnt_phone_alt",
+    "channel": "PHONE",
+    "value": null,
+    "label": "Phone",
+    "purpose": "Direct call",
+    "visibility": "PRIVATE",
+    "priority": 6,
+    "verified_at": null,
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Conflict between 089 692 0547 (CV) and 0559 656 608 (website). Pending confirmation."
+  }
+]

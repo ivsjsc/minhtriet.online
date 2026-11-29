@@ -1,0 +1,83 @@
+[
+  {
+    "education_id": "edu_ba_english",
+    "institution": {
+      "vi": "Học viện Hàng không Việt Nam",
+      "en": "Vietnam Aviation Academy"
+    },
+    "qualification": {
+      "vi": "Cử nhân Ngôn ngữ Anh",
+      "en": "Bachelor of Arts in English Language"
+    },
+    "field_of_study": "English Language",
+    "start_date": "2012",
+    "end_date": "2016",
+    "grade": "Good",
+    "issue_date": "2016",
+    "credential_type": "DEGREE",
+    "evidence_ids": [],
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "education_id": "edu_ba_business",
+    "institution": {
+      "vi": "Học viện Hàng không Việt Nam",
+      "en": "Vietnam Aviation Academy"
+    },
+    "qualification": {
+      "vi": "Cử nhân Quản trị Kinh doanh",
+      "en": "Bachelor of Business Administration"
+    },
+    "field_of_study": "Business Administration",
+    "start_date": "2013",
+    "end_date": "2017",
+    "grade": null,
+    "issue_date": "2017",
+    "credential_type": "DEGREE",
+    "evidence_ids": [],
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "education_id": "edu_cert_edumgmt",
+    "institution": {
+      "vi": "Trường Cán bộ Quản lý Giáo dục TP.HCM",
+      "en": "Ho Chi Minh City School of Educational Management"
+    },
+    "qualification": {
+      "vi": "Chứng chỉ Quản lý Giáo dục",
+      "en": "Educational Management Certificate"
+    },
+    "field_of_study": "Educational Management",
+    "start_date": "2024-04",
+    "end_date": "2024-06",
+    "grade": null,
+    "issue_date": "2024-06",
+    "credential_type": "CERTIFICATE",
+    "evidence_ids": [],
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "education_id": "edu_dip_aviation",
+    "institution": {
+      "vi": null,
+      "en": null
+    },
+    "qualification": {
+      "vi": "Trung cấp Dịch vụ Thương mại Hàng không",
+      "en": "Intermediate Diploma in Aviation Commercial Services"
+    },
+    "field_of_study": "Aviation Commercial Services",
+    "start_date": "2013",
+    "end_date": "2015",
+    "grade": null,
+    "issue_date": null,
+    "credential_type": "DIPLOMA",
+    "evidence_ids": [],
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Pending verification against original diploma document."
+  }
+]

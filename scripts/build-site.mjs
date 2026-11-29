@@ -316,7 +316,7 @@ async function renderUpdates(assets, updates) {
       const canonical = `${CANONICAL_ORIGIN}/${lang}/updates/${item.slug}/`;
       const articleBody = content.sections.map((section) => `<section><h2>${escapeHtml(section.heading)}</h2>${section.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}</section>`).join('');
       const utm = new URL(item.ventureUrl);
-      utm.searchParams.set('utm_source', 'minhtriet-online.pages.dev'); utm.searchParams.set('utm_medium', 'portfolio');
+      utm.searchParams.set('utm_source', 'minhtriet.online'); utm.searchParams.set('utm_medium', 'portfolio');
       utm.searchParams.set('utm_campaign', 'ivs_ecosystem'); utm.searchParams.set('utm_content', item.utmContent);
       const dateLabel = item.datePublished ? escapeHtml(item.datePublished) : (vi ? 'Bản nháp · Chưa có ngày công bố' : 'Draft · Publication date pending');
       const articleMeta = [item.datePublished ? `<meta property="article:published_time" content="${escapeHtml(item.datePublished)}">` : '', item.dateModified ? `<meta property="article:modified_time" content="${escapeHtml(item.dateModified)}">` : ''].filter(Boolean).join('\n  ');
