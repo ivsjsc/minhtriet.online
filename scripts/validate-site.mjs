@@ -63,23 +63,58 @@ const pages = ['index.html'];
 for (const lang of allLangs) pages.push(`${lang}/index.html`);
 for (const item of updates) for (const lang of allLangs) pages.push(`${lang}/updates/${item.slug}/index.html`);
 for (const lang of allLangs) pages.push(`${lang}/updates/index.html`);
+const IMMUTABLE_PROJECT_SLUGS = [
+  'acfmart',
+  'aivy-ai',
+  'aivy-smarthome',
+  'bledger',
+  'booking-ops',
+  'centercare',
+  'dongnaicity',
+  'ivs-academy',
+  'ivs-trust-platform',
+  'nocnom',
+  'qrverified',
+  'wms-by-ivs'
+];
+const ALLOWED_STATUSES = new Set([
+  'Operational',
+  'Publicly Available',
+  'In Development',
+  'Completed',
+  'Prototype',
+  'Research / Concept',
+  'Internal'
+]);
+const ALLOWED_VERIFICATION = new Set(['Verified', 'Inferred', 'Unknown', 'Requires Confirmation']);
+
 pages.push('projects/index.html');
 try {
-  const projectsJson = JSON.parse(await fs.readFile(path.join(root, 'src', 'content', 'projects.json'), 'utf8'));
+  const projectsJson = JSON.parse(await fs.readFile(path.join(root, 'src', 'content', 'projects-master.json'), 'utf8'));
   const seenProjectIds = new Set();
   const seenProjectSlugs = new Set();
+  const detailSlugs = new Set();
   for (const p of projectsJson.projects || []) {
-    if (seenProjectIds.has(p.id)) fail(`projects.json: duplicate id ${p.id}`);
-    if (seenProjectSlugs.has(p.slug)) fail(`projects.json: duplicate slug ${p.slug}`);
+    if (seenProjectIds.has(p.id)) fail(`projects-master.json: duplicate id ${p.id}`);
+    if (seenProjectSlugs.has(p.slug)) fail(`projects-master.json: duplicate slug ${p.slug}`);
     seenProjectIds.add(p.id);
     seenProjectSlugs.add(p.slug);
-    if (p.visibility !== 'Hidden' && p.status !== 'Unverified' && (p.details || p.featured || p.playStoreUrl)) {
+    if (!ALLOWED_STATUSES.has(p.status)) fail(`projects-master.json/${p.id}: invalid status "${p.status}"`);
+    if (!ALLOWED_VERIFICATION.has(p.verificationStatus)) fail(`projects-master.json/${p.id}: invalid verificationStatus "${p.verificationStatus}"`);
+    if (p.details && /(?<!K-)\b\d+(?:[.,]\d+)?\s*(?:%|\+|downloads?|users?|clients?|schools?|revenue)\b/i.test(JSON.stringify(p.details))) {
+      fail(`projects-master.json/${p.id}: possible unverified quantitative claim in details`);
+    }
+    if (p.visibility !== 'Hidden' && p.hasDetailPage) {
+      detailSlugs.add(p.slug);
       pages.push(`projects/${p.slug}/index.html`);
       for (const lang of allLangs) pages.push(`${lang}/projects/${p.slug}/index.html`);
     }
   }
+  for (const requiredSlug of IMMUTABLE_PROJECT_SLUGS) {
+    if (!detailSlugs.has(requiredSlug)) fail(`URL Preservation Guard: missing immutable project detail slug "${requiredSlug}"`);
+  }
   for (const lang of allLangs) pages.push(`${lang}/projects/index.html`);
-} catch (error) { fail(`projects.json: invalid (${error.message})`); }
+} catch (error) { fail(`projects-master.json: invalid (${error.message})`); }
 
 for (const relative of pages) {
   const full = path.join(output, relative);

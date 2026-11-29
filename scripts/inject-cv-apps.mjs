@@ -3,37 +3,26 @@ import path from 'node:path';
 
 const root = process.cwd();
 const cvPath = path.join(root, 'public', 'cv-online.html');
+const masterPath = path.join(root, 'src', 'content', 'projects-master.json');
 
-const apps = [
-  {
-    name: 'BLedger — Sổ Kinh Doanh',
-    url: 'https://bled.ivstech.store/',
-    logo: 'https://bled.ivstech.store/logo.png',
-    vi: 'Quản lý kinh doanh',
-    en: 'Business management'
-  },
-  {
-    name: 'Booking Ops',
-    url: 'https://booking-ops.web.app/',
-    logo: 'https://booking-ops.web.app/images/logo.png',
-    vi: 'Booking & vận hành nhà hàng',
-    en: 'Booking & restaurant operations'
-  },
-  {
-    name: 'WMS by IVS',
-    url: 'https://wms-byivs.web.app/dashboard',
-    logo: 'https://wms-byivs.web.app/icons/icon-48.png',
-    vi: 'Quản lý kho thông minh',
-    en: 'Smart warehouse management'
-  },
-  {
-    name: 'CenterCare by IVS',
-    url: 'https://center.ivslearning.io.vn/login',
-    logo: 'https://center.ivslearning.io.vn/logo-512.png',
-    vi: 'Quản lý trung tâm',
-    en: 'Education center management'
-  }
-];
+const logoFallbackById = {
+  bledger: 'https://bled.ivstech.store/logo.png',
+  'booking-ops': 'https://booking-ops.web.app/images/logo.png',
+  'wms-by-ivs': 'https://wms-byivs.web.app/icons/icon-48.png',
+  centercare: '/images/logo/logo-centercare.png',
+  learningcare: '/images/logo/logo-elearners.png'
+};
+
+const master = JSON.parse(await fs.readFile(masterPath, 'utf8'));
+const apps = (master.projects || [])
+  .filter((p) => p.showInCvLiveApps && p.liveUrl)
+  .map((p) => ({
+    name: p.name,
+    url: p.liveUrl,
+    logo: p.icon || logoFallbackById[p.id] || '/images/logo/logo-ivs.png',
+    vi: p.cvSubtitle?.vi || p.subcategory || p.projectType,
+    en: p.cvSubtitle?.en || p.subcategory || p.projectType
+  }));
 
 const css = `
     /* CV_LIVE_APPS_START */

@@ -21,6 +21,7 @@
   <meta name="twitter:description" content="{{DESCRIPTION}}">
   <meta name="twitter:image" content="https://minhtriet-online.pages.dev/images/ventures/portfolio-og.webp">
   <link rel="canonical" href="{{CANONICAL}}">
+  {{HREFLANG_LINKS}}
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <script>(function(){try{var m=localStorage.getItem('mt_theme')||'light';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,22 +47,55 @@
         <p class="eyebrow">{{EYEBROW}}</p>
         <h1>{{HERO_TITLE}}</h1>
         <p>{{HERO_DESC}}</p>
-        <div class="projects-filter-bar" role="region" aria-label="Filter projects">
-          <div class="projects-filter-group" role="group" aria-label="Filter by status">
-            <button class="category-btn active" type="button" data-project-status-filter="all">{{FILTER_ALL}}</button>
-            <button class="category-btn" type="button" data-project-status-filter="Live">{{FILTER_LIVE}}</button>
-            <button class="category-btn" type="button" data-project-status-filter="In Development">{{FILTER_IN_DEV}}</button>
-            <button class="category-btn" type="button" data-project-status-filter="Prototype">{{FILTER_PROTOTYPE}}</button>
-            <button class="category-btn" type="button" data-project-status-filter="Internal">{{FILTER_INTERNAL}}</button>
+
+        <div class="android-spotlight-strip" aria-label="Google Play releases">
+          <div class="android-spotlight-meta">
+            <span class="status-badge status-badge--prod">Google Play</span>
+            <span>{{ANDROID_SPOTLIGHT_LABEL}}</span>
           </div>
-          <nav class="projects-jump-links" aria-label="Project categories">
-            {{CATEGORY_JUMP_LINKS}}
-          </nav>
+          <div class="android-spotlight-actions">
+            <button class="btn btn-secondary btn-sm" type="button" data-quick-platform="Android">{{FILTER_ANDROID_BTN}} (3)</button>
+            <a class="text-link" href="https://play.google.com/store/apps/dev?id=7327449611658233675" target="_blank" rel="noopener noreferrer">Developer Page ↗</a>
+          </div>
+        </div>
+
+        <div class="projects-toolbar" role="region" aria-label="Search and filter projects">
+          <div class="projects-toolbar-top">
+            <label class="sr-only" for="project-search-input">{{SEARCH_LABEL}}</label>
+            <input class="project-search-input" id="project-search-input" type="search" placeholder="{{SEARCH_PLACEHOLDER}}" data-project-search autocomplete="off">
+            <div class="projects-select-group">
+              <label class="sr-only" for="project-status-select">{{ALL_STATUSES}}</label>
+              <select class="control-select" id="project-status-select" data-project-status-select aria-label="{{ALL_STATUSES}}">
+                <option value="all">{{ALL_STATUSES}}</option>
+                <option value="Operational">{{STATUS_OPERATIONAL}}</option>
+                <option value="Publicly Available">{{STATUS_PUBLIC}}</option>
+                <option value="In Development">{{STATUS_IN_DEV}}</option>
+                <option value="Prototype">{{STATUS_PROTOTYPE}}</option>
+                <option value="Internal">{{STATUS_INTERNAL}}</option>
+              </select>
+              <label class="sr-only" for="project-platform-select">{{ALL_PLATFORMS}}</label>
+              <select class="control-select" id="project-platform-select" data-project-platform-select aria-label="{{ALL_PLATFORMS}}">
+                <option value="all">{{ALL_PLATFORMS}}</option>
+                <option value="Web">Web</option>
+                <option value="Android">Android</option>
+                <option value="IoT">IoT</option>
+                <option value="Backend">Backend</option>
+              </select>
+            </div>
+          </div>
+          <div class="projects-filter-group" role="group" aria-label="Filter by category">
+            <button class="category-btn active" type="button" data-project-category-filter="all">{{ALL_CATEGORIES}}</button>
+            {{CATEGORY_FILTER_BUTTONS}}
+          </div>
+          <div class="projects-toolbar-meta">
+            <p class="projects-result-count" aria-live="polite" data-project-result-count>{{SHOWING_COUNT}} <strong data-project-count-num>{{TOTAL_COUNT}}</strong> {{OF_COUNT}}</p>
+            <button class="text-link hidden" type="button" data-project-reset>{{RESET_FILTERS}}</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-plain" id="featured-projects" aria-labelledby="featured-projects-title">
+    <section class="section section-plain" id="featured-projects" data-featured-section aria-labelledby="featured-projects-title">
       <div class="wrap">
         <div class="section-heading">
           <div>
@@ -70,26 +104,37 @@
             <p class="section-intro">{{FEATURED_INTRO}}</p>
           </div>
         </div>
-        <div class="projects-grid">{{FEATURED_CARDS}}</div>
+        <div class="projects-grid projects-grid--2">{{FEATURED_CARDS}}</div>
       </div>
     </section>
 
-    <section class="section section-surface" id="android-apps" aria-labelledby="android-apps-title">
+    <section class="section section-surface" id="projects-catalog" data-project-section aria-labelledby="projects-catalog-title">
       <div class="wrap">
         <div class="section-heading">
           <div>
-            <p class="kicker">{{ANDROID_KICKER}}</p>
-            <h2 id="android-apps-title">{{ANDROID_TITLE}}</h2>
-            <p class="section-intro">{{ANDROID_INTRO}}</p>
+            <p class="kicker">{{CATALOG_KICKER}}</p>
+            <h2 id="projects-catalog-title">{{CATALOG_TITLE}}</h2>
+            <p class="section-intro">{{CATALOG_INTRO}}</p>
           </div>
         </div>
-        <div class="projects-grid projects-grid--3">{{ANDROID_CARDS}}</div>
+        <div class="projects-grid projects-grid--3" id="projects-catalog-grid">{{PRIMARY_CARDS}}</div>
       </div>
     </section>
 
-    {{CATEGORY_SECTIONS}}
+    <section class="section section-plain" id="client-websites" data-project-section aria-labelledby="client-websites-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">{{WEBSITES_KICKER}}</p>
+            <h2 id="client-websites-title">{{WEBSITES_TITLE}}</h2>
+            <p class="section-intro">{{WEBSITES_INTRO}}</p>
+          </div>
+        </div>
+        <div class="projects-grid projects-grid--3">{{WEBSITE_CARDS}}</div>
+      </div>
+    </section>
 
-    <section class="section section-plain" id="experiments-prototypes" aria-labelledby="experiments-title">
+    <section class="section section-surface" id="experiments-prototypes" data-project-section aria-labelledby="experiments-title">
       <div class="wrap">
         <div class="section-heading">
           <div>
@@ -98,11 +143,21 @@
             <p class="section-intro">{{EXPERIMENTS_INTRO}}</p>
           </div>
         </div>
-        <div class="projects-grid">{{PROTOTYPE_CARDS}}</div>
+        <div class="projects-grid projects-grid--compact">{{PROTOTYPE_CARDS}}</div>
       </div>
     </section>
 
-    <section class="section section-surface" id="projects-contact" aria-labelledby="projects-contact-title">
+    <section class="section section-plain hidden" id="projects-empty-state" data-project-empty aria-live="polite">
+      <div class="wrap">
+        <div class="card empty-state-card">
+          <h2>{{EMPTY_TITLE}}</h2>
+          <p>{{EMPTY_DESC}}</p>
+          <button class="btn btn-primary btn-sm" type="button" data-project-reset>{{RESET_FILTERS}}</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-plain" id="projects-contact" aria-labelledby="projects-contact-title">
       <div class="wrap">
         <div class="card projects-contact-card">
           <div>

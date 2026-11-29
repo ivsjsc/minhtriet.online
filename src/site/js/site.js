@@ -217,94 +217,97 @@
     });
   }
 
-  /* 7. Master Product Portfolio Dynamic Filtering */
-  const portfolioBox = document.getElementById('portfolioContainer');
-  if (portfolioBox) {
-    (async () => {
-      let data = [];
-      try {
-        const res = await fetch('/content/PROJECT_PORTFOLIO_MASTER.json');
-        if (res.ok) data = await res.json();
-      } catch {}
-      if (!data.length) return;
-
-      let tier = 'featured';
-      let category = 'all';
-      const tabBtns = document.querySelectorAll('[data-portfolio-tab]');
-      const catFilter = document.getElementById('portfolioCategoryFilter');
-      const catBtns = document.querySelectorAll('[data-category]');
-      const getLang = () => (rootEl.lang.startsWith('vi') || currentLang === 'vi') ? 'vi' : 'en';
-
-      const render = () => {
-        const lang = getLang();
-        let list = data.filter((item) => item.tier === tier);
-        if (tier === 'full' && category !== 'all') {
-          list = data.filter((item) => item.category === category);
-        }
-        catFilter?.classList.toggle('hidden', tier !== 'full');
-        if (!list.length) {
-          portfolioBox.innerHTML = `<p style="grid-column:1/-1;text-align:center;color:var(--color-text-secondary);padding:20px">${lang === 'vi' ? 'Không có dự án phù hợp.' : 'No matching projects.'}</p>`;
-          return;
-        }
-        portfolioBox.innerHTML = list.map((item, idx) => {
-          const title = lang === 'vi' ? item.title_vi : item.title_en;
-          const desc = lang === 'vi' ? item.desc_vi : item.desc_en;
-          const role = lang === 'vi' ? item.role_vi : item.role_en;
-          const contrib = lang === 'vi' ? item.contributions_vi : item.contributions_en;
-          const badgeCls = item.tier === 'business' ? 'badge-status-business' : (item.tier === 'labs' ? 'badge-status-prototype' : '');
-          const tags = (item.tags || []).map((t) => `<span class="tag">${t}</span>`).join('');
-          const metric = item.highlight_metric ? `<div class="portfolio-highlight-metric">${item.highlight_metric}</div>` : '';
-          const gh = item.github_repo ? `<a class="portfolio-link-btn" href="https://github.com/${item.github_repo}" target="_blank" rel="noopener noreferrer">Code</a>` : '';
-          const live = item.live_url ? `<a class="portfolio-link-btn" href="${item.live_url}" target="_blank" rel="noopener noreferrer">Live ↗</a>` : '';
-          return `<article class="portfolio-item-card">
-            <div class="portfolio-card-header"><span class="card-index">${String(idx + 1).padStart(2, '0')}</span><span class="portfolio-badge-status ${badgeCls}">${item.status || 'Active'}</span></div>
-            <h3>${title}</h3>
-            <p class="eyebrow" style="margin:4px 0 6px">${item.category} · ${item.subcategory}</p>
-            <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.5">${desc}</p>
-            <div class="role-block"><strong>${lang === 'vi' ? 'Vai trò:' : 'Role:'}</strong><span style="color:var(--color-text-secondary)">${role} — ${contrib}</span></div>
-            ${metric}
-            <div class="tag-list">${tags}</div>
-            <div class="portfolio-footer-meta"><span>${item.period || '2024'}</span><div class="portfolio-links">${gh}${live}</div></div>
-          </article>`;
-        }).join('');
-      };
-
-      tabBtns.forEach((btn) => btn.addEventListener('click', () => {
-        tabBtns.forEach((b) => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-        tier = btn.dataset.portfolioTab;
-        render();
-      }));
-      catBtns.forEach((btn) => btn.addEventListener('click', () => {
-        catBtns.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        category = btn.dataset.category;
-        render();
-      }));
-      render();
-    })();
-  }
-
-  /* 8. Projects Status Filter (/projects) */
-  const statusFilterBtns = document.querySelectorAll('[data-project-status-filter]');
-  if (statusFilterBtns.length) {
-    const cards = document.querySelectorAll('.project-card[data-project-status]');
+  /* 7. Projects Hub Multi-Filter, Search & Query Param Sync (/projects) */
+  const filterCards = document.querySelectorAll('[data-filterable-card="true"]');
+  if (filterCards.length) {
+    const searchInput = document.querySelector('[data-project-search]');
+    const statusSel = document.querySelector('[data-project-status-select]');
+    const platformSel = document.querySelector('[data-project-platform-select]');
+    const catBtns = document.querySelectorAll('[data-project-category-filter]');
+    const quickPlatformBtns = document.querySelectorAll('[data-quick-platform]');
+    const resetBtns = document.querySelectorAll('[data-project-reset]');
     const sections = document.querySelectorAll('[data-project-section]');
-    statusFilterBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const target = btn.dataset.projectStatusFilter;
-        statusFilterBtns.forEach((b) => b.classList.toggle('active', b === btn));
-        cards.forEach((card) => {
-          const match = target === 'all' || card.dataset.projectStatus === target;
-          card.classList.toggle('hidden', !match);
-        });
-        sections.forEach((sec) => {
-          const visibleCards = sec.querySelectorAll('.project-card:not(.hidden)');
-          sec.classList.toggle('hidden', target !== 'all' && visibleCards.length === 0);
-        });
+    const featuredSection = document.querySelector('[data-featured-section]');
+    const emptyState = document.querySelector('[data-project-empty]');
+    const countNum = document.querySelector('[data-project-count-num]');
+
+    const fold = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const state = { category: 'all', status: 'all', platform: 'all', q: '' };
+
+    const readParams = () => {
+      const sp = new URLSearchParams(location.search);
+      if (sp.get('category')) state.category = sp.get('category');
+      if (sp.get('status')) state.status = sp.get('status');
+      if (sp.get('platform')) state.platform = sp.get('platform');
+      if (sp.get('q')) state.q = sp.get('q');
+      if (searchInput) searchInput.value = state.q;
+      if (statusSel) statusSel.value = state.status;
+      if (platformSel) platformSel.value = state.platform;
+      catBtns.forEach((b) => b.classList.toggle('active', b.dataset.projectCategoryFilter === state.category));
+    };
+
+    const syncUrl = () => {
+      const sp = new URLSearchParams();
+      if (state.category !== 'all') sp.set('category', state.category);
+      if (state.status !== 'all') sp.set('status', state.status);
+      if (state.platform !== 'all') sp.set('platform', state.platform);
+      if (state.q.trim()) sp.set('q', state.q.trim());
+      const qs = sp.toString();
+      history.replaceState(null, '', qs ? `${location.pathname}?${qs}` : location.pathname);
+    };
+
+    const applyFilters = () => {
+      const qFold = fold(state.q.trim());
+      const isFiltered = state.category !== 'all' || state.status !== 'all' || state.platform !== 'all' || Boolean(qFold);
+      let visibleCount = 0;
+
+      filterCards.forEach((card) => {
+        const catOk = state.category === 'all' || card.dataset.projectCategory === state.category;
+        const statusOk = state.status === 'all' || card.dataset.projectStatus === state.status;
+        const plats = (card.dataset.projectPlatforms || '').split(',');
+        const platOk = state.platform === 'all' || plats.includes(state.platform);
+        const searchOk = !qFold || fold(card.dataset.projectSearch).includes(qFold);
+        const show = catOk && statusOk && platOk && searchOk;
+        card.classList.toggle('hidden', !show);
+        if (show) visibleCount += 1;
       });
-    });
+
+      sections.forEach((sec) => {
+        const hasVisible = sec.querySelectorAll('[data-filterable-card="true"]:not(.hidden)').length > 0;
+        sec.classList.toggle('hidden', !hasVisible);
+      });
+      if (featuredSection) featuredSection.classList.toggle('hidden', isFiltered);
+      if (emptyState) emptyState.classList.toggle('hidden', visibleCount > 0);
+      if (countNum) countNum.textContent = String(visibleCount);
+      resetBtns.forEach((b) => b.classList.toggle('hidden', !isFiltered));
+      syncUrl();
+    };
+
+    catBtns.forEach((btn) => btn.addEventListener('click', () => {
+      state.category = btn.dataset.projectCategoryFilter;
+      catBtns.forEach((b) => b.classList.toggle('active', b === btn));
+      applyFilters();
+    }));
+    statusSel?.addEventListener('change', (e) => { state.status = e.target.value; applyFilters(); });
+    platformSel?.addEventListener('change', (e) => { state.platform = e.target.value; applyFilters(); });
+    searchInput?.addEventListener('input', (e) => { state.q = e.target.value; applyFilters(); });
+    quickPlatformBtns.forEach((btn) => btn.addEventListener('click', () => {
+      state.platform = btn.dataset.quickPlatform;
+      if (platformSel) platformSel.value = state.platform;
+      applyFilters();
+      document.getElementById('projects-catalog')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
+    resetBtns.forEach((btn) => btn.addEventListener('click', () => {
+      state.category = 'all'; state.status = 'all'; state.platform = 'all'; state.q = '';
+      if (searchInput) searchInput.value = '';
+      if (statusSel) statusSel.value = 'all';
+      if (platformSel) platformSel.value = 'all';
+      catBtns.forEach((b) => b.classList.toggle('active', b.dataset.projectCategoryFilter === 'all'));
+      applyFilters();
+    }));
+
+    readParams();
+    applyFilters();
   }
 
   /* 9. Service Worker */

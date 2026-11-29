@@ -21,6 +21,7 @@
   <meta name="twitter:description" content="{{DESCRIPTION}}">
   <meta name="twitter:image" content="{{OG_IMAGE}}">
   <link rel="canonical" href="{{CANONICAL}}">
+  {{HREFLANG_LINKS}}
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <script>(function(){try{var m=localStorage.getItem('mt_theme')||'light';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,6 +69,7 @@
         </div>
       </footer>
     </article>
+    {{RELATED_SECTION}}
   </main>
   {{FOOTER}}
   <script src="{{SITE_JS}}" defer></script>

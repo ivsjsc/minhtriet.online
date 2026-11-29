@@ -1,0 +1,1435 @@
+{
+  "schemaVersion": 2,
+  "allowedStatuses": [
+    "Operational",
+    "Publicly Available",
+    "In Development",
+    "Completed",
+    "Prototype",
+    "Research / Concept",
+    "Internal"
+  ],
+  "categories": [
+    {
+      "id": "education-digital-learning",
+      "code": "01",
+      "group": "primary",
+      "name": "Education & Digital Learning",
+      "description": "Education platforms, learning management systems, school partnership ecosystems, and center operations software."
+    },
+    {
+      "id": "ai-intelligent-systems",
+      "code": "02",
+      "group": "primary",
+      "name": "AI & Intelligent Systems",
+      "description": "Applied AI workspaces, intelligent automation initiatives, and smart IoT systems."
+    },
+    {
+      "id": "business-enterprise-systems",
+      "code": "03",
+      "group": "primary",
+      "name": "Business & Enterprise Systems",
+      "description": "Operational software for warehouse inventory, business financial ledgers, hospitality operations, and commerce workflows."
+    },
+    {
+      "id": "digital-platforms-applications",
+      "code": "04",
+      "group": "primary",
+      "name": "Digital Platforms & Applications",
+      "description": "Trust and verification infrastructure, e-commerce platforms, regional directories, and consumer applications."
+    },
+    {
+      "id": "websites-client-projects",
+      "code": "05",
+      "group": "supporting",
+      "name": "Websites & Client Projects",
+      "description": "Client websites, cross-border digital presence, and service booking portals delivered with defined scope."
+    },
+    {
+      "id": "prototypes-internal-systems",
+      "code": "06",
+      "group": "supporting",
+      "name": "Prototypes & Internal Systems",
+      "description": "Early-stage product experiments, workflow prototypes, and internal operational tools."
+    }
+  ],
+  "projects": [
+    {
+      "id": "centercare",
+      "name": "CenterCare by IVS",
+      "slug": "centercare",
+      "existingUrl": "/projects/centercare/",
+      "category": "education-digital-learning",
+      "subcategory": "Education Operations",
+      "tags": ["EdTech", "SaaS", "CRM", "Android", "Operations"],
+      "projectType": "Product",
+      "cardArchetype": "featured",
+      "status": "Operational",
+      "visibility": "Featured",
+      "featuredOnHome": true,
+      "hasDetailPage": true,
+      "showInCvLiveApps": true,
+      "cvSubtitle": { "vi": "Quản lý trung tâm giáo dục", "en": "Education center operations" },
+      "platforms": ["Web", "Android"],
+      "myRole": ["Product Owner", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product Owner & Business Analysis — requirement discovery, AS-IS/TO-BE workflow mapping, data modeling, UAT, and rollout coordination.",
+        "vi": "Product Owner & Business Analysis — khảo sát yêu cầu, thiết kế quy trình AS-IS/TO-BE, mô hình dữ liệu, kiểm thử UAT và điều phối triển khai."
+      },
+      "teamContext": "IVS JSC Product Team",
+      "shortDescription": "Education center operations platform for managing students, teachers, classes, attendance, tuition, and operational reporting.",
+      "technologies": ["React", "TypeScript", "Firebase", "Android"],
+      "liveUrl": "https://ivscentercare.web.app/",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.ivs.centercare",
+      "packageId": "com.ivs.centercare",
+      "caseStudyUrl": "/en/updates/centercare-saas-case-study/",
+      "githubUrl": "",
+      "coverImage": "/images/ventures/centercare-cover.webp",
+      "icon": "/images/logo/logo-centercare.png",
+      "lastUpdated": "2026-10-17",
+      "verificationStatus": "Verified",
+      "evidence": [
+        "Live Web App: https://ivscentercare.web.app/ (HTTP 200 verified)",
+        "Google Play Release: com.ivs.centercare under INTEGRATE VISION SYNERGY TRADING SERVICES JSC (Updated Oct 17, 2026)",
+        "Operational status confirmed by project owner"
+      ],
+      "details": {
+        "en": {
+          "overview": "CenterCare by IVS is an operational SaaS and Android platform built to replace fragmented spreadsheets in language centers and training institutions with a unified management system.",
+          "context": "Developed within the IVS JSC product ecosystem to support real-world daily administration for education centers and partner schools.",
+          "problem": "Center administrators faced reconciliation errors, manual follow-up overhead, and slow reporting when tracking student records, attendance, tuition status, and teacher schedules across disconnected tools.",
+          "objectives": [
+            "Unify student, teacher, class, and attendance data in a single role-based workspace",
+            "Standardize tuition billing, payment state transitions, and administrative reporting",
+            "Deliver consistent access across web administration and Android mobile devices"
+          ],
+          "solution": "Structured role-based operational workflows connecting enrollment, class scheduling, daily attendance logs, tuition tracking, and management dashboards.",
+          "architecture": "Implemented multi-module React/TypeScript web application and published Android client backed by Firebase authentication and real-time cloud database synchronization.",
+          "features": [
+            "Student and teacher profile management",
+            "Class scheduling and daily attendance tracking",
+            "Tuition billing and payment status reconciliation",
+            "Role-based operational dashboards and reporting"
+          ],
+          "implementation": "Rolled out in staged releases covering core student/class records, attendance and tuition workflows, and operational reporting with structured UAT sign-off."
+        },
+        "vi": {
+          "overview": "CenterCare by IVS là nền tảng SaaS và ứng dụng Android giúp các trung tâm ngoại ngữ, đào tạo thay thế bảng tính rời rạc bằng hệ thống vận hành tập trung.",
+          "context": "Phát triển trong hệ sinh thái sản phẩm của IVS JSC nhằm phục vụ công tác quản trị hằng ngày tại các trung tâm giáo dục và đơn vị đào tạo.",
+          "problem": "Đội ngũ quản trị trung tâm thường xuyên gặp sai lệch đối soát, mất thời gian theo dõi thủ công và báo cáo chậm khi quản lý học viên, điểm danh, học phí và lịch giáo viên trên nhiều công cụ tách biệt.",
+          "objectives": [
+            "Hợp nhất dữ liệu học viên, giáo viên, lớp học và điểm danh trong một không gian phân quyền rõ ràng",
+            "Chuẩn hóa quy trình thu học phí, trạng thái thanh toán và báo cáo quản trị",
+            "Đảm bảo trải nghiệm đồng bộ giữa giao diện quản trị Web và ứng dụng Android"
+          ],
+          "solution": "Thiết kế quy trình nghiệp vụ phân quyền khép kín kết nối từ ghi danh, xếp lịch lớp, điểm danh, theo dõi học phí đến báo cáo điều hành.",
+          "architecture": "Kiến trúc đã triển khai gồm ứng dụng Web React/TypeScript đa mô-đun kết hợp ứng dụng Android công khai trên Google Play, đồng bộ dữ liệu thời gian thực trên nền tảng Firebase.",
+          "features": [
+            "Quản lý hồ sơ học viên và giáo viên tập trung",
+            "Xếp lịch lớp học và theo dõi điểm danh hằng ngày",
+            "Quản lý học phí, công nợ và trạng thái thanh toán",
+            "Báo cáo vận hành và bảng điều khiển phân quyền"
+          ],
+          "implementation": "Triển khai theo từng giai đoạn: chuẩn hóa hồ sơ cốt lõi, đưa vào luồng điểm danh – học phí, kiểm thử UAT cùng đội vận hành và phát hành ổn định trên Web & Android."
+        }
+      }
+    },
+    {
+      "id": "learningcare",
+      "name": "LearningCare by IVS",
+      "slug": "learningcare",
+      "existingUrl": "/projects/learningcare/",
+      "category": "education-digital-learning",
+      "subcategory": "Learning Management",
+      "tags": ["EdTech", "LMS", "Parent Portal", "Operations"],
+      "projectType": "Platform",
+      "cardArchetype": "featured",
+      "status": "Operational",
+      "visibility": "Featured",
+      "featuredOnHome": true,
+      "hasDetailPage": true,
+      "showInCvLiveApps": true,
+      "cvSubtitle": { "vi": "Nền tảng học tập & kết nối phụ huynh", "en": "Learning & parent portal" },
+      "platforms": ["Web"],
+      "myRole": ["Product Owner", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product Owner & Business Analysis — learner/parent journey design, portal requirements, data sync rules, and UAT validation.",
+        "vi": "Product Owner & Business Analysis — thiết kế hành trình học viên/phụ huynh, đặc tả cổng thông tin, quy tắc đồng bộ dữ liệu và kiểm thử UAT."
+      },
+      "teamContext": "IVS JSC Education Product Team",
+      "shortDescription": "Learning management and parent-student communication platform connecting attendance visibility, class progress, and learning journeys.",
+      "technologies": ["React", "TypeScript", "Firebase", "Cloud Storage"],
+      "liveUrl": "https://learningcare.web.app/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "https://github.com/ivsjsc/learningcare",
+      "coverImage": "/images/ventures/ivs-academy-cover.webp",
+      "icon": "/images/logo/logo-elearners.png",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": [
+        "Live Web App: https://learningcare.web.app/ (HTTP 200 verified)",
+        "Source repository: github.com/ivsjsc/learningcare",
+        "Operational status confirmed by project owner"
+      ],
+      "details": {
+        "en": {
+          "overview": "LearningCare by IVS is a learning management and student-care platform connecting classroom progress, attendance transparency, assignments, and parent-student communication.",
+          "context": "Designed alongside CenterCare inside the IVS education suite so operational updates flow smoothly to learners, parents, and academic coordinators.",
+          "problem": "Parents and learners lacked structured, timely visibility into attendance, classroom progress, and upcoming schedules without relying on manual messages from coordinators.",
+          "objectives": [
+            "Give parents and students clear visibility into attendance and learning progress",
+            "Reduce repetitive manual status updates for academic coordinators",
+            "Maintain role-scoped access aligned with center operations data"
+          ],
+          "solution": "Built a dedicated learner and parent portal synchronized with academic schedules, attendance records, and learning progress tracking.",
+          "architecture": "Implemented React/TypeScript web portal backed by Firebase authentication, real-time data synchronization, and cloud storage.",
+          "features": [
+            "Role-scoped views for students, parents, and academic coordinators",
+            "Attendance and schedule visibility",
+            "Structured learning progress and assignment tracking",
+            "Synchronized workflow with center operations"
+          ],
+          "implementation": "Delivered incrementally with academic coordinators validating real class schedules, parent-facing views, and daily usability."
+        },
+        "vi": {
+          "overview": "LearningCare by IVS là nền tảng quản lý học tập và chăm sóc học viên, kết nối minh bạch giữa tiến độ lớp học, điểm danh, bài tập và thông tin tới phụ huynh.",
+          "context": "Được thiết kế song hành cùng CenterCare trong bộ giải pháp giáo dục của IVS nhằm liên thông dữ liệu vận hành tới học viên, phụ huynh và điều phối học vụ.",
+          "problem": "Phụ huynh và học viên thiếu kênh theo dõi rõ ràng, kịp thời về tình hình chuyên cần, tiến độ học tập và lịch học mà không phải chờ cập nhật thủ công từ nhân sự học vụ.",
+          "objectives": [
+            "Minh bạch hóa lịch học, chuyên cần và tiến độ học tập cho phụ huynh & học viên",
+            "Giảm tải việc nhắn tin cập nhật thủ công lặp lại cho đội ngũ điều phối",
+            "Đảm bảo phân quyền dữ liệu chặt chẽ theo từng vai trò"
+          ],
+          "solution": "Xây dựng cổng thông tin học tập phân quyền, đồng bộ trực tiếp lịch lớp, dữ liệu điểm danh và kết quả học tập.",
+          "architecture": "Kiến trúc đã triển khai sử dụng Web App React/TypeScript kết nối Firebase Authentication, cơ sở dữ liệu thời gian thực và lưu trữ đám mây.",
+          "features": [
+            "Giao diện phân quyền cho học viên, phụ huynh và điều phối học vụ",
+            "Theo dõi lịch học và tình trạng chuyên cần trực quan",
+            "Ghi nhận tiến độ học tập và bài tập theo lộ trình",
+            "Đồng bộ nghiệp vụ với hệ thống vận hành trung tâm"
+          ],
+          "implementation": "Triển khai từng bước cùng đội ngũ học vụ kiểm thử thực tế luồng lịch học, hiển thị phụ huynh và vận hành hằng ngày."
+        }
+      }
+    },
+    {
+      "id": "wms-by-ivs",
+      "name": "WMS by IVS",
+      "slug": "wms-by-ivs",
+      "existingUrl": "/projects/wms-by-ivs/",
+      "category": "business-enterprise-systems",
+      "subcategory": "WMS & Inventory",
+      "tags": ["WMS", "Inventory", "Android", "Operations", "SaaS"],
+      "projectType": "Product",
+      "cardArchetype": "featured",
+      "status": "Operational",
+      "visibility": "Featured",
+      "featuredOnHome": true,
+      "hasDetailPage": true,
+      "showInCvLiveApps": true,
+      "cvSubtitle": { "vi": "Quản lý kho & tồn kho thông minh", "en": "Smart warehouse & stock ledger" },
+      "platforms": ["Web", "Android"],
+      "myRole": ["Product Owner", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product Owner & Business Analysis — warehouse workflow analysis, SKU ledger modeling, operational dashboard requirements, and UAT.",
+        "vi": "Product Owner & Business Analysis — phân tích nghiệp vụ kho vận, mô hình hóa sổ tồn kho SKU, đặc tả dashboard vận hành và kiểm thử UAT."
+      },
+      "teamContext": "IVS JSC Product Team",
+      "shortDescription": "Real-time warehouse and stock ledger system supporting multi-channel inventory, consignment, and accounts receivable reconciliation.",
+      "technologies": ["React", "TypeScript", "Firebase", "Android"],
+      "liveUrl": "https://wms-byivs.web.app/dashboard",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=vn.ivsjsc.wms",
+      "packageId": "vn.ivsjsc.wms",
+      "caseStudyUrl": "",
+      "githubUrl": "https://github.com/ivsjsc/wms-byivs",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "2026-11-28",
+      "verificationStatus": "Verified",
+      "evidence": [
+        "Live Web App: https://wms-byivs.web.app/dashboard (HTTP 200 verified)",
+        "Google Play Release: vn.ivsjsc.wms under INTEGRATE VISION SYNERGY TRADING SERVICES JSC (Updated Nov 28, 2026)",
+        "Operational status confirmed by project owner"
+      ],
+      "details": {
+        "en": {
+          "overview": "WMS by IVS is an operational warehouse management and real-time stock ledger system built for Web and Android to standardize inventory movements, multi-channel sales, consignment, and receivables.",
+          "context": "Built within IVS JSC to address real stock-control and multi-channel reconciliation challenges for growing Vietnamese SMEs.",
+          "problem": "Manual stock logs and disconnected spreadsheets created inventory discrepancies across inbound/outbound transactions, consignment items, and customer receivable balances.",
+          "objectives": [
+            "Maintain an auditable, real-time SKU transaction ledger across inbound, outbound, and transfers",
+            "Connect warehouse movements with multi-channel sales, consignment, and receivables",
+            "Support fast warehouse floor operations on both Web dashboards and Android devices"
+          ],
+          "solution": "Designed a unified stock-ledger architecture linking SKU indexing, receipt/dispatch logging, consignment reconciliation, and receivable tracking.",
+          "architecture": "Implemented React/TypeScript web application paired with a published Android release on Google Play and Firebase real-time data store.",
+          "features": [
+            "Real-time inventory and SKU movement ledger",
+            "Inbound, outbound, and internal stock transfer logs",
+            "Multi-channel sales and consignment reconciliation",
+            "Accounts receivable tracking and operational dashboards"
+          ],
+          "implementation": "Iteratively refined around warehouse staff workflows to reduce manual entry friction and support continuous updates on Google Play."
+        },
+        "vi": {
+          "overview": "WMS by IVS là hệ thống quản lý kho vận và sổ tồn kho thời gian thực trên Web và Android, hỗ trợ quản lý tồn kho đa kênh, hàng ký gửi và đối soát công nợ.",
+          "context": "Được xây dựng trong hệ sinh thái IVS JSC để giải quyết bài toán kiểm soát hàng hóa và đối soát thực tế cho doanh nghiệp vừa và nhỏ.",
+          "problem": "Ghi chép tồn kho thủ công trên bảng tính rời rạc gây sai lệch số liệu giữa nhập – xuất kho, hàng ký gửi và công nợ phải thu từ nhiều kênh bán.",
+          "objectives": [
+            "Thiết lập sổ cái giao dịch SKU thời gian thực có khả năng truy vết kiểm toán",
+            "Liên kết biến động kho với bán hàng đa kênh, ký gửi và công nợ",
+            "Tối ưu thao tác nhanh cho nhân sự kho trên cả máy tính và thiết bị Android"
+          ],
+          "solution": "Xây dựng kiến trúc sổ kho thống nhất kết nối danh mục SKU, phiếu nhập/xuất, điều chuyển, ký gửi và theo dõi công nợ khách hàng.",
+          "architecture": "Kiến trúc đã triển khai gồm ứng dụng Web React/TypeScript kết hợp ứng dụng Android phát hành trên Google Play và cơ sở dữ liệu thời gian thực Firebase.",
+          "features": [
+            "Sổ tồn kho và biến động SKU theo thời gian thực",
+            "Nhật ký nhập kho, xuất kho và điều chuyển nội bộ",
+            "Đối soát bán hàng đa kênh và hàng ký gửi",
+            "Theo dõi công nợ phải thu và bảng điều khiển vận hành"
+          ],
+          "implementation": "Cải tiến liên tục dựa trên quy trình thao tác thực tế tại kho nhằm giảm lỗi nhập liệu và duy trì phát hành cập nhật định kỳ trên Google Play."
+        }
+      }
+    },
+    {
+      "id": "ivs-academy",
+      "name": "IVS Academy",
+      "slug": "ivs-academy",
+      "existingUrl": "/projects/ivs-academy/",
+      "category": "education-digital-learning",
+      "subcategory": "Education Platforms",
+      "tags": ["Education", "K-12", "Partnerships", "STEM", "Operations"],
+      "projectType": "Platform",
+      "cardArchetype": "featured",
+      "status": "Operational",
+      "visibility": "Featured",
+      "featuredOnHome": true,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Founder / Initiator", "Business & Product Strategy", "Operations"],
+      "roleSummary": {
+        "en": "Co-Founder, Ecosystem Strategy & Operations Lead — structuring K-12 school partnerships, academic programs, teacher operations, and digital portal direction.",
+        "vi": "Đồng sáng lập, Chiến lược Hệ sinh thái & Vận hành — cấu trúc hợp tác trường học K-12, chương trình đào tạo, điều phối giáo viên quốc tế và định hướng nền tảng số."
+      },
+      "teamContext": "IVS JSC Education Unit",
+      "shortDescription": "Education ecosystem connecting K-12 school partnerships, English and STEM programs, curriculum development, and international teacher operations.",
+      "technologies": ["Web Platform", "Education Operations", "Curriculum Systems"],
+      "liveUrl": "https://ivsacademy.edu.vn/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "/en/updates/ivs-academy-ecosystem/",
+      "githubUrl": "",
+      "coverImage": "/images/ventures/ivs-academy-cover.webp",
+      "icon": "/images/logo/logo-ivs.png",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": [
+        "Live Website: https://ivsacademy.edu.vn/ (HTTP 200 verified)",
+        "Operational education activities confirmed by project owner"
+      ],
+      "details": {
+        "en": {
+          "overview": "IVS Academy is the education unit and operational ecosystem of IVS JSC, uniting school partnerships, English and STEM/IT training programs, and international teacher operations.",
+          "context": "Operated under IVS JSC in Dong Nai and Ho Chi Minh City to bridge schools, qualified educators, structured curricula, and supporting EdTech platforms.",
+          "problem": "Partner schools and centers needed structured academic programs, vetted international teachers, and reliable operational coordination under a single accountable partner.",
+          "objectives": [
+            "Structure clear academic offerings from preschool and K-12 to practical IT and STEM training",
+            "Standardize international teacher onboarding and school-partnership delivery",
+            "Connect offline academic operations with digital tools (CenterCare, LearningCare, Teacher Hub)"
+          ],
+          "solution": "Architected an integrated education service and web ecosystem aligning school partnerships, curriculum R&D, teacher management, and student programs.",
+          "architecture": "Implemented web portal (ivsacademy.edu.vn) connected to specialized sub-portals (IVS Global Teacher Hub, IVS LifeMinds) and internal academic workflows.",
+          "features": [
+            "English Education & K-12 School Partnerships",
+            "Preschool, Primary & Secondary academic programs",
+            "International Teacher Recruitment & Operations",
+            "Curriculum R&D, IT, Programming, Robotics & STEM programs"
+          ],
+          "implementation": "Actively operated across school cooperation programs with ongoing alignment between academic delivery and IVS digital platforms."
+        },
+        "vi": {
+          "overview": "IVS Academy là khối giáo dục và hệ sinh thái vận hành trực thuộc IVS JSC, kết nối hợp tác trường học K-12, chương trình tiếng Anh, STEM/IT và điều phối giáo viên quốc tế.",
+          "context": "Vận hành thực tế dưới đơn vị chủ quản IVS JSC nhằm kết nối nhà trường, đội ngũ giáo viên, chương trình học chuẩn hóa và các nền tảng EdTech hỗ trợ.",
+          "problem": "Các trường học và trung tâm đối tác cần một đầu mối đủ năng lực cung cấp đồng bộ chương trình đào tạo, giáo viên quốc tế chất lượng và quy trình vận hành ổn định.",
+          "objectives": [
+            "Cấu trúc hóa danh mục chương trình từ Mầm non, Phổ thông đến đào tạo IT và STEM thực chiến",
+            "Chuẩn hóa quy trình tuyển dụng, hỗ trợ và điều phối giáo viên quốc tế",
+            "Gắn kết vận hành học vụ thực tế với các sản phẩm số (CenterCare, LearningCare, Teacher Hub)"
+          ],
+          "solution": "Xây dựng hệ sinh thái giáo dục hợp nhất bao gồm cổng thông tin chương trình, mạng lưới đối tác trường học và quy trình điều phối đào tạo.",
+          "architecture": "Cổng thông tin web ivsacademy.edu.vn kết nối các chuyên trang nghiệp vụ (IVS Global Teacher Hub, IVS LifeMinds) và quy trình học vụ nội bộ.",
+          "features": [
+            "Liên kết đào tạo Tiếng Anh & hợp tác trường học K-12",
+            "Chương trình Mầm non, Tiểu học, THCS & THPT",
+            "Tuyển dụng và quản lý vận hành giáo viên nước ngoài",
+            "Nghiên cứu phát triển giáo trình, đào tạo IT, Lập trình, Robotics & STEM"
+          ],
+          "implementation": "Đang vận hành thực tế cùng các đơn vị trường học đối tác, kết hợp giữa dịch vụ giáo dục và công nghệ quản trị."
+        }
+      }
+    },
+    {
+      "id": "nocnom",
+      "name": "nOcnOm",
+      "slug": "nocnom",
+      "existingUrl": "/projects/nocnom/",
+      "category": "digital-platforms-applications",
+      "subcategory": "Consumer Applications",
+      "tags": ["Android", "Lifestyle", "Nutrition", "Mobile App"],
+      "projectType": "Application",
+      "cardArchetype": "android",
+      "status": "Operational",
+      "visibility": "Featured",
+      "featuredOnHome": true,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Android"],
+      "myRole": ["Product Owner", "Business & Product Strategy"],
+      "roleSummary": {
+        "en": "Product Owner & UX Direction — meal planning workflows, nutrition tracking model, and public Android release coordination.",
+        "vi": "Product Owner & Định hướng UX — thiết kế luồng lập kế hoạch bữa ăn, mô hình theo dõi dinh dưỡng và điều phối phát hành Android công khai."
+      },
+      "teamContext": "IVS JSC Mobile Product Team",
+      "shortDescription": "Meal planning, food inventory, and calorie & macronutrient tracking Android application published on Google Play.",
+      "technologies": ["Android", "Mobile UI", "Nutrition Tracking"],
+      "liveUrl": "",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=vn.ivsjsc.nocnom",
+      "packageId": "vn.ivsjsc.nocnom",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "2026-10-17",
+      "verificationStatus": "Verified",
+      "evidence": [
+        "Google Play Release: vn.ivsjsc.nocnom under INTEGRATE VISION SYNERGY TRADING SERVICES JSC (Updated Oct 17, 2026)",
+        "Operational status confirmed by project owner"
+      ],
+      "details": {
+        "en": {
+          "overview": "nOcnOm is a consumer Android application combining daily meal planning, pantry/food inventory tracking, and calorie & macronutrient monitoring.",
+          "context": "Published under INTEGRATE VISION SYNERGY TRADING SERVICES JSC on Google Play as a practical everyday lifestyle and nutrition product.",
+          "problem": "Users trying to maintain consistent nutrition habits often juggle separate notes for meal plans, pantry items, and calorie/macro calculations.",
+          "objectives": [
+            "Combine meal planning and food inventory into one lightweight mobile flow",
+            "Make daily calorie, protein, carbohydrate, and fat tracking clear and frictionless"
+          ],
+          "solution": "Designed a clean mobile workflow unifying weekly meal schedules, pantry inventory awareness, and personal nutrition goal tracking.",
+          "architecture": "Implemented native/cross-platform Android mobile release distributed publicly via Google Play.",
+          "features": [
+            "Daily and weekly meal planning",
+            "Food and pantry inventory management",
+            "Calorie, protein, carbohydrate, and fat tracking",
+            "Personal nutrition goal monitoring"
+          ],
+          "implementation": "Released and maintained publicly on Google Play under package vn.ivsjsc.nocnom."
+        },
+        "vi": {
+          "overview": "nOcnOm là ứng dụng di động Android kết hợp lập kế hoạch bữa ăn hằng ngày, quản lý nguyên liệu thực phẩm và theo dõi calo cùng các nhóm chất dinh dưỡng.",
+          "context": "Phát hành công khai trên Google Play dưới tổ chức INTEGRATE VISION SYNERGY TRADING SERVICES JSC như một sản phẩm tiêu dùng thực tế.",
+          "problem": "Người dùng muốn duy trì chế độ dinh dưỡng khoa học thường phải dùng rời rạc nhiều công cụ để lên thực đơn, kiểm tra nguyên liệu và tính calo/macro.",
+          "objectives": [
+            "Gộp lập kế hoạch bữa ăn và theo dõi thực phẩm vào một luồng di động gọn nhẹ",
+            "Hiển thị trực quan chỉ số calo, đạm, tinh bột và chất béo theo mục tiêu cá nhân"
+          ],
+          "solution": "Thiết kế trải nghiệm di động tinh gọn kết nối lịch ăn theo tuần, quản lý nguyên liệu sẵn có và theo dõi mục tiêu dinh dưỡng mỗi ngày.",
+          "architecture": "Ứng dụng Android hoàn chỉnh phát hành công khai trên Google Play.",
+          "features": [
+            "Lập kế hoạch bữa ăn theo ngày và tuần",
+            "Quản lý tồn kho thực phẩm cá nhân",
+            "Theo dõi Calo, Protein, Carbohydrate và Chất béo",
+            "Theo dõi mục tiêu dinh dưỡng cá nhân"
+          ],
+          "implementation": "Đang vận hành và phát hành công khai trên Google Play với mã gói vn.ivsjsc.nocnom."
+        }
+      }
+    },
+    {
+      "id": "qrverified",
+      "name": "QRVerified by IVS",
+      "slug": "qrverified",
+      "existingUrl": "/projects/qrverified/",
+      "category": "digital-platforms-applications",
+      "subcategory": "Trust & Verification",
+      "tags": ["Trust Tech", "QR Verification", "Audit Trail", "Security"],
+      "projectType": "Product",
+      "cardArchetype": "featured",
+      "status": "Publicly Available",
+      "visibility": "Featured",
+      "featuredOnHome": true,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Product / System Architecture", "Business Analysis"],
+      "roleSummary": {
+        "en": "Solution & Process Architect — QR lifecycle governance, anti-counterfeit state logic, audit-trail requirements, and public verification UX.",
+        "vi": "Kiến trúc Giải pháp & Quy trình — thiết kế vòng đời mã QR, logic trạng thái chống giả mạo, yêu cầu lưu vết kiểm toán và trải nghiệm quét xác thực công khai."
+      },
+      "teamContext": "IVS JSC Technology Team",
+      "shortDescription": "Digital product verification system (IVS QR Guard) managing QR lifecycles, batch activation states, scan history, and public lookup.",
+      "technologies": ["TypeScript", "QR Infrastructure", "Audit Trail", "Firebase"],
+      "liveUrl": "https://qr.acfmart.vn/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "https://github.com/ivsjsc/ivs-trust-platform",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": [
+        "Live Verification Portal: https://qr.acfmart.vn/ (HTTP 200 verified — Hệ Thống IVS QR Guard)",
+        "Connected to IVS Trust Platform architecture"
+      ],
+      "details": {
+        "en": {
+          "overview": "QRVerified by IVS (deployed publicly as IVS QR Guard) is a digital product authenticity and verification system managing QR code lifecycles, activation states, scan history, and mobile-first public lookup.",
+          "context": "Built as the product verification layer integrated with ACFMart and backed by the IVS Trust Platform.",
+          "problem": "Static QR codes can be duplicated without traceability, making it difficult for brands and buyers to detect unauthorized reuse or counterfeit batches.",
+          "objectives": [
+            "Separate issuer batch activation controls from public scan verification",
+            "Record auditable scan event history to surface abnormal reuse patterns",
+            "Provide a fast, mobile-first public verification experience without app installation"
+          ],
+          "solution": "Designed a lifecycle-controlled verification model tracking batch issuance, activation state transitions, and public scan logs.",
+          "architecture": "Implemented TypeScript/Firebase verification web application backed by decoupled issuer-governance and public lookup endpoints.",
+          "features": [
+            "QR code lifecycle and batch activation management",
+            "Mobile-first public authenticity lookup page",
+            "Scan event history and audit trail logging"
+          ],
+          "implementation": "Deployed publicly at qr.acfmart.vn as part of the IVS Trust Platform ecosystem."
+        },
+        "vi": {
+          "overview": "QRVerified by IVS (triển khai công khai với tên Hệ Thống IVS QR Guard) là hệ thống xác thực nguồn gốc sản phẩm quản lý vòng đời mã QR, trạng thái kích hoạt, lịch sử quét và tra cứu công khai trên di động.",
+          "context": "Xây dựng như lớp xác thực sản phẩm kết nối với sàn ACFMart và nền tảng IVS Trust Platform.",
+          "problem": "Mã QR tĩnh dễ bị sao chép mà không để lại dấu vết, khiến doanh nghiệp và người mua khó phát hiện tình trạng tái sử dụng trái phép hoặc hàng giả.",
+          "objectives": [
+            "Tách biệt quyền kích hoạt lô mã của đơn vị phát hành với trang tra cứu công khai",
+            "Ghi nhận nhật ký quét có khả năng kiểm toán để phát hiện bất thường",
+            "Tối ưu trải nghiệm quét xác thực nhanh trên trình duyệt di động không cần cài app"
+          ],
+          "solution": "Thiết kế mô hình xác thực theo vòng đời mã, kiểm soát trạng thái phát hành/kích hoạt và lưu vết lịch sử quét.",
+          "architecture": "Ứng dụng web TypeScript/Firebase tách lớp giữa quản trị phát hành và điểm tra cứu công khai.",
+          "features": [
+            "Quản lý vòng đời mã QR và kích hoạt theo lô",
+            "Trang tra cứu xác thực tối ưu cho thiết bị di động",
+            "Nhật ký lịch sử quét và dấu vết kiểm toán"
+          ],
+          "implementation": "Đã triển khai công khai tại qr.acfmart.vn trong hệ sinh thái IVS Trust Platform."
+        }
+      }
+    },
+    {
+      "id": "bledger",
+      "name": "BLedger",
+      "slug": "bledger",
+      "existingUrl": "/projects/bledger/",
+      "category": "business-enterprise-systems",
+      "subcategory": "Finance & Accounting Systems",
+      "tags": ["Finance", "Cash Flow", "SME", "SaaS"],
+      "projectType": "Product",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Featured",
+      "featuredOnHome": false,
+      "hasDetailPage": true,
+      "showInCvLiveApps": true,
+      "cvSubtitle": { "vi": "Sổ kinh doanh & dòng tiền", "en": "Business ledger & cash flow" },
+      "platforms": ["Web"],
+      "myRole": ["Product Owner", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product & Workflow Design — daily financial recording model, cash-flow views, and SME bookkeeping workflows.",
+        "vi": "Thiết kế Sản phẩm & Quy trình — mô hình ghi chép thu chi hằng ngày, theo dõi dòng tiền và nghiệp vụ sổ sách cho hộ kinh doanh."
+      },
+      "teamContext": "IVS JSC Product Team",
+      "shortDescription": "Business ledger application for Vietnamese household businesses and SMEs to track revenue, purchases, cash flow, and payables/receivables.",
+      "technologies": ["Web App", "Cloud Database"],
+      "liveUrl": "https://bled.ivstech.store/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Web App: https://bled.ivstech.store/ (HTTP 200 verified — BLedger Sổ Kinh Doanh)"],
+      "details": {
+        "en": {
+          "overview": "BLedger (Sổ Kinh Doanh) streamlines daily financial recording for small and household businesses without the complexity of full enterprise ERP suites.",
+          "problem": "Small business owners struggle to maintain clean daily visibility into sales, purchases, expenses, and customer/supplier debt balances.",
+          "solution": "Structured a lightweight web ledger centered on rapid daily entry, cash-flow summaries, and debt tracking.",
+          "features": [
+            "Revenue and purchase transaction recording",
+            "Real-time cash flow visibility",
+            "Payables and receivables balance tracking"
+          ]
+        },
+        "vi": {
+          "overview": "BLedger (Sổ Kinh Doanh) đơn giản hóa việc ghi chép tài chính hằng ngày cho hộ kinh doanh và doanh nghiệp nhỏ mà không cần hệ thống ERP phức tạp.",
+          "problem": "Chủ hộ kinh doanh gặp khó khăn khi theo dõi tức thời doanh thu, nhập hàng, chi phí và công nợ khách hàng/nhà cung cấp.",
+          "solution": "Thiết kế sổ kinh doanh trực tuyến gọn nhẹ, tối ưu thao tác ghi chép nhanh, tổng hợp dòng tiền và quản lý công nợ.",
+          "features": [
+            "Ghi nhận giao dịch doanh thu và mua hàng hằng ngày",
+            "Theo dõi trực quan dòng tiền thu – chi",
+            "Quản lý công nợ phải thu và phải trả"
+          ]
+        }
+      }
+    },
+    {
+      "id": "booking-ops",
+      "name": "Booking Ops",
+      "slug": "booking-ops",
+      "existingUrl": "/projects/booking-ops/",
+      "category": "business-enterprise-systems",
+      "subcategory": "Business Operations",
+      "tags": ["Hospitality", "F&B", "Booking", "POS Workflow"],
+      "projectType": "Product",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Featured",
+      "featuredOnHome": false,
+      "hasDetailPage": true,
+      "showInCvLiveApps": true,
+      "cvSubtitle": { "vi": "Điều hành booking nhà hàng", "en": "Restaurant booking operations" },
+      "platforms": ["Web"],
+      "myRole": ["Business Analysis", "Product / System Architecture"],
+      "roleSummary": {
+        "en": "Business & Workflow Analyst — translating real restaurant group-booking and F&B floor operations into unified web workflows.",
+        "vi": "Phân tích Nghiệp vụ & Quy trình — chuyển hóa quy trình điều hành đặt bàn khách đoàn nhà hàng thành hệ thống web thống nhất."
+      },
+      "teamContext": "IVS JSC Product Team",
+      "shortDescription": "Restaurant and hospitality operations system for group reservations, table coordination, order routing, kitchen flow, and cashier checkout.",
+      "technologies": ["Web App", "Firebase", "POS Workflow"],
+      "liveUrl": "https://booking-ops.web.app/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Web App: https://booking-ops.web.app/ (HTTP 200 verified)"],
+      "details": {
+        "en": {
+          "overview": "Booking Ops connects front-of-house group reservations with kitchen coordination and cashier billing in a single hospitality operations interface.",
+          "problem": "High-volume restaurants handling tour groups often face miscommunication between sales booking logs, floor seating, kitchen prep, and cashier checkout.",
+          "solution": "Modeled end-to-end reservation-to-settlement workflows based on hands-on hospitality operations experience.",
+          "features": [
+            "Group and table reservation management",
+            "Order entry and kitchen coordination routing",
+            "Cashier billing and payment status tracking"
+          ]
+        },
+        "vi": {
+          "overview": "Booking Ops kết nối quy trình đặt bàn khách đoàn ở khu vực lễ tân/kinh doanh với điều phối bếp và thu ngân trên một giao diện vận hành duy nhất.",
+          "problem": "Các nhà hàng phục vụ khách đoàn lưu lượng lớn thường gặp độ trễ thông tin giữa bộ phận nhận booking, sắp xếp sảnh, chuẩn bị bếp và thanh toán.",
+          "solution": "Mô hình hóa quy trình khép kín từ tiếp nhận đặt chỗ đến thanh toán dựa trên kinh nghiệm vận hành nhà hàng thực tế.",
+          "features": [
+            "Quản lý lịch đặt bàn và khách đoàn",
+            "Nhập thực đơn và điều phối thông tin xuống bếp",
+            "Tính tiền thu ngân và theo dõi trạng thái thanh toán"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aivy-ai",
+      "name": "Aivy AI",
+      "slug": "aivy-ai",
+      "existingUrl": "/projects/aivy-ai/",
+      "category": "ai-intelligent-systems",
+      "subcategory": "AI Applications",
+      "tags": ["AI", "LLM", "Knowledge Workspace", "Automation"],
+      "projectType": "Product",
+      "cardArchetype": "standard",
+      "status": "In Development",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business & Product Strategy", "Product / System Architecture"],
+      "roleSummary": {
+        "en": "Product Strategist & Workflow Architect — LLM use-case mapping, structured prompt workflows, and operational knowledge architecture.",
+        "vi": "Chiến lược Sản phẩm & Kiến trúc Quy trình — xác định bài toán ứng dụng LLM, thiết kế luồng prompt có cấu trúc và không gian tri thức vận hành."
+      },
+      "teamContext": "IVS JSC Internal & Ecosystem R&D",
+      "shortDescription": "Applied AI workspace and assistant initiative supporting operational documentation, structured prompting, and repeatable workflows.",
+      "technologies": ["LLM APIs", "TypeScript", "React", "Serverless"],
+      "liveUrl": "/ivs-aitool.html",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "https://github.com/ivsjsc/aivy-architect",
+      "coverImage": "/images/coding.webp",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": [
+        "Working AI Workspace page: /ivs-aitool.html (HTTP 200 verified)",
+        "Architecture repository: github.com/ivsjsc/aivy-architect"
+      ],
+      "details": {
+        "en": {
+          "overview": "Aivy AI is an applied AI workspace initiative exploring structured LLM-assisted documentation, knowledge retrieval, and repeatable operational workflows.",
+          "problem": "Teams spent repetitive effort drafting operational documents, summarizing scattered notes, and answering routine internal inquiries.",
+          "solution": "Designed modular prompt and workflow utilities tailored to real education and business operations rather than generic chat interfaces.",
+          "features": [
+            "Structured operational prompt workflows",
+            "Knowledge workspace experiments",
+            "Internal documentation and productivity utilities"
+          ]
+        },
+        "vi": {
+          "overview": "Aivy AI là sáng kiến không gian làm việc AI ứng dụng, tập trung vào hỗ trợ soạn thảo tài liệu vận hành, tổ chức tri thức và tự động hóa quy trình lặp lại.",
+          "problem": "Các đội ngũ tốn nhiều thời gian lặp lại cho việc soạn tài liệu nghiệp vụ, tổng hợp ghi chú rời rạc và tra cứu thông tin nội bộ.",
+          "solution": "Thiết kế các mô-đun prompt và luồng công việc chuyên biệt bám sát nghiệp vụ giáo dục và doanh nghiệp thay vì khung chat chung chung.",
+          "features": [
+            "Luồng prompt nghiệp vụ có cấu trúc",
+            "Thử nghiệm không gian tri thức vận hành",
+            "Bộ công cụ nâng cao hiệu suất nội bộ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aivy-smarthome",
+      "name": "Aivy SmartHome",
+      "slug": "aivy-smarthome",
+      "existingUrl": "/projects/aivy-smarthome/",
+      "category": "ai-intelligent-systems",
+      "subcategory": "Smart Systems",
+      "tags": ["IoT", "Smart Home", "Automation"],
+      "projectType": "Platform",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Web", "IoT"],
+      "myRole": ["Business & Product Strategy", "Technical Direction"],
+      "roleSummary": {
+        "en": "Solution & Product Direction — structuring residential IoT automation packages and deployment scenarios within IVS TECH.",
+        "vi": "Định hướng Giải pháp & Sản phẩm — cấu trúc hóa gói giải pháp nhà thông minh IoT và kịch bản triển khai tại IVS TECH."
+      },
+      "teamContext": "IVS TECH Solution Unit",
+      "shortDescription": "Smart home, IoT device integration, and residential automation solution structured under IVS TECH.",
+      "technologies": ["IoT", "Smart Home", "Automation"],
+      "liveUrl": "https://ivstech.store/giai-phap/ivs-smarthome",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "/images/ventures/ivs-tech-cover.webp",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Solution showcase page: https://ivstech.store/giai-phap/ivs-smarthome (HTTP 200 verified)"],
+      "details": {
+        "en": {
+          "overview": "Aivy SmartHome structures practical IoT device coordination, security, lighting, and daily automation routines for residential environments.",
+          "solution": "Integrates smart locks, cameras, sensors, lighting, and automated residential scenes into deployable solution packages.",
+          "features": [
+            "Connected IoT device coordination (locks, cameras, sensors, lighting)",
+            "Automated residential scenes and daily schedules",
+            "Structured deployment architecture for residential clients"
+          ]
+        },
+        "vi": {
+          "overview": "Aivy SmartHome cung cấp giải pháp tích hợp thiết bị IoT, an ninh, chiếu sáng và tự động hóa kịch bản sinh hoạt cho không gian nhà ở.",
+          "solution": "Kết nối khóa cửa thông minh, camera, cảm biến và hệ thống chiếu sáng vào các gói triển khai chuẩn hóa.",
+          "features": [
+            "Tích hợp thiết bị IoT (khóa cửa, camera, cảm biến, chiếu sáng)",
+            "Tự động hóa ngữ cảnh và lịch trình sinh hoạt",
+            "Kiến trúc giải pháp triển khai thực tế cho hộ gia đình"
+          ]
+        }
+      }
+    },
+    {
+      "id": "acfmart",
+      "name": "ACFMart",
+      "slug": "acfmart",
+      "existingUrl": "/projects/acfmart/",
+      "category": "digital-platforms-applications",
+      "subcategory": "Digital Platforms",
+      "tags": ["E-Commerce", "Anti-Counterfeit", "Order Management"],
+      "projectType": "Platform",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Project Lead", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product Lead & Business Analysis — product catalog architecture, checkout/order workflows, and QR verification integration.",
+        "vi": "Product Lead & Business Analysis — kiến trúc danh mục sản phẩm, luồng đặt hàng và tích hợp xác thực QR chống hàng giả."
+      },
+      "teamContext": "ACFMart / IVS JSC Delivery Team",
+      "shortDescription": "Anti-counterfeit e-commerce platform and partner hub integrating structured product catalogs, order workflows, and QR verification.",
+      "technologies": ["E-Commerce", "Web Platform", "Order Management"],
+      "liveUrl": "https://acfmart.vn/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live E-Commerce Platform: https://acfmart.vn/ (HTTP 200 verified)"],
+      "details": {
+        "en": {
+          "overview": "ACFMart combines an online storefront focused on authentic goods with structured catalog, order, and partner management workflows.",
+          "features": [
+            "Structured product catalog and category browsing",
+            "Order and checkout workflows",
+            "Integration with QR authenticity verification (qr.acfmart.vn)"
+          ]
+        },
+        "vi": {
+          "overview": "ACFMart là nền tảng thương mại điện tử định hướng sản phẩm chính hãng, kết hợp quản lý danh mục, quy trình đơn hàng và xác thực QR.",
+          "features": [
+            "Cấu trúc danh mục sản phẩm và tìm kiếm theo nhóm hàng",
+            "Quy trình giỏ hàng, đặt hàng và xử lý đơn",
+            "Tích hợp lớp xác thực nguồn gốc QR (qr.acfmart.vn)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ivs-trust-platform",
+      "name": "IVS Trust Platform",
+      "slug": "ivs-trust-platform",
+      "existingUrl": "/projects/ivs-trust-platform/",
+      "category": "digital-platforms-applications",
+      "subcategory": "Trust & Verification",
+      "tags": ["Backend", "Verification API", "KYC/KYB", "Audit Trail"],
+      "projectType": "Platform",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Web", "Backend"],
+      "myRole": ["Product / System Architecture"],
+      "roleSummary": {
+        "en": "Solution & Process Architect — verification governance, audit-trail modeling, and trust workflow architecture.",
+        "vi": "Kiến trúc Giải pháp & Quy trình — thiết kế quy tắc quản trị xác minh, mô hình lưu vết kiểm toán và luồng KYC/KYB."
+      },
+      "teamContext": "IVS JSC Technology Team",
+      "shortDescription": "Backend verification, seller KYC/KYB, audit logging, and data integrity infrastructure powering IVS trust applications.",
+      "technologies": ["Backend Architecture", "Audit Trail", "Verification API"],
+      "liveUrl": "https://ivstech.store/du-an/ivs-trust-platform-backend-trust-infrastructure",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "https://github.com/ivsjsc/ivs-trust-platform",
+      "coverImage": "/images/ventures/ivs-tech-cover.webp",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Project documentation: https://ivstech.store/du-an/ivs-trust-platform-backend-trust-infrastructure (HTTP 200 verified)"],
+      "details": {
+        "en": {
+          "overview": "IVS Trust Platform provides the backend verification, seller KYC/KYB, moderation, and audit-trail foundation across IVS trust applications.",
+          "architecture": "Decoupled verification architecture separating issuer governance and audit logging from public lookup endpoints."
+        },
+        "vi": {
+          "overview": "IVS Trust Platform là lớp hạ tầng backend phục vụ xác minh QR, KYC/KYB nhà bán hàng, kiểm duyệt và lưu vết kiểm toán cho các ứng dụng tin cậy.",
+          "architecture": "Kiến trúc xác minh tách lớp giữa quản trị phát hành, nhật ký kiểm toán và các điểm tra cứu công khai."
+        }
+      }
+    },
+    {
+      "id": "dongnaicity",
+      "name": "DongNaiCity",
+      "slug": "dongnaicity",
+      "existingUrl": "/projects/dongnaicity/",
+      "category": "digital-platforms-applications",
+      "subcategory": "Digital Platforms",
+      "tags": ["Regional Portal", "Real Estate", "Directory"],
+      "projectType": "Platform",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": true,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Product / System Architecture", "Operations"],
+      "roleSummary": {
+        "en": "Platform Architecture & Operations — directory taxonomy, real estate listing structure, and local portal operations.",
+        "vi": "Kiến trúc Nền tảng & Vận hành — cấu trúc danh mục địa phương, luồng tin đăng bất động sản và vận hành cổng thông tin."
+      },
+      "teamContext": "Regional Portal Initiative",
+      "shortDescription": "Regional real estate and local information portal connecting property buyers, sellers, and residents in Dong Nai province.",
+      "technologies": ["Web Portal", "Directory Architecture"],
+      "liveUrl": "https://dongnaicity.com.vn/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Portal: https://dongnaicity.com.vn/ (HTTP 200 verified)"],
+      "details": {
+        "en": {
+          "overview": "DongNaiCity organizes local real estate listings, regional information, and direct buyer-seller connections for Dong Nai province.",
+          "features": [
+            "Real estate buy/rent listings and structured search",
+            "Regional directory architecture",
+            "Direct local buyer and seller connection flow"
+          ]
+        },
+        "vi": {
+          "overview": "DongNaiCity tổ chức danh mục mua bán, cho thuê bất động sản và thông tin địa phương kết nối trực tiếp người mua – người bán tại Đồng Nai.",
+          "features": [
+            "Tin đăng mua bán, cho thuê bất động sản và tìm kiếm theo khu vực",
+            "Cấu trúc danh mục thông tin địa phương",
+            "Luồng kết nối trực tiếp giữa người mua và người bán"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ivs-global-teacher-hub",
+      "name": "IVS Global Teacher Hub",
+      "slug": "ivs-global-teacher-hub",
+      "existingUrl": "/projects/#ivs-global-teacher-hub",
+      "category": "education-digital-learning",
+      "subcategory": "Education Operations",
+      "tags": ["Education", "International Teachers", "Portal"],
+      "projectType": "Platform",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Operations", "Product / System Architecture"],
+      "roleSummary": {
+        "en": "Operations & Content Architecture",
+        "vi": "Vận hành & Kiến trúc Nội dung"
+      },
+      "teamContext": "IVS Academy",
+      "shortDescription": "Information, onboarding guide, and operational support portal for international teachers living and working in Vietnam.",
+      "technologies": ["Web Portal", "Teacher Operations"],
+      "liveUrl": "https://ivsacademy.edu.vn/ivs-global-teacher-hub",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "/images/logo/logo-ivs.png",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Portal: https://ivsacademy.edu.vn/ivs-global-teacher-hub (HTTP 200 verified)"]
+    },
+    {
+      "id": "ivs-lifeminds",
+      "name": "IVS LifeMinds",
+      "slug": "ivs-lifeminds",
+      "existingUrl": "/projects/#ivs-lifeminds",
+      "category": "education-digital-learning",
+      "subcategory": "Curriculum & Learning Systems",
+      "tags": ["Life Skills", "Curriculum", "Education"],
+      "projectType": "Initiative",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Project Lead", "Operations"],
+      "roleSummary": {
+        "en": "Program & Operations Coordination",
+        "vi": "Điều phối Chương trình & Vận hành"
+      },
+      "teamContext": "IVS Academy",
+      "shortDescription": "Integrated life skills education program designed for holistic student development within the IVS Academy ecosystem.",
+      "technologies": ["Curriculum Design", "Web Portal"],
+      "liveUrl": "https://ivsacademy.edu.vn/Pages/ivslifeminds.html",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "/images/logo/logo-ivs.png",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Program Page: https://ivsacademy.edu.vn/Pages/ivslifeminds.html (HTTP 200 verified)"]
+    },
+    {
+      "id": "soldout-by-ivs",
+      "name": "SoldOut by IVS",
+      "slug": "soldout-by-ivs",
+      "existingUrl": "/projects/#soldout-by-ivs",
+      "category": "business-enterprise-systems",
+      "subcategory": "Workflow Automation",
+      "tags": ["Sales", "Commerce", "Order Workflow"],
+      "projectType": "Product",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Product Owner", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product & Process Design",
+        "vi": "Thiết kế Sản phẩm & Quy trình"
+      },
+      "teamContext": "IVS TECH Product Team",
+      "shortDescription": "Sales and commerce operations tool supporting product catalog management, sales campaigns, and order handling.",
+      "technologies": ["Web App", "Commerce Workflow"],
+      "liveUrl": "https://ivstech.store/du-an/soldout-by-ivs-sales-commerce-tool",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Project Page: https://ivstech.store/du-an/soldout-by-ivs-sales-commerce-tool (HTTP 200 verified)"]
+    },
+    {
+      "id": "ledger2gether",
+      "name": "Ledger2gether",
+      "slug": "ledger2gether",
+      "existingUrl": "/projects/#ledger2gether",
+      "category": "digital-platforms-applications",
+      "subcategory": "Community & Lifestyle Applications",
+      "tags": ["Personal Finance", "Group Expense", "Web App"],
+      "projectType": "Application",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Product Owner", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product & UX Design",
+        "vi": "Thiết kế Sản phẩm & UX"
+      },
+      "teamContext": "IVS JSC Product Team",
+      "shortDescription": "Shared group expense tracking and automated balance-splitting web application for trips, teams, and households.",
+      "technologies": ["Web App", "Firebase"],
+      "liveUrl": "https://ledger2gether.web.app/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Web App: https://ledger2gether.web.app/ (HTTP 200 verified)"]
+    },
+    {
+      "id": "ivs-board-games",
+      "name": "IVS Board Games",
+      "slug": "ivs-board-games",
+      "existingUrl": "/projects/#ivs-board-games",
+      "category": "digital-platforms-applications",
+      "subcategory": "Community & Lifestyle Applications",
+      "tags": ["HTML5", "Multiplayer", "Board Games"],
+      "projectType": "Application",
+      "cardArchetype": "standard",
+      "status": "Publicly Available",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Founder / Initiator", "Product Owner"],
+      "roleSummary": {
+        "en": "Product Concept & Delivery Coordination",
+        "vi": "Ý tưởng Sản phẩm & Điều phối Triển khai"
+      },
+      "teamContext": "IVS TECH",
+      "shortDescription": "Browser-based board games platform featuring Chess, Xiangqi, Caro, and Monopoly-style gameplay with local and live multiplayer.",
+      "technologies": ["HTML5", "JavaScript", "Game Logic"],
+      "liveUrl": "https://games.ivstech.store/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Platform: https://games.ivstech.store/ (HTTP 200 verified)"]
+    },
+    {
+      "id": "kha-dock-homes",
+      "name": "Kha Dock & Homes",
+      "slug": "kha-dock-homes",
+      "existingUrl": "/projects/#kha-dock-homes",
+      "category": "websites-client-projects",
+      "subcategory": "Client Websites",
+      "tags": ["Cross-border", "USA", "Customer Workflow", "Website"],
+      "projectType": "Website",
+      "cardArchetype": "website",
+      "status": "Publicly Available",
+      "visibility": "Standard",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Project Lead", "Operations"],
+      "roleSummary": {
+        "en": "Remote Operations & Digital Workflow Lead (Florida, USA)",
+        "vi": "Quản lý Vận hành Từ xa & Quy trình Số (Florida, Hoa Kỳ)"
+      },
+      "teamContext": "Kha Dock & Homes Construction LLC",
+      "shortDescription": "Digital platform and standardized customer inquiry/quoting workflow for a waterfront dock construction company in Florida, USA.",
+      "technologies": ["Web Platform", "Customer Workflow"],
+      "liveUrl": "https://khadock.com/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Website: https://khadock.com/ (HTTP 200 verified)"]
+    },
+    {
+      "id": "kha-home",
+      "name": "Kha Home",
+      "slug": "kha-home",
+      "existingUrl": "/projects/#kha-home",
+      "category": "websites-client-projects",
+      "subcategory": "Client Websites",
+      "tags": ["Cross-border", "USA", "Architecture", "Website"],
+      "projectType": "Website",
+      "cardArchetype": "website",
+      "status": "Publicly Available",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Project Lead", "Operations"],
+      "roleSummary": {
+        "en": "Digital Operations & Web Delivery",
+        "vi": "Vận hành Số & Triển khai Website"
+      },
+      "teamContext": "Kha Dock & Homes Construction LLC",
+      "shortDescription": "Client web presence for residential architecture, remodeling, and interior design services in Florida, USA.",
+      "technologies": ["Web Platform"],
+      "liveUrl": "https://khahome.com/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Website: https://khahome.com/ (HTTP 200 verified)"]
+    },
+    {
+      "id": "luv-yoga",
+      "name": "Luv Yoga",
+      "slug": "luv-yoga",
+      "existingUrl": "/projects/#luv-yoga",
+      "category": "websites-client-projects",
+      "subcategory": "Client Websites",
+      "tags": ["Wellness", "Booking", "Membership", "Website"],
+      "projectType": "Website",
+      "cardArchetype": "website",
+      "status": "Publicly Available",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Project Lead", "Business Analysis"],
+      "roleSummary": {
+        "en": "Product & UX Coordination",
+        "vi": "Điều phối Sản phẩm & Trải nghiệm Người dùng"
+      },
+      "teamContext": "IVS TECH Client Delivery",
+      "shortDescription": "Yoga studio brand website combining class scheduling, booking workflows, and membership management.",
+      "technologies": ["Web Platform", "Booking & Membership"],
+      "liveUrl": "https://ivstech.store/du-an/luv-yoga-website-booking-membership",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Project Showcase: https://ivstech.store/du-an/luv-yoga-website-booking-membership (HTTP 200 verified)"]
+    },
+    {
+      "id": "nurseflow",
+      "name": "NurseFlow",
+      "slug": "nurseflow",
+      "existingUrl": "/projects/#nurseflow",
+      "category": "prototypes-internal-systems",
+      "subcategory": "Prototypes",
+      "tags": ["Healthcare", "Workflow", "Prototype"],
+      "projectType": "Prototype",
+      "cardArchetype": "prototype",
+      "status": "Prototype",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business Analysis"],
+      "roleSummary": {
+        "en": "Product Prototype & Workflow Design",
+        "vi": "Thiết kế Prototype & Quy trình"
+      },
+      "teamContext": "IVS R&D Prototype",
+      "shortDescription": "Web prototype supporting nursing study routines and clinical shift workflows.",
+      "technologies": ["Web Prototype", "Firebase"],
+      "liveUrl": "https://nursefl0w.web.app/",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Verified",
+      "evidence": ["Live Prototype: https://nursefl0w.web.app/ (HTTP 200 verified)"]
+    },
+    {
+      "id": "fleetcare-internal",
+      "name": "FleetCare Internal",
+      "slug": "fleetcare-internal",
+      "existingUrl": "/projects/#fleetcare-internal",
+      "category": "prototypes-internal-systems",
+      "subcategory": "Internal Systems",
+      "tags": ["Fleet", "Internal Tool", "Operations"],
+      "projectType": "Initiative",
+      "cardArchetype": "internal",
+      "status": "Internal",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business Analysis", "Operations"],
+      "roleSummary": {
+        "en": "Operations & System Requirements",
+        "vi": "Nghiệp vụ Vận hành & Yêu cầu Hệ thống"
+      },
+      "teamContext": "IVS Internal Operations",
+      "shortDescription": "Internal vehicle tracking, maintenance scheduling, and fleet operations management tool.",
+      "technologies": ["Internal Web Tool"],
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Inferred",
+      "evidence": ["Documented in IVS Tech portfolio inventory"]
+    },
+    {
+      "id": "moonflow",
+      "name": "MoonFlow",
+      "slug": "moonflow",
+      "existingUrl": "/projects/#moonflow",
+      "category": "prototypes-internal-systems",
+      "subcategory": "Prototypes",
+      "tags": ["Workflow Automation", "Prototype"],
+      "projectType": "Prototype",
+      "cardArchetype": "prototype",
+      "status": "Prototype",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business Analysis"],
+      "roleSummary": {
+        "en": "Workflow Design",
+        "vi": "Thiết kế Quy trình"
+      },
+      "teamContext": "IVS R&D Prototype",
+      "shortDescription": "Internal process automation prototype exploring recurring task routing and operational checklists.",
+      "technologies": ["Workflow Automation"],
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Inferred",
+      "evidence": ["Documented in IVS Tech portfolio inventory"]
+    },
+    {
+      "id": "biz-balance",
+      "name": "Biz Balance",
+      "slug": "biz-balance",
+      "existingUrl": "/projects/#biz-balance",
+      "category": "prototypes-internal-systems",
+      "subcategory": "Prototypes",
+      "tags": ["Finance", "Budgeting", "Prototype"],
+      "projectType": "Prototype",
+      "cardArchetype": "prototype",
+      "status": "Prototype",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business & Product Strategy"],
+      "roleSummary": {
+        "en": "Product Concept",
+        "vi": "Ý tưởng Sản phẩm"
+      },
+      "teamContext": "IVS R&D Prototype",
+      "shortDescription": "Early-stage prototype for tracking small-business income, expenses, invoices, and budgets.",
+      "technologies": ["Web Prototype"],
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Inferred",
+      "evidence": ["Documented in IVS Tech portfolio inventory"]
+    },
+    {
+      "id": "staysmart",
+      "name": "StaySmart",
+      "slug": "staysmart",
+      "existingUrl": "/projects/#staysmart",
+      "category": "prototypes-internal-systems",
+      "subcategory": "Prototypes",
+      "tags": ["Hospitality", "Property Ops", "Prototype"],
+      "projectType": "Prototype",
+      "cardArchetype": "prototype",
+      "status": "Prototype",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business & Product Strategy"],
+      "roleSummary": {
+        "en": "Product Concept",
+        "vi": "Ý tưởng Sản phẩm"
+      },
+      "teamContext": "IVS R&D Prototype",
+      "shortDescription": "Prototype for accommodation, check-in workflow, and rental room availability management.",
+      "technologies": ["Web Prototype"],
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Inferred",
+      "evidence": ["Documented in IVS Tech portfolio inventory"]
+    },
+    {
+      "id": "healthybite",
+      "name": "HealthyBite",
+      "slug": "healthybite",
+      "existingUrl": "/projects/#healthybite",
+      "category": "prototypes-internal-systems",
+      "subcategory": "Prototypes",
+      "tags": ["Nutrition", "Health", "Prototype"],
+      "projectType": "Prototype",
+      "cardArchetype": "prototype",
+      "status": "Prototype",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business & Product Strategy"],
+      "roleSummary": {
+        "en": "Product Concept",
+        "vi": "Ý tưởng Sản phẩm"
+      },
+      "teamContext": "IVS R&D Prototype",
+      "shortDescription": "Early-stage nutrition and daily meal planning utility prototype.",
+      "technologies": ["Web Prototype"],
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Inferred",
+      "evidence": ["Documented in IVS Tech portfolio inventory"]
+    },
+    {
+      "id": "strivestreak",
+      "name": "StriveStreak",
+      "slug": "strivestreak",
+      "existingUrl": "/projects/#strivestreak",
+      "category": "prototypes-internal-systems",
+      "subcategory": "Prototypes",
+      "tags": ["Productivity", "Habit Tracker", "Prototype"],
+      "projectType": "Prototype",
+      "cardArchetype": "prototype",
+      "status": "Prototype",
+      "visibility": "Supporting",
+      "featuredOnHome": false,
+      "hasDetailPage": false,
+      "showInCvLiveApps": false,
+      "platforms": ["Web"],
+      "myRole": ["Business & Product Strategy"],
+      "roleSummary": {
+        "en": "Product Concept",
+        "vi": "Ý tưởng Sản phẩm"
+      },
+      "teamContext": "IVS R&D Prototype",
+      "shortDescription": "Experimental habit-tracking and daily consistency streak prototype.",
+      "technologies": ["Web Prototype"],
+      "liveUrl": "",
+      "playStoreUrl": "",
+      "packageId": "",
+      "caseStudyUrl": "",
+      "githubUrl": "",
+      "coverImage": "",
+      "icon": "",
+      "lastUpdated": "",
+      "verificationStatus": "Inferred",
+      "evidence": ["Documented in IVS Tech portfolio inventory"]
+    }
+  ]
+}
