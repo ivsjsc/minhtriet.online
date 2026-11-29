@@ -1,0 +1,32 @@
+[
+  {
+    "evidence_id": "evd_play_centercare",
+    "evidence_type": "PLAY_STORE",
+    "title": "CenterCare Google Play Store Listing",
+    "source_reference": "https://play.google.com/store/apps/details?id=com.ivs.centercare",
+    "related_entity_ids": ["prj_centercare", "cs_centercare"],
+    "verified_at": "2026-11-29",
+    "verified_by": "Phase 0 Audit (Public distribution observed)",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "evidence_id": "evd_play_wms",
+    "evidence_type": "PLAY_STORE",
+    "title": "WMS by IVS Google Play Store Listing",
+    "source_reference": "https://play.google.com/store/apps/details?id=vn.ivsjsc.wms",
+    "related_entity_ids": ["prj_wms", "cs_wms"],
+    "verified_at": "2026-11-29",
+    "verified_by": "Phase 0 Audit (Public distribution observed)",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "evidence_id": "evd_play_nocnom",
+    "evidence_type": "PLAY_STORE",
+    "title": "nOcnOm Google Play Store Listing",
+    "source_reference": "https://play.google.com/store/apps/details?id=vn.ivsjsc.nocnom",
+    "related_entity_ids": ["prj_nocnom"],
+    "verified_at": "2026-11-29",
+    "verified_by": "Phase 0 Audit (Public distribution observed)",
+    "verification_status": "VERIFIED"
+  }
+]

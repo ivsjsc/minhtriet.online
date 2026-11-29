@@ -1,0 +1,38 @@
+[
+  {
+    "venture_id": "vnt_ivs_academy",
+    "name": "IVS Academy",
+    "legal_entity": "IVS JSC",
+    "brand_name": "IVS Academy",
+    "category": "Education & EdTech",
+    "website_url": "https://ivsacademy.edu.vn/",
+    "description_vi": "Hệ sinh thái giáo dục kết nối hợp tác trường học, chương trình đào tạo, mạng lưới giáo viên quốc tế và vận hành học tập.",
+    "description_en": "Education ecosystem connecting school partnerships, curriculum delivery, international teacher coordination, and learning operations.",
+    "relationship_to_profile": "Chief Executive Officer (CEO) at IVS JSC",
+    "related_projects": [
+      "prj_centercare"
+    ],
+    "logo_asset": "ast_logo_ivs",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "venture_id": "vnt_ivs_tech",
+    "name": "IVS Tech",
+    "legal_entity": "IVS JSC",
+    "brand_name": "IVS Tech",
+    "category": "Technology & Digital Solutions",
+    "website_url": "https://ivstech.store/",
+    "description_vi": "Đơn vị công nghệ ứng dụng phát triển SaaS, sản phẩm web/mobile, AI, tự động hóa và hệ thống vận hành số.",
+    "description_en": "Applied technology unit building SaaS applications, web/mobile products, AI workflows, automation, and digital operating systems.",
+    "relationship_to_profile": "Chief Executive Officer (CEO) at IVS JSC",
+    "related_projects": [
+      "prj_wms",
+      "prj_bledger",
+      "prj_booking_ops"
+    ],
+    "logo_asset": "ast_logo_ivs",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  }
+]

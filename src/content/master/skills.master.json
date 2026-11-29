@@ -1,0 +1,83 @@
+[
+  {
+    "skill_id": "skl_business_strategy",
+    "name": {
+      "vi": "Chiến lược Kinh doanh & Phân tích Nghiệp vụ",
+      "en": "Business Strategy & Business Analysis"
+    },
+    "category": "BUSINESS_STRATEGY",
+    "items": [
+      "Business Strategy",
+      "Business Analysis",
+      "Business Development",
+      "Strategic Partnerships"
+    ],
+    "proficiency_level": "ADVANCED",
+    "experience_context": "Executive leadership, market development, and B2B/school partnerships",
+    "evidence_ids": [],
+    "last_reviewed_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "skill_id": "skl_product_architecture",
+    "name": {
+      "vi": "Chiến lược Sản phẩm & Kiến trúc Quy trình",
+      "en": "Product & Workflow Architecture"
+    },
+    "category": "PRODUCT_ARCHITECTURE",
+    "items": [
+      "Product Discovery",
+      "Product Architecture",
+      "Requirements Engineering",
+      "Workflow & Data Design"
+    ],
+    "proficiency_level": "ADVANCED",
+    "experience_context": "Translating operational problems into structured SaaS and digital system specifications",
+    "evidence_ids": [],
+    "last_reviewed_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "skill_id": "skl_technology_innovation",
+    "name": {
+      "vi": "Công nghệ Ứng dụng & Tự động hóa",
+      "en": "Technology & Applied Innovation"
+    },
+    "category": "TECHNOLOGY_INNOVATION",
+    "items": [
+      "SaaS",
+      "EdTech",
+      "Applied AI / LLM Workflows",
+      "Firebase & Cloud Fundamentals",
+      "Workflow Automation"
+    ],
+    "proficiency_level": "APPLIED",
+    "experience_context": "Solution direction and technical coordination (non-hardcore software engineering framing)",
+    "evidence_ids": [],
+    "last_reviewed_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "skill_id": "skl_leadership_operations",
+    "name": {
+      "vi": "Lãnh đạo & Vận hành Tổ chức",
+      "en": "Leadership & Operations"
+    },
+    "category": "LEADERSHIP_OPERATIONS",
+    "items": [
+      "Project Management",
+      "Operations Standardization",
+      "Organizational Development",
+      "UAT & Delivery Coordination"
+    ],
+    "proficiency_level": "ADVANCED",
+    "experience_context": "Cross-functional execution across education, technology, and remote operations",
+    "evidence_ids": [],
+    "last_reviewed_at": "2026-11-29",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  }
+]

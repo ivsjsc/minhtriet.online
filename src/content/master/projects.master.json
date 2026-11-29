@@ -1,0 +1,212 @@
+[
+  {
+    "project_id": "prj_centercare",
+    "name": "CenterCare",
+    "slug": "centercare",
+    "category": "EDTECH",
+    "project_type": "PRODUCT",
+    "business_problem": {
+      "vi": "Trung tâm ngoại ngữ vận hành rời rạc giữa hồ sơ học viên, lớp học, điểm danh, học phí và báo cáo quản trị.",
+      "en": "Language centers often manage student records, classes, attendance, tuition, and reporting across disconnected tools."
+    },
+    "solution_summary": {
+      "vi": "Nền tảng SaaS phân quyền kết nối học viên, phụ huynh, lớp học, giáo viên, điểm danh, học phí và báo cáo.",
+      "en": "Role-based SaaS platform unifying students, guardians, classes, teachers, attendance, tuition, and reporting."
+    },
+    "personal_role": "Product Owner & Business Analysis",
+    "organization_id": "vnt_ivs_academy",
+    "team_context": "IVS JSC Product Team",
+    "technology_stack": ["Web", "Android", "Firebase", "Cloud"],
+    "platforms": ["Web", "Android"],
+    "public_url": null,
+    "repository_url": null,
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.ivs.centercare",
+    "development_status": "RELEASED",
+    "deployment_status": "PUBLICLY_AVAILABLE",
+    "evidence_ids": ["evd_play_centercare"],
+    "related_case_study": "cs_centercare",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED",
+    "review_note": "Play Store distribution observed. Canonical web URL kept null pending confirmation between center.ivslearning.io.vn and ivscentercare.web.app."
+  },
+  {
+    "project_id": "prj_wms",
+    "name": "WMS by IVS",
+    "slug": "wms-by-ivs",
+    "category": "ENTERPRISE",
+    "project_type": "PRODUCT",
+    "business_problem": {
+      "vi": "Doanh nghiệp gặp khó khăn trong kiểm soát nhập–xuất–tồn, truy vết dữ liệu kho và đồng bộ báo cáo vận hành.",
+      "en": "Businesses face fragmented inbound/outbound tracking, stock traceability gaps, and inconsistent warehouse reporting."
+    },
+    "solution_summary": {
+      "vi": "Hệ thống quản lý kho đa nền tảng (Web & Android) hỗ trợ quy trình nhập–xuất–tồn, truy vết và kiểm soát dữ liệu.",
+      "en": "Cross-platform warehouse management system (Web & Android) structuring inbound/outbound flows, traceability, and data control."
+    },
+    "personal_role": "Product Owner & Business Analysis",
+    "organization_id": "vnt_ivs_tech",
+    "team_context": "IVS JSC Product Team",
+    "technology_stack": ["Web", "Android", "Firebase"],
+    "platforms": ["Web", "Android"],
+    "public_url": "https://wms-byivs.web.app/dashboard",
+    "repository_url": null,
+    "play_store_url": "https://play.google.com/store/apps/details?id=vn.ivsjsc.wms",
+    "development_status": "RELEASED",
+    "deployment_status": "PUBLICLY_AVAILABLE",
+    "evidence_ids": ["evd_play_wms"],
+    "related_case_study": "cs_wms",
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED",
+    "review_note": "Play Store distribution observed. Deployment status set to PUBLICLY_AVAILABLE pending operational usage evidence."
+  },
+  {
+    "project_id": "prj_nocnom",
+    "name": "nOcnOm",
+    "slug": "nocnom",
+    "category": "CONSUMER",
+    "project_type": "PRODUCT",
+    "business_problem": {
+      "vi": "Nhu cầu ứng dụng di động trải nghiệm tiêu dùng nhẹ, dễ sử dụng trên nền tảng Android.",
+      "en": "Consumer mobile application focused on streamlined daily lifestyle workflows on Android."
+    },
+    "solution_summary": {
+      "vi": "Ứng dụng Android phát hành công khai trên Google Play.",
+      "en": "Android mobile application publicly distributed on Google Play."
+    },
+    "personal_role": "Product Owner & Product Strategy",
+    "organization_id": null,
+    "team_context": "IVS JSC Mobile Product Team",
+    "technology_stack": ["Android"],
+    "platforms": ["Android"],
+    "public_url": null,
+    "repository_url": null,
+    "play_store_url": "https://play.google.com/store/apps/details?id=vn.ivsjsc.nocnom",
+    "development_status": "RELEASED",
+    "deployment_status": "PUBLICLY_AVAILABLE",
+    "evidence_ids": ["evd_play_nocnom"],
+    "related_case_study": null,
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED",
+    "review_note": "Play Store distribution observed. Organization ownership pending formal classification."
+  },
+  {
+    "project_id": "prj_bledger",
+    "name": "BLedger",
+    "slug": "bledger",
+    "category": "ENTERPRISE",
+    "project_type": "PRODUCT",
+    "business_problem": {
+      "vi": "Hộ kinh doanh và doanh nghiệp nhỏ cần quản lý bán hàng, kho, dòng tiền, công nợ và đóng sổ nhất quán.",
+      "en": "Small businesses need unified control over sales, inventory, cash flow, receivables/payables, and daily close."
+    },
+    "solution_summary": {
+      "vi": "Ứng dụng sổ kinh doanh trực tuyến giúp chuẩn hóa giao dịch và báo cáo quản trị.",
+      "en": "Web-based business ledger standardizing operational transactions and management reporting."
+    },
+    "personal_role": "Product Owner & Business Analysis",
+    "organization_id": "vnt_ivs_tech",
+    "team_context": "IVS JSC Product Team",
+    "technology_stack": ["Web", "Cloud"],
+    "platforms": ["Web"],
+    "public_url": "https://bled.ivstech.store/",
+    "repository_url": null,
+    "play_store_url": null,
+    "development_status": "RELEASED",
+    "deployment_status": "PUBLICLY_AVAILABLE",
+    "evidence_ids": [],
+    "related_case_study": null,
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "IN_REVIEW",
+    "review_note": "Pending formal ownership and lifecycle verification."
+  },
+  {
+    "project_id": "prj_booking_ops",
+    "name": "Booking Ops",
+    "slug": "booking-ops",
+    "category": "ENTERPRISE",
+    "project_type": "PRODUCT",
+    "business_problem": {
+      "vi": "Vận hành nhà hàng và đặt bàn thường bị đứt gãy giữa lễ tân, bàn, bếp, thu ngân và công nợ.",
+      "en": "Hospitality operations frequently face handoff friction across booking, tables, orders, kitchen, and cashier."
+    },
+    "solution_summary": {
+      "vi": "Hệ thống điều phối booking và vận hành nhà hàng theo luồng công việc thống nhất.",
+      "en": "Web platform coordinating restaurant bookings, table operations, orders, and settlement workflows."
+    },
+    "personal_role": "Business Analysis & Workflow Architecture",
+    "organization_id": "vnt_ivs_tech",
+    "team_context": "IVS JSC Product Team",
+    "technology_stack": ["Web", "Firebase"],
+    "platforms": ["Web"],
+    "public_url": "https://booking-ops.web.app/",
+    "repository_url": null,
+    "play_store_url": null,
+    "development_status": "RELEASED",
+    "deployment_status": "PUBLICLY_AVAILABLE",
+    "evidence_ids": [],
+    "related_case_study": null,
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "IN_REVIEW",
+    "review_note": "Pending formal ownership and lifecycle verification."
+  },
+  {
+    "project_id": "prj_qrverified",
+    "name": "QRVerified",
+    "slug": "qrverified",
+    "category": "TRUST",
+    "project_type": "PLATFORM",
+    "business_problem": {
+      "vi": "Thiếu cơ chế xác thực nguồn gốc sản phẩm minh bạch với vòng đời mã và nhật ký kiểm toán rõ ràng.",
+      "en": "Organizations need transparent product verification with explicit QR lifecycle states and auditable scan logs."
+    },
+    "solution_summary": {
+      "vi": "Kiến trúc xác thực tin cậy quản lý vòng đời mã QR, kích hoạt, nhật ký quét và trải nghiệm xác minh công khai.",
+      "en": "Trust verification architecture managing QR lifecycle states, activation, scan logs, and public verification UX."
+    },
+    "personal_role": "Solution & Process Architecture",
+    "organization_id": null,
+    "team_context": "IVS JSC Technology Team",
+    "technology_stack": ["Web", "Identity & Audit"],
+    "platforms": ["Web"],
+    "public_url": null,
+    "repository_url": null,
+    "play_store_url": null,
+    "development_status": "MVP",
+    "deployment_status": "PUBLICLY_AVAILABLE",
+    "evidence_ids": [],
+    "related_case_study": "cs_qrverified",
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Pending ownership & product boundary confirmation (IVS JSC vs ACFMart)."
+  },
+  {
+    "project_id": "prj_aivy",
+    "name": "Aivy",
+    "slug": "aivy",
+    "category": "AI",
+    "project_type": "PLATFORM",
+    "business_problem": {
+      "vi": "Nhu cầu chuẩn hóa tri thức nội bộ và tự động hóa quy trình nghiệp vụ bằng AI có kiểm soát.",
+      "en": "Need for structured knowledge workspaces and governed AI workflow automation across operations."
+    },
+    "solution_summary": {
+      "vi": "Sáng kiến trợ lý AI và tự động hóa quy trình trong hệ sinh thái IVS.",
+      "en": "AI assistant and workflow automation initiative within the IVS ecosystem."
+    },
+    "personal_role": "Product Strategy & Workflow Architecture",
+    "organization_id": "vnt_ivs_tech",
+    "team_context": "IVS JSC R&D",
+    "technology_stack": ["AI / LLM", "Workflow Automation"],
+    "platforms": ["Web"],
+    "public_url": null,
+    "repository_url": null,
+    "play_store_url": null,
+    "development_status": "PROTOTYPE",
+    "deployment_status": "INTERNAL_DEPLOYMENT",
+    "evidence_ids": [],
+    "related_case_study": null,
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Pending product lifecycle and family boundary confirmation."
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "profile_id": "prf_nmt",
+  "full_name": "Nguyen Minh Triet",
+  "display_name": {
+    "vi": "Nguyễn Minh Triết",
+    "en": "Nguyen Minh Triet"
+  },
+  "primary_title": "Chief Executive Officer",
+  "organization_id": "org_ivs_jsc",
+  "organization_name": "IVS JSC",
+  "professional_headline": {
+    "vi": "Tổng Giám đốc (CEO) tại IVS JSC · Chiến lược Kinh doanh & Sản phẩm · Hệ thống Số · AI & Chuyển đổi số",
+    "en": "Chief Executive Officer at IVS JSC · Business & Product Strategy · Digital Systems · AI & Transformation"
+  },
+  "positioning_statement": {
+    "vi": "Chuyển hóa bài toán kinh doanh thành sản phẩm và hệ thống vận hành có khả năng mở rộng.",
+    "en": "Turning business challenges into scalable products and operating systems."
+  },
+  "professional_summary": {
+    "vi": "Nhà lãnh đạo doanh nghiệp hoạt động tại giao điểm giữa giáo dục, chiến lược sản phẩm, công nghệ và chuyển đổi số — kết nối định hướng chiến lược với triển khai thực tiễn.",
+    "en": "A business leader working across education, product strategy, technology, and digital transformation — connecting strategic direction with practical execution."
+  },
+  "pillars": [
+    "Business Leadership",
+    "Product Strategy",
+    "Technology Execution",
+    "Digital Transformation"
+  ],
+  "location": {
+    "city": "Dong Nai & Ho Chi Minh City",
+    "country": "Vietnam"
+  },
+  "availability_status": "OPEN_TO_CAREER_OPPORTUNITIES",
+  "availability_label": {
+    "vi": "Sẵn sàng cho các cơ hội nghề nghiệp",
+    "en": "Open to Career Opportunities"
+  },
+  "english_proficiency": "WORKING_COMMUNICATION",
+  "english_label": {
+    "vi": "Tiếng Anh: Working Communication",
+    "en": "English: Working Communication"
+  },
+  "cta_hierarchy": {
+    "primary": {
+      "vi": "Khám phá Hồ sơ Chuyên môn",
+      "en": "Explore Professional Profile",
+      "href": "#about"
+    },
+    "secondary": {
+      "vi": "Tải CV",
+      "en": "Download CV",
+      "href": "/cv-online.html"
+    },
+    "tertiary": {
+      "vi": "Trao đổi Hợp tác Kinh doanh",
+      "en": "Discuss Business Collaboration",
+      "href": "#contact"
+    }
+  },
+  "canonical_domain": "https://minhtriet.online",
+  "profile_image": "ast_profile_avatar",
+  "social_links": [
+    "cnt_linkedin",
+    "cnt_github"
+  ],
+  "verification_status": "USER_CONFIRMED",
+  "publication_status": "PUBLISHED"
+}

@@ -11,7 +11,7 @@ const contentRoot = path.join(root, 'src', 'content');
 const templateRoot = path.join(root, 'src', 'templates');
 const outputRoot = path.join(root, 'public');
 
-const CANONICAL_ORIGIN = 'https://minhtriet-online.pages.dev';
+const CANONICAL_ORIGIN = 'https://minhtriet.online';
 const ALL_LANGS = ['en', 'vi', 'de', 'es', 'fr', 'ja', 'ko', 'ru', 'th', 'zh'];
 const OG_LOCALE_MAP = {
   en: 'en_US', vi: 'vi_VN', de: 'de_DE', es: 'es_ES', fr: 'fr_FR',
@@ -255,7 +255,7 @@ function articleSchema(item, lang) {
     '@graph': [
       {
         '@type': 'Person', '@id': `${CANONICAL_ORIGIN}/#person`, name: 'Nguyen Minh Triet',
-        url: `${CANONICAL_ORIGIN}/`, jobTitle: 'Business Strategy, Product Management & Digital Transformation'
+        url: `${CANONICAL_ORIGIN}/`, jobTitle: 'Chief Executive Officer at IVS JSC'
       },
       {
         '@type': 'Article', '@id': `${url}#article`, headline: content.title, description: content.description,

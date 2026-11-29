@@ -1,0 +1,128 @@
+[
+  {
+    "case_study_id": "cs_centercare",
+    "project_id": "prj_centercare",
+    "slug": "centercare",
+    "title": {
+      "vi": "CenterCare: Từ bài toán vận hành trung tâm đến nền tảng SaaS",
+      "en": "CenterCare: From Center Operations to a SaaS Platform"
+    },
+    "context": {
+      "vi": "Trung tâm ngoại ngữ cần vận hành đồng bộ học viên, lớp học, lịch dạy, điểm danh, học phí và báo cáo quản trị.",
+      "en": "Language centers require coordinated management of students, classes, schedules, attendance, tuition, and reporting."
+    },
+    "problem": {
+      "vi": "Dữ liệu phân mảnh trên nhiều bảng tính và nhóm nhắn tin gây khó kiểm soát trách nhiệm và sai lệch báo cáo.",
+      "en": "Disconnected spreadsheets and messaging threads break shared visibility and create ownership risk."
+    },
+    "constraints": {
+      "vi": "Cần cân bằng giữa quy trình chuẩn hóa và khả năng cấu hình linh hoạt cho từng trung tâm mà không quá tải giao diện.",
+      "en": "Balance repeatable standard workflows with per-center configurability without creating an oversized UI."
+    },
+    "objectives": {
+      "vi": "Xây dựng mô hình dữ liệu và phân quyền theo vai trò có thể truy vết và mở rộng theo từng giai đoạn.",
+      "en": "Deliver a traceable, role-based SaaS operating foundation that evolves in stages."
+    },
+    "personal_role": "Business analysis, product direction, information architecture, solution design, and implementation coordination",
+    "team_contribution": "IVS JSC Product Team — engineering implementation, QA, and deployment",
+    "architecture": "Core entity model connecting students, guardians, classes, teachers, schedules, attendance, tuition records, and RBAC reporting.",
+    "workflows": "Enrollment → Class placement → Schedule & Teacher assignment → Attendance → Tuition follow-up → Management reporting.",
+    "implementation": "Staged Web & Android SaaS release.",
+    "testing": "UAT aligned with real administrative center workflows.",
+    "evidence_ids": ["evd_play_centercare"],
+    "outcomes": {
+      "vi": "Định tính: mô hình tham chiếu có cấu trúc cho vận hành trung tâm. Chưa công bố số liệu định lượng cho đến khi xác minh.",
+      "en": "Qualitative: structured reference platform connecting core center workflows. Quantitative metrics remain unpublished until verified."
+    },
+    "lessons_learned": {
+      "vi": "Xác định ranh giới dữ liệu và quyền truy cập sớm giúp giảm rủi ro khi mở rộng module.",
+      "en": "Clarifying data boundaries and role ownership early reduces rework during staged expansion."
+    },
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "case_study_id": "cs_wms",
+    "project_id": "prj_wms",
+    "slug": "wms-by-ivs",
+    "title": {
+      "vi": "WMS by IVS: Quản trị Kho & Kiểm soát Vận hành",
+      "en": "WMS by IVS: Inventory Management & Business Control"
+    },
+    "context": {
+      "vi": "Doanh nghiệp cần hệ thống kiểm soát nhập–xuất–tồn và truy vết dữ liệu kho trên cả web và di động.",
+      "en": "Organizations need structured inbound, outbound, stock control, and traceability across web and mobile."
+    },
+    "problem": {
+      "vi": "Quy trình thủ công gây lệch tồn kho, thiếu truy vết và chậm tổng hợp báo cáo quản trị.",
+      "en": "Manual stock tracking causes inventory discrepancies, weak traceability, and delayed management visibility."
+    },
+    "constraints": {
+      "vi": "Thao tác kho phải nhanh trên thiết bị di động đồng thời giữ tính chặt chẽ dữ liệu ở tầng quản trị.",
+      "en": "Mobile warehouse operations must stay fast while enforcing strict governance at the reporting layer."
+    },
+    "objectives": {
+      "vi": "Chuẩn hóa luồng nhập–xuất–tồn, phân quyền và dashboard theo dõi tồn kho.",
+      "en": "Standardize inbound/outbound workflows, access control, and inventory control dashboards."
+    },
+    "personal_role": "Product Owner & Business Analysis — workflow standardization, data model, UAT, and release prioritization",
+    "team_contribution": "IVS JSC Product Team — web and Android engineering and deployment",
+    "architecture": "Web management dashboard paired with Android warehouse application backed by cloud data synchronization.",
+    "workflows": "Inbound receipt → Stock allocation → Outbound dispatch → Traceability audit → Management dashboard.",
+    "implementation": "Web dashboard and Google Play Android release.",
+    "testing": "End-to-end UAT across inbound, outbound, and stock reconciliation scenarios.",
+    "evidence_ids": ["evd_play_wms"],
+    "outcomes": {
+      "vi": "Định tính: phát hành công khai Web & Android. Chưa công bố chỉ số định lượng cho đến khi xác minh.",
+      "en": "Qualitative: publicly released across Web and Android. Quantitative operational metrics remain unpublished until verified."
+    },
+    "lessons_learned": {
+      "vi": "Tách rõ trạng thái giao dịch giúp giảm sai sót đối soát tồn kho.",
+      "en": "Explicit transaction states significantly reduce inventory reconciliation errors."
+    },
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED"
+  },
+  {
+    "case_study_id": "cs_qrverified",
+    "project_id": "prj_qrverified",
+    "slug": "qrverified",
+    "title": {
+      "vi": "QRVerified: Kiến trúc Xác thực & Tin cậy",
+      "en": "QRVerified: Verification & Trust Architecture"
+    },
+    "context": {
+      "vi": "Thiết kế nền tảng xác thực tin cậy dựa trên vòng đời mã QR và nhật ký kiểm toán.",
+      "en": "Designing a trust verification platform built around QR lifecycle states and scan audit trails."
+    },
+    "problem": {
+      "vi": "Mã QR tĩnh dễ bị sao chép và không cung cấp bằng chứng kiểm toán cho người dùng cuối.",
+      "en": "Static QR codes are easily cloned and lack auditable verification history."
+    },
+    "constraints": {
+      "vi": "Cần giữ trạng thái rõ ràng giữa phát hành, kích hoạt, quét xác minh và thu hồi.",
+      "en": "Requires explicit state transitions across issuance, activation, verification scans, and revocation."
+    },
+    "objectives": {
+      "vi": "Xây dựng vòng đời QR minh bạch, scan log và trải nghiệm xác minh công khai.",
+      "en": "Establish transparent QR lifecycle control, scan logging, and public verification UX."
+    },
+    "personal_role": "Solution & Process Architecture — lifecycle logic, audit data requirements, and public UX",
+    "team_contribution": "IVS JSC Technology Team",
+    "architecture": "QR lifecycle state machine with scan log audit trail and public verification interface.",
+    "workflows": "Batch issuance → Activation → Public scan verification → Audit log inspection.",
+    "implementation": "MVP web verification workflow.",
+    "testing": "Lifecycle state transition and scan log verification.",
+    "evidence_ids": [],
+    "outcomes": {
+      "vi": "Chờ xác nhận ranh giới sở hữu sản phẩm trước khi xuất bản công khai.",
+      "en": "Held unpublished pending ownership and product boundary confirmation."
+    },
+    "lessons_learned": {
+      "vi": "Bằng chứng kiểm toán và trải nghiệm xác minh công khai phải được thiết kế song hành ngay từ đầu.",
+      "en": "Auditability and public verification UX must be designed together from day one."
+    },
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED"
+  }
+]

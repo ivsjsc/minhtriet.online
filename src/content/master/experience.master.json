@@ -1,0 +1,233 @@
+[
+  {
+    "experience_id": "exp_ivs_jsc",
+    "organization_name": "IVS JSC",
+    "official_title": {
+      "vi": "Tổng Giám đốc (CEO)",
+      "en": "Chief Executive Officer (CEO)"
+    },
+    "employment_type": "FULL_TIME",
+    "start_date": "2024-04",
+    "start_date_status": "REVIEW_REQUIRED",
+    "end_date": null,
+    "is_current": true,
+    "location": {
+      "city": "Dong Nai & Ho Chi Minh City",
+      "country": "Vietnam"
+    },
+    "description": {
+      "vi": "Điều hành chiến lược doanh nghiệp, định hướng danh mục sản phẩm, điều phối thực thi liên phòng ban và gắn kết hệ sinh thái giữa IVS Academy và IVS Tech.",
+      "en": "Leading company strategy, product portfolio direction, cross-functional execution, and ecosystem alignment across IVS Academy and IVS Tech."
+    },
+    "responsibilities": {
+      "vi": [
+        "Dẫn dắt phân tích nghiệp vụ, kiến trúc sản phẩm và điều phối triển khai cho các nền tảng SaaS, EdTech, quản trị vận hành và tự động hóa.",
+        "Chuẩn hóa quy trình vận hành, phân quyền người dùng, mô hình dữ liệu, user story, acceptance criteria và thứ tự ưu tiên phát hành.",
+        "Điều phối giữa kinh doanh, vận hành, nội dung và kỹ thuật từ discovery, kiểm thử UAT đến triển khai và bàn giao.",
+        "Phát triển chiến lược đối tác và gắn kết hoạt động giữa IVS Academy và IVS Tech."
+      ],
+      "en": [
+        "Lead business analysis, product architecture, and delivery coordination across SaaS, EdTech, operations, and workflow automation systems.",
+        "Standardize operating workflows, role-based access, data models, user stories, acceptance criteria, and release prioritization.",
+        "Coordinate business, operations, content, and technical contributors from discovery through UAT, deployment, and handover.",
+        "Develop partnership strategy and operational alignment across IVS Academy and IVS Tech."
+      ]
+    },
+    "contributions": [],
+    "related_projects": [
+      "prj_centercare",
+      "prj_wms",
+      "prj_qrverified"
+    ],
+    "evidence_ids": [],
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED",
+    "review_note": "Title CEO confirmed (no Chairman). Start date 2024-04 kept pending formal confirmation."
+  },
+  {
+    "experience_id": "exp_kha_dock",
+    "organization_name": "Kha Dock & Homes",
+    "official_title": {
+      "vi": "Market Development Manager",
+      "en": "Market Development Manager"
+    },
+    "employment_type": "CONTRACT",
+    "start_date": "2025-10",
+    "end_date": null,
+    "is_current": true,
+    "location": {
+      "city": "Florida (Remote)",
+      "country": "USA"
+    },
+    "description": {
+      "vi": "Phụ trách phát triển thị trường, chuẩn hóa hành trình khách hàng và điều phối các kênh số từ xa cùng các bên liên quan tại Hoa Kỳ.",
+      "en": "Driving market development, customer journey standardization, and remote digital channel coordination with U.S.-based stakeholders."
+    },
+    "responsibilities": {
+      "vi": [
+        "Chuẩn hóa quy trình tiếp nhận nhu cầu, báo giá, đặt lịch và theo dõi khách hàng từ xa.",
+        "Điều phối website, hồ sơ doanh nghiệp số và tiến độ tài liệu cùng đội ngũ tại Hoa Kỳ."
+      ],
+      "en": [
+        "Standardize remote inquiry, quotation, scheduling, and customer follow-up workflows.",
+        "Coordinate websites, digital business profiles, and documentation progress with U.S.-based stakeholders."
+      ]
+    },
+    "contributions": [],
+    "related_projects": [],
+    "evidence_ids": [],
+    "verification_status": "USER_CONFIRMED",
+    "publication_status": "PUBLISHED",
+    "review_note": "Confirmed per CMD-003: Market Development Manager, October 2025-Present."
+  },
+  {
+    "experience_id": "exp_amg_edu",
+    "organization_name": "AMG International Education",
+    "official_title": {
+      "vi": null,
+      "en": null
+    },
+    "employment_type": "FULL_TIME",
+    "start_date": null,
+    "end_date": null,
+    "is_current": false,
+    "location": {
+      "city": "Dong Nai",
+      "country": "Vietnam"
+    },
+    "description": {
+      "vi": null,
+      "en": null
+    },
+    "responsibilities": {
+      "vi": [],
+      "en": []
+    },
+    "contributions": [],
+    "related_projects": [],
+    "evidence_ids": [],
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Pending official title and verified YYYY-MM timeline."
+  },
+  {
+    "experience_id": "exp_song_trang",
+    "organization_name": "Song Trang Restaurant",
+    "official_title": {
+      "vi": null,
+      "en": null
+    },
+    "employment_type": "FULL_TIME",
+    "start_date": null,
+    "end_date": null,
+    "is_current": false,
+    "location": {
+      "city": "Dong Nai",
+      "country": "Vietnam"
+    },
+    "description": {
+      "vi": null,
+      "en": null
+    },
+    "responsibilities": {
+      "vi": [],
+      "en": []
+    },
+    "contributions": [],
+    "related_projects": [],
+    "evidence_ids": [],
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Pending official title and verified YYYY-MM timeline."
+  },
+  {
+    "experience_id": "exp_tuk_tuk",
+    "organization_name": "TUK TUK",
+    "official_title": {
+      "vi": "Co-Founder",
+      "en": "Co-Founder"
+    },
+    "employment_type": "SELF_EMPLOYED",
+    "start_date": null,
+    "end_date": null,
+    "is_current": false,
+    "location": {
+      "city": "Dong Nai",
+      "country": "Vietnam"
+    },
+    "description": {
+      "vi": null,
+      "en": null
+    },
+    "responsibilities": {
+      "vi": [],
+      "en": []
+    },
+    "contributions": [],
+    "related_projects": [],
+    "evidence_ids": [],
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Pending verified YYYY-MM start and end dates."
+  },
+  {
+    "experience_id": "exp_grand_hotram",
+    "organization_name": "The Grand Ho Tram",
+    "official_title": {
+      "vi": "Rewards Manager",
+      "en": "Rewards Manager"
+    },
+    "employment_type": "FULL_TIME",
+    "start_date": null,
+    "end_date": null,
+    "is_current": false,
+    "location": {
+      "city": "Ba Ria - Vung Tau",
+      "country": "Vietnam"
+    },
+    "description": {
+      "vi": null,
+      "en": null
+    },
+    "responsibilities": {
+      "vi": [],
+      "en": []
+    },
+    "contributions": [],
+    "related_projects": [],
+    "evidence_ids": [],
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Separated from VietJet Air. Pending verified YYYY-MM timeline."
+  },
+  {
+    "experience_id": "exp_vietjet",
+    "organization_name": "VietJet Air",
+    "official_title": {
+      "vi": "Flight Crew",
+      "en": "Flight Crew"
+    },
+    "employment_type": "FULL_TIME",
+    "start_date": null,
+    "end_date": null,
+    "is_current": false,
+    "location": {
+      "city": "Ho Chi Minh City",
+      "country": "Vietnam"
+    },
+    "description": {
+      "vi": null,
+      "en": null
+    },
+    "responsibilities": {
+      "vi": [],
+      "en": []
+    },
+    "contributions": [],
+    "related_projects": [],
+    "evidence_ids": [],
+    "verification_status": "REVIEW_REQUIRED",
+    "publication_status": "UNPUBLISHED",
+    "review_note": "Separated from The Grand Ho Tram. Pending verified YYYY-MM timeline."
+  }
+]

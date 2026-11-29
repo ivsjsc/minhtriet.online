@@ -6,7 +6,8 @@
   },
   "scripts": {
     "build": "node scripts/build-site.mjs && node scripts/inject-cv-apps.mjs && node scripts/integrate-ivstech-news.mjs",
-    "validate": "node scripts/validate-site.mjs",
+    "validate": "node scripts/validate-master.mjs && node scripts/validate-site.mjs",
+    "validate:master": "node scripts/validate-master.mjs",
     "check:links": "node scripts/check-links.mjs",
     "check:a11y": "node scripts/check-accessibility.mjs",
     "check:schema": "node scripts/check-schema.mjs",
